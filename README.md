@@ -2,9 +2,6 @@
 
 **W.E.T** is a mod for *Karryn's Prison* by **DragnaStudios**.
 
-- Mod version: **v2 [1.8]**
-- Game version: **123**
-
 ## Install
 
 1. Copy the `www` folder from this repository into your Karryn's Prison folder.
