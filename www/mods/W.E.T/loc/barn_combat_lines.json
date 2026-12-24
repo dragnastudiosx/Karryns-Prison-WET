@@ -1,0 +1,586 @@
+{
+  "_ayuda": [
+    "Frases del registro de combate contra animales. Solo se usan en combate normal, no en las escenas del establo.",
+    "Pon las frases en dogman, pigman o horseman. En any van las que sirven para cualquier animal.",
+    "%1 es quien hace la accion y %2 quien la recibe. En las acciones de KARRYN, %1 es Karryn y %2 el animal.",
+    "Si la lista esta vacia sale la frase normal del juego. skills son los ids de las habilidades: no hace falta tocarlos.",
+    "Para ver los cambios hay que reiniciar el juego."
+  ],
+  "slots": [
+    {
+      "label": "ATAQUE: zarpazo",
+      "skills": [
+        1259
+      ],
+      "any": [],
+      "dogman": [
+        "%1 snaps at %2 with bared fangs!",
+        "%1 lunges and bites at %2's arm!",
+        "%1 darts in and nips at %2!"
+      ],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ATAQUE: zarpazo doble",
+      "skills": [
+        1260
+      ],
+      "any": [],
+      "dogman": [
+        "%1 jumps up and rakes %2 with both paws!",
+        "%1 tears into %2 in a snarling frenzy!"
+      ],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ATAQUE: da vueltas",
+      "skills": [
+        1261
+      ],
+      "any": [],
+      "dogman": [
+        "%1 circles %2, growling low.",
+        "%1 paces around %2, sniffing the air.",
+        "%1 keeps its distance, watching %2 with its ears flat."
+      ],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ATAQUE: prepara la carga",
+      "skills": [
+        1174
+      ],
+      "any": [],
+      "dogman": [
+        "\\C[10]%1 crouches low and bares its teeth!",
+        "\\C[10]%1 stops barking and tenses up!"
+      ],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ATAQUE: placaje",
+      "skills": [
+        1175
+      ],
+      "any": [],
+      "dogman": [
+        "%1 leaps at %2 and tries to knock her down!",
+        "%1 launches itself at %2's chest!"
+      ],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ATAQUE: tira de la ropa",
+      "skills": [
+        1238
+      ],
+      "any": [],
+      "dogman": [
+        "%1 sinks its teeth into %2's clothes and tugs!",
+        "%1 clamps its jaws on %2's clothes and shakes its head!"
+      ],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ATAQUE: golpe",
+      "skills": [
+        1212
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [
+        "%1 rams %2 with its snout!",
+        "%1 slams its bulk into %2!",
+        "%1 butts %2 with its head!"
+      ],
+      "horseman": [
+        "%1 kicks at %2 with a front hoof!",
+        "%1 shoves %2 hard with its muzzle!",
+        "%1 stamps at %2's feet!"
+      ]
+    },
+    {
+      "label": "ATAQUE: prepara la carga",
+      "skills": [
+        1169
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [
+        "\\C[10]%1 snorts and paws at the ground!",
+        "\\C[10]%1 lowers its head and stops moving!"
+      ],
+      "horseman": []
+    },
+    {
+      "label": "ATAQUE: embestida",
+      "skills": [
+        1170
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [
+        "%1 squeals and charges straight at %2!",
+        "%1 barrels towards %2, trying to bowl her over!"
+      ],
+      "horseman": []
+    },
+    {
+      "label": "ATAQUE: aparta la alabarda caída",
+      "skills": [
+        1240
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [
+        "%1 shoves %2's fallen halberd away with its snout!"
+      ],
+      "horseman": []
+    },
+    {
+      "label": "ATAQUE: cabezazo",
+      "skills": [
+        1227
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": [
+        "%1 tosses its head and slams it into %2!",
+        "%1 swings its neck into %2!"
+      ]
+    },
+    {
+      "label": "ATAQUE: golpe fuerte (enfadado)",
+      "skills": [
+        1242
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": [
+        "%1 rears up and brings both hooves down on %2!",
+        "%1 screams and tramples at %2!"
+      ]
+    },
+    {
+      "label": "ATAQUE: golpe fuerte",
+      "skills": [
+        1234
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": [
+        "%1 turns and lashes out at %2 with its hind legs!",
+        "%1 bucks and kicks at %2!"
+      ]
+    },
+    {
+      "label": "ATAQUE: prepara la carga",
+      "skills": [
+        1180
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": [
+        "\\C[10]%1 rears up and neighs loudly!",
+        "\\C[10]%1 stamps the ground, nostrils flaring!"
+      ]
+    },
+    {
+      "label": "ATAQUE: carga con onda",
+      "skills": [
+        1181
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": [
+        "%1 rears up and crashes down, shaking the ground under %2!!",
+        "%1 slams its hooves down, sending %2 stumbling!!"
+      ]
+    },
+    {
+      "label": "ANIMAL: besa",
+      "skills": [
+        1512,
+        1513
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ANIMAL: pechos",
+      "skills": [
+        1517
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ANIMAL: pezones",
+      "skills": [
+        1518
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ANIMAL: clítoris",
+      "skills": [
+        1519,
+        1529
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ANIMAL: vagina",
+      "skills": [
+        1520
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ANIMAL: trasero",
+      "skills": [
+        1521
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ANIMAL: ano",
+      "skills": [
+        1522
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ANIMAL: boca",
+      "skills": [
+        1531
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ANIMAL: azote",
+      "skills": [
+        1533
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ANIMAL: mira a Karryn",
+      "skills": [
+        1456,
+        1457,
+        1458,
+        1459,
+        1460,
+        1461,
+        1462,
+        1463,
+        1464,
+        1465,
+        1466,
+        1467,
+        1468,
+        1482,
+        1483,
+        1484,
+        1485,
+        1486
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ANIMAL: mira a Karryn excitado",
+      "skills": [
+        1469,
+        1470,
+        1471,
+        1472,
+        1473,
+        1474,
+        1475,
+        1476,
+        1477,
+        1478,
+        1479,
+        1480,
+        1481,
+        1487,
+        1488,
+        1489,
+        1490,
+        1491
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ANIMAL: habla (sonidos)",
+      "skills": [
+        1408,
+        1409,
+        1410,
+        1411,
+        1412
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ANIMAL: habla excitado (sonidos)",
+      "skills": [
+        1413,
+        1414,
+        1415,
+        1416,
+        1417
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ANIMAL: empieza una pose",
+      "skills": [
+        1605,
+        1611,
+        1614,
+        1615,
+        1616,
+        1617
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ANIMAL: se une a una pose",
+      "skills": [
+        1701,
+        1702,
+        1703,
+        1704,
+        1705,
+        1706,
+        1750,
+        1751,
+        1752
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ANIMAL: se corre fuera",
+      "skills": [
+        1376,
+        1378,
+        1381,
+        1382,
+        1383,
+        1385,
+        1386,
+        1388,
+        1389,
+        1390,
+        1391,
+        1394,
+        1395
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ANIMAL: se corre dentro",
+      "skills": [
+        1377,
+        1379
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "ANIMAL: se corre en la boca",
+      "skills": [
+        1380
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "KARRYN: besa",
+      "skills": [
+        1010,
+        1011
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "KARRYN: mira la polla",
+      "skills": [
+        1067
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "KARRYN: acaricia la polla",
+      "skills": [
+        1042
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "KARRYN: paja",
+      "skills": [
+        1017,
+        1018
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "KARRYN: rimjob",
+      "skills": [
+        1045,
+        1046
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "KARRYN: mamada",
+      "skills": [
+        1049,
+        1050
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "KARRYN: tetas",
+      "skills": [
+        1053,
+        1054
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "KARRYN: pies",
+      "skills": [
+        1057,
+        1058
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "KARRYN: anal",
+      "skills": [
+        1072,
+        1073
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "KARRYN: vaginal",
+      "skills": [
+        1076,
+        1077
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    },
+    {
+      "label": "KARRYN: invita a unirse",
+      "skills": [
+        1781,
+        1782,
+        1783,
+        1784,
+        1785,
+        1786,
+        1787
+      ],
+      "any": [],
+      "dogman": [],
+      "pigman": [],
+      "horseman": []
+    }
+  ]
+}

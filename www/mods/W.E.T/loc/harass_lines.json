@@ -1,0 +1,295 @@
+{
+  "names": {
+    "prisoner": "Prisoner", "nerd": "Nerd", "goblin": "Goblin", "lizardman": "Lizardman", "werewolf": "Werewolf",
+    "orc": "Orc", "yeti": "Yeti", "thug": "Thug", "homeless": "Homeless", "slime": "Slime", "guard": "Guard"
+  },
+  "adjectives": {
+    "any": ["Grabby", "Handsy", "Sneaky", "Pervy", "Bold", "Sweaty", "Drunk", "Shameless"],
+    "proud": ["Reckless", "Suicidal", "Grabby", "Sneaky", "Stupid"],
+    "nympho": ["Lucky", "Eager", "Handsy", "Horny", "Grinning"]
+  },
+  "race": {
+    "goblin": [
+      "Hehehe! Perfect height for this!",
+      "Little goblin, big hands! Hehe!",
+      "Boss said hands off. Boss isn't here! Hehehe!",
+      "Shiny warden! Goblin wants a squeeze!"
+    ],
+    "orc": [
+      "Orc sees. Orc grabs. Simple.",
+      "Hrrgh. Soft human. Orc likes.",
+      "You walk past orc like that? Orc takes payment."
+    ],
+    "lizardman": [
+      "Hsss... warm-blooded and so soft...",
+      "Hold still, warmblood. Just a taste. Hsss.",
+      "Your scent gave you away, Warden. Hsss..."
+    ],
+    "werewolf": [
+      "Grrr... I could smell you from across the cave.",
+      "You smell like heat, Warden. Don't blame the wolf.",
+      "Arooo~! Come here, pretty thing!"
+    ],
+    "yeti": [
+      "HRRMMM. SMALL WARM HUMAN.",
+      "HRRMM! SOFT! YETI LIKES SOFT!"
+    ],
+    "prisoner": [
+      "Sorry Warden, my hand slipped. Twice.",
+      "Been locked up for years. You can't blame me!",
+      "Just checking if you're real, boss lady."
+    ],
+    "nerd": [
+      "F-for science! Purely for science!",
+      "I-I calculated the odds of getting caught. Worth it!",
+      "I've only seen these in drawings...!"
+    ],
+    "homeless": [
+      "Nobody gives me nothin'. So I take a little.",
+      "Ain't touched a lady in ten winters. C'mere.",
+      "Spare a squeeze for a poor old man?"
+    ],
+    "thug": [
+      "Toll's due, Warden. I'm collecting.",
+      "Walk my turf like that and you pay up.",
+      "Nice and slow, sweetheart. Don't fight it."
+    ]
+  },
+  "npc": {
+    "boobs": {
+      "any": [
+        "Those things are just begging to be grabbed!",
+        "Hey Warden, let me weigh these for you.",
+        "Gotcha! Oh man, they're even heavier up close!",
+        "Can't walk past these without a squeeze!"
+      ],
+      "naked": [
+        "Walking around with these out? Don't mind if I do!",
+        "No uniform? Then nothing's stopping me!",
+        "You're practically handing them to me, Warden!"
+      ]
+    },
+    "nipples": {
+      "any": [
+        "Look at that, they're already poking out.",
+        "Let me give these a little pinch...",
+        "Hard already? Warden, you naughty thing."
+      ],
+      "naked": [
+        "Nipples out in the open... rude not to play with them.",
+        "Pinch, pinch! Hehe, she twitched!"
+      ]
+    },
+    "butt": {
+      "any": [
+        "That ass has been teasing me since you walked in!",
+        "Gotta grab a handful of that rear!",
+        "Squeeze! Hah! Firm and juicy!",
+        "Sorry Warden, my hand got lost back here."
+      ],
+      "naked": [
+        "Bare ass on display? I'm only human!",
+        "Nothing covering it, so it must be public property!"
+      ]
+    },
+    "anal": {
+      "any": [
+        "Let's see what's back here...",
+        "Bend a little, Warden. Just a finger.",
+        "Tight little hole... let me poke it."
+      ],
+      "naked": [
+        "With nothing in the way, I couldn't help it!",
+        "Just slipping a finger in. Don't squeal now."
+      ]
+    },
+    "pussy": {
+      "any": [
+        "No panties? Then I'm going straight for it!",
+        "Let me check how wet the Warden is...",
+        "Ooh, warm down here. Very warm."
+      ],
+      "naked": [
+        "Naked and dripping? You WANT this!",
+        "Let's see if the Warden's as wet as she looks."
+      ]
+    },
+    "clit": {
+      "any": [
+        "Found the button! Let's press it!",
+        "Right here, yeah? Rub rub rub...",
+        "Let's see how fast I can make her squeak."
+      ],
+      "naked": [
+        "Everything's out, so I'm going for the good spot!",
+        "Little button's all swollen. Let me help."
+      ]
+    },
+    "kiss": {
+      "any": [
+        "C'mere, give us a kiss, Warden!",
+        "Mwah! Couldn't resist those lips!",
+        "One little kiss! Just one! Mmmph!"
+      ],
+      "naked": [
+        "Naked AND kissable? Best day of my life!",
+        "Gimme those lips, gorgeous!"
+      ]
+    }
+  },
+  "slime": {
+    "any": ["*squelch*", "*blorp*", "*glorp glorp*", "*wobbles closer*"],
+    "boobs": ["*squelch* *wraps around her chest*", "*blorp* *jiggles against her breasts*"],
+    "nipples": ["*splrrt* *sucks at her nipples*", "*glorp* *tendrils curl around her nipples*"],
+    "butt": ["*squelch* *slides up her rear*", "*blorp blorp* *clings to her butt*"],
+    "anal": ["*splrrt* *squirms between her cheeks*", "*glorp* *probes her backside*"]
+  },
+  "karryn": {
+    "proud": {
+      "top": [
+        { "t": "HANDS OFF! Touch me again and you'll lose them!", "f": "eyes oko1 eyebrows oko1 mouth mu1", "a": "defend" },
+        { "t": "You filthy animal! Get away from me!", "f": "eyes jito1 eyebrows oko2 mouth ku2 hoppe 3", "a": "cover" },
+        { "t": "How DARE you touch the Warden like that!", "f": "eyes oko1 eyebrows oko2 mouth ku1", "a": "defend" },
+        { "t": "Next time you grab me, it'll be the last thing you do.", "f": "eyes jito2 eyebrows kiri2 mouth ku1", "a": "hip" }
+      ],
+      "bottom": [
+        { "t": "Did you just... GRAB me?! Back off, now!", "f": "eyes oko1 eyebrows oko1 mouth mu1", "a": "hip" },
+        { "t": "Get your hand off my rear before I break it!", "f": "eyes jito1 eyebrows oko2 mouth ku2 hoppe 3", "a": "defend" },
+        { "t": "Disgusting. You'll be scrubbing latrines for this.", "f": "eyes jito2 eyebrows kiri2 mouth ku1", "a": "hip" }
+      ],
+      "front": [
+        { "t": "Th-there?! You- you degenerate! Get OFF!", "f": "eyes jito1 eyebrows oko2 mouth ku2 hoppe 3", "a": "cover" },
+        { "t": "You'll regret touching me there. I swear it!", "f": "eyes oko1 eyebrows oko2 mouth ku1", "a": "cover" },
+        { "t": "Nngh-! Don't you dare- get your filthy fingers away!", "f": "eyes sitayoko2 eyebrows oko2 mouth ku1 hoppe 3", "a": "cover" }
+      ],
+      "kiss": [
+        { "t": "Pfah! Disgusting! Don't ever put your mouth near me!", "f": "eyes oko1 eyebrows oko1 mouth mu1", "a": "face" },
+        { "t": "You- kissed- ugh! I'll have you whipped for that!", "f": "eyes jito1 eyebrows oko2 mouth ku2 hoppe 3", "a": "face" }
+      ],
+      "naked": [
+        { "t": "Just because I'm like this doesn't make me yours!", "f": "eyes jito1 eyebrows oko2 mouth ku2 hoppe 3", "a": "cover" },
+        { "t": "Eyes AND hands off! I'm still your Warden!", "f": "eyes oko1 eyebrows oko2 mouth ku1", "a": "cover" }
+      ]
+    },
+    "cracked": {
+      "top": [
+        { "t": "S-stop that... I said stop... nngh...", "f": "eyes sitayoko2 eyebrows koma2 mouth ku1 hoppe 3", "a": "defend" },
+        { "t": "Get away... before I... before I...", "f": "eyes urumae1 eyebrows koma2 mouth mu2 hoppe 3", "a": "cover" },
+        { "t": "Why is my body... no. Hands off, now!", "f": "eyes jito1 eyebrows oko1 mouth ku2 hoppe 3", "a": "defend" }
+      ],
+      "bottom": [
+        { "t": "Ah-! D-don't squeeze it like that...", "f": "eyes sitayoko1 eyebrows koma2 mouth ku2 hoppe 2", "a": "hip" },
+        { "t": "Let go... I'm warning you... ngh...", "f": "eyes sitayoko2 eyebrows koma2 mouth ku1 hoppe 3", "a": "defend" }
+      ],
+      "front": [
+        { "t": "Hahh-! N-not there! Anywhere but there...", "f": "eyes urumae1 eyebrows koma2 mouth mu2 hoppe 3", "a": "cover" },
+        { "t": "Stop... please... I can't think when you...", "f": "eyes sitayoko2 eyebrows koma2 mouth ku1 hoppe 3", "a": "cover" }
+      ],
+      "kiss": [
+        { "t": "Mmph-! ...D-don't do that again. I mean it.", "f": "eyes sitayoko2 eyebrows koma2 mouth ku1 hoppe 3", "a": "face" },
+        { "t": "Why didn't I pull away... damn it...", "f": "eyes urumae1 eyebrows koma2 mouth mu2 hoppe 3", "a": "face" }
+      ],
+      "naked": [
+        { "t": "Don't look... don't touch... I'm still the Warden...", "f": "eyes urumae1 eyebrows koma2 mouth mu2 hoppe 3", "a": "cover" },
+        { "t": "This is my own fault... but that doesn't mean you can...!", "f": "eyes sitayoko2 eyebrows koma2 mouth ku1 hoppe 3", "a": "cover" }
+      ]
+    },
+    "normal": {
+      "top": [
+        { "t": "Kyah! Hey! Watch where you put your hands!", "f": "eyes sitayoko1 eyebrows koma2 mouth ku2 hoppe 1", "a": "defend" },
+        { "t": "W-what do you think you're doing?!", "f": "eyes yoko1 eyebrows koma1 mouth ku1 hoppe 1", "a": "cover" },
+        { "t": "Hands to yourself! ...Honestly, these men.", "f": "eyes sita1 eyebrows koma2 mouth ku1 hoppe 1", "a": "defend" }
+      ],
+      "bottom": [
+        { "t": "Eek! Don't grab my butt out of nowhere!", "f": "eyes sitayoko1 eyebrows koma1 mouth ho1 hoppe 1", "a": "hip" },
+        { "t": "H-hey! That's a very rude place to put your hand!", "f": "eyes sitayoko1 eyebrows koma2 mouth ku2 hoppe 1", "a": "hip" }
+      ],
+      "front": [
+        { "t": "Hyaah?! N-not there! That's crossing the line!", "f": "eyes sitayoko2 eyebrows koma2 mouth ku1 hoppe 3", "a": "cover" },
+        { "t": "Nngh...! Stop that this instant!", "f": "eyes sitayoko1 eyebrows koma2 mouth ku2 hoppe 2", "a": "cover" }
+      ],
+      "kiss": [
+        { "t": "Mmph?! ...Did you just steal a kiss from me?!", "f": "eyes yoko1 eyebrows koma1 mouth ho1 hoppe 1", "a": "face" },
+        { "t": "Ugh, warn a girl first! ...No, don't warn me! Don't do it!", "f": "eyes sita1 eyebrows koma2 mouth ku1 hoppe 1", "a": "face" }
+      ],
+      "naked": [
+        { "t": "I know how I look right now, but that's no excuse!", "f": "eyes sitayoko2 eyebrows koma2 mouth ku1 hoppe 3", "a": "cover" },
+        { "t": "S-stop! I'm embarrassed enough already!", "f": "eyes sitayoko1 eyebrows koma2 mouth ku2 hoppe 2", "a": "cover" }
+      ]
+    },
+    "slutty": {
+      "top": [
+        { "t": "Hmm? Couldn't help yourself? I can't blame you.", "f": "eyes sadoyoko2 eyebrows nico2 mouth pero1 hoppe 1", "a": "hip" },
+        { "t": "Squeeze them properly if you're going to do it.", "f": "eyes sadoyoko1 eyebrows sado2 mouth nico4 hoppe 1", "a": "hairhip" },
+        { "t": "Ahn~ So rough. You've been saving that up, haven't you?", "f": "eyes sadoyoko2 eyebrows nico2 mouth wara1 hoppe 2", "a": "hair" }
+      ],
+      "bottom": [
+        { "t": "Oh? Like what you're holding back there?", "f": "eyes sadoyoko2 eyebrows nico2 mouth pero1 hoppe 1", "a": "hip" },
+        { "t": "Bold. I like bold. Don't get used to it.", "f": "eyes yoko2 eyebrows nico1 mouth nico2", "a": "hip" }
+      ],
+      "front": [
+        { "t": "Mmh~ Right there... you know exactly what you're doing.", "f": "eyes sadoyoko2 eyebrows nico2 mouth wara1 hoppe 2", "a": "hair" },
+        { "t": "Ahh~ Not bad. Not bad at all...", "f": "eyes sadoyoko1 eyebrows sado2 mouth nico4 hoppe 1", "a": "hairhip" }
+      ],
+      "kiss": [
+        { "t": "Mmh. Sloppy. Try again some other time.", "f": "eyes sadoyoko2 eyebrows nico2 mouth pero1 hoppe 1", "a": "hip" },
+        { "t": "Stealing kisses from the Warden? Cheeky.", "f": "eyes yoko2 eyebrows nico1 mouth nico2", "a": "hip" }
+      ],
+      "naked": [
+        { "t": "Well, I did leave everything out in the open...", "f": "eyes sadoyoko2 eyebrows nico2 mouth wara1 hoppe 2", "a": "hairhip" },
+        { "t": "Go ahead, look all you want. Touching costs extra.", "f": "eyes sadoyoko1 eyebrows sado2 mouth nico4 hoppe 1", "a": "hip" }
+      ]
+    },
+    "nympho": {
+      "top": [
+        { "t": "Ahhn~ Yes, grab them harder~", "f": "eyes heartyoko1 eyebrows maso1 mouth pero2 hoppe 2", "a": "hair" },
+        { "t": "Mmm~ Finally someone with some guts~", "f": "eyes heartyoko2 eyebrows nico3 mouth pero3 hoppe 2", "a": "hairhip" },
+        { "t": "Is that all? You can use both hands, you know~", "f": "eyes heartyoko1 eyebrows nico2 mouth pero1 hoppe 2", "a": "hip" }
+      ],
+      "bottom": [
+        { "t": "Ahh~ Squeeze it again~ Harder~", "f": "eyes heartyoko1 eyebrows maso1 mouth pero2 hoppe 2", "a": "hip" },
+        { "t": "Mmh~ Your hand fits perfectly back there~", "f": "eyes heartyoko2 eyebrows nico3 mouth pero4 hoppe 1", "a": "hairhip" }
+      ],
+      "front": [
+        { "t": "Hahh~ Yes~ Right there, don't stop~", "f": "eyes heartyoko1 eyebrows maso1 mouth pero2 hoppe 2", "a": "hair" },
+        { "t": "Ahhn~ You're making me so wet~ More~", "f": "eyes heartyoko2 eyebrows nico3 mouth pero3 hoppe 2", "a": "hair" },
+        { "t": "Mmm~ Is that all? I was just getting started~", "f": "eyes heartyoko1 eyebrows nico2 mouth pero1 hoppe 2", "a": "hip" }
+      ],
+      "kiss": [
+        { "t": "Mmmh~ More~ Use your tongue next time~", "f": "eyes heartyoko2 eyebrows nico3 mouth pero3 hoppe 2", "a": "hair" },
+        { "t": "Ahh~ What a greedy mouth~ I like it~", "f": "eyes heartyoko1 eyebrows nico2 mouth pero1 hoppe 2", "a": "hip" }
+      ],
+      "naked": [
+        { "t": "Mmm~ I walk around like this for a reason, you know~", "f": "eyes heartyoko1 eyebrows maso1 mouth pero2 hoppe 2", "a": "hairhip" },
+        { "t": "Ahhn~ Everyone can see you touching me~ Keep going~", "f": "eyes heartyoko2 eyebrows nico3 mouth pero3 hoppe 2", "a": "hair" }
+      ]
+    }
+  },
+  "after": {
+    "proud": [
+      "Y-yes ma'am! Sorry ma'am! Never again!",
+      "Eep! I'm going, I'm going!",
+      "Worth it. ...Totally worth it."
+    ],
+    "cracked": [
+      "Heh. You didn't pull away very fast, Warden.",
+      "Your mouth says no, but your face...",
+      "I'll take that as a 'maybe next time'."
+    ],
+    "normal": [
+      "Hehe, sorry! Couldn't help it!",
+      "Totally an accident, Warden. Swear on my mother.",
+      "Ow, ow! Fine, I'm sorry!"
+    ],
+    "slutty": [
+      "D-damn... I think I'm in love.",
+      "Same time tomorrow, Warden?",
+      "Wait till the boys hear about this!"
+    ],
+    "nympho": [
+      "W-wait, you liked that?! This prison is amazing!",
+      "I... I don't think I can walk right now.",
+      "Holy hell. I'm never leaving this cave."
+    ]
+  }
+}

@@ -1,0 +1,1109 @@
+{
+  "_help": "Objetos de la tienda de Nami. Los ids de armadura salen del orden de la lista (501 en adelante): anade objetos solo al final para no romper partidas. type: Bracelet, Ring, Earrings, Necklace, Misc, Consumable. rarity: bronze, silver, gold, platinum, lewd, cursed, supply (consumibles: consumable, daily, icon, fx.use). Efectos en js/37_nami_shop.js.",
+  "greeting": {
+    "t": "Take your time, Chief Warden. Everything here is from my private collection.",
+    "f": "eyes default eyebrows relax mouth smile"
+  },
+  "lines": {
+    "browse": {
+      "t": "See something you like?",
+      "f": "eyes default_look_right eyebrows relax mouth smile"
+    },
+    "cursed": {
+      "t": "Careful with that one. It takes as much as it gives.",
+      "f": "eyes default eyebrows angry glasses white mouth kawaii"
+    },
+    "lewd": {
+      "t": "Oh? I knew you'd stop at that shelf.",
+      "f": "eyes closed_one_closed_one_open eyebrows wink mouth kawaii blush on"
+    },
+    "broke": {
+      "t": "You can't afford that. I don't do credit. Usually.",
+      "f": "eyes closed eyebrows relax mouth default"
+    },
+    "owned": {
+      "t": "You already have that one, Chief Warden.",
+      "f": "eyes default eyebrows default mouth talk"
+    },
+    "bought": {
+      "t": "Excellent choice. Equip it from your office.",
+      "f": "eyes closed_happy eyebrows relax mouth smile"
+    },
+    "bought_lewd": {
+      "t": "I'd love to see that on you. Equip it from your office~",
+      "f": "eyes closed_one_closed_one_open eyebrows wink mouth kawaii blush on"
+    },
+    "bought_cursed": {
+      "t": "No refunds. Don't say I didn't warn you.",
+      "f": "eyes default eyebrows angry glasses white mouth kawaii"
+    },
+    "bought_top": {
+      "t": "That's the good stuff. Fort Ganon has never seen anything like it.",
+      "f": "eyes closed_happy eyebrows surprise mouth open"
+    }
+  },
+  "items": [
+    {
+      "name": "Worn Boxing Wraps",
+      "type": "Bracelet",
+      "rarity": "bronze",
+      "price": 600,
+      "flavor": "They've seen a lot of sparring. Good for hitting things and running away.",
+      "fx": {
+        "plus": {
+          "str": 5,
+          "agi": 5
+        }
+      }
+    },
+    {
+      "name": "Fencer's Thread",
+      "type": "Bracelet",
+      "rarity": "bronze",
+      "price": 600,
+      "flavor": "A knotted cord that fencers tie on for focus. It actually seems to work.",
+      "fx": {
+        "plus": {
+          "dex": 5,
+          "mind": 5
+        }
+      }
+    },
+    {
+      "name": "Coffee-Stained Band",
+      "type": "Ring",
+      "rarity": "bronze",
+      "price": 800,
+      "flavor": "Found at the bottom of a mug on the night shift. It keeps you going.",
+      "fx": {
+        "fatigue": 0.92
+      }
+    },
+    {
+      "name": "Clerk's Signet",
+      "type": "Ring",
+      "rarity": "bronze",
+      "price": 1000,
+      "flavor": "Stamp a document with this and fewer people ask for a bribe.",
+      "fx": {
+        "edictCost": 0.95
+      }
+    },
+    {
+      "name": "Foam Earplugs",
+      "type": "Earrings",
+      "rarity": "bronze",
+      "price": 700,
+      "flavor": "They block out most of what the inmates shout at you.",
+      "fx": {
+        "el": {
+          "talk": -0.12
+        },
+        "plus": {
+          "end": 3
+        }
+      }
+    },
+    {
+      "name": "Tinted Studs",
+      "type": "Earrings",
+      "rarity": "bronze",
+      "price": 700,
+      "flavor": "Tiny mirrors that catch wandering eyes before they reach you.",
+      "fx": {
+        "el": {
+          "sight": -0.12
+        },
+        "plus": {
+          "dex": 3
+        }
+      }
+    },
+    {
+      "name": "Reinforced Button",
+      "type": "Necklace",
+      "rarity": "bronze",
+      "price": 900,
+      "flavor": "A spare collar button on a chain. Your uniform needs all the help it can get.",
+      "fx": {
+        "durability": 10,
+        "el": {
+          "strip": -0.1
+        }
+      }
+    },
+    {
+      "name": "Lucky Whistle",
+      "type": "Necklace",
+      "rarity": "bronze",
+      "price": 700,
+      "flavor": "Nobody comes when you blow it, but it steadies your hand.",
+      "fx": {
+        "xplus": {
+          "hit": 0.1
+        },
+        "plus": {
+          "mind": 3
+        }
+      }
+    },
+    {
+      "name": "Spare Hair Ties",
+      "type": "Misc",
+      "rarity": "bronze",
+      "price": 500,
+      "flavor": "Tie your hair back and catch your breath. A small thing that helps.",
+      "fx": {
+        "xplus": {
+          "staRegen": 0.01,
+          "enRegen": 0.01
+        }
+      }
+    },
+    {
+      "name": "Nami's Thermos",
+      "type": "Misc",
+      "rarity": "bronze",
+      "price": 900,
+      "flavor": "Still warm. Don't ask what the tea is made of.",
+      "fx": {
+        "rest": 6,
+        "item": 0.1
+      }
+    },
+    {
+      "name": "Silver Fencing Cuff",
+      "type": "Bracelet",
+      "rarity": "silver",
+      "price": 2800,
+      "flavor": "Balanced for a wrist that never misses.",
+      "fx": {
+        "plus": {
+          "dex": 12
+        },
+        "xplus": {
+          "hit": 0.15
+        }
+      }
+    },
+    {
+      "name": "Stopwatch Band",
+      "type": "Bracelet",
+      "rarity": "silver",
+      "price": 2800,
+      "flavor": "Teaches you how long a second really is. Long enough to step aside.",
+      "fx": {
+        "plus": {
+          "agi": 12
+        },
+        "xrate": {
+          "eva": 1.08
+        }
+      }
+    },
+    {
+      "name": "Duelist's Loop",
+      "type": "Ring",
+      "rarity": "silver",
+      "price": 3500,
+      "flavor": "Worn by people who only needed one good hit.",
+      "fx": {
+        "xrate": {
+          "crit": 1.2
+        },
+        "critDmg": 1.08
+      }
+    },
+    {
+      "name": "Counterweight",
+      "type": "Ring",
+      "rarity": "silver",
+      "price": 3200,
+      "flavor": "A heavy ring that turns every block into a punch.",
+      "fx": {
+        "xplus": {
+          "cnt": 0.08
+        },
+        "plus": {
+          "str": 5
+        }
+      }
+    },
+    {
+      "name": "Field Radio Studs",
+      "type": "Earrings",
+      "rarity": "silver",
+      "price": 3000,
+      "flavor": "Constant static. You stop noticing a lot of other things as well.",
+      "fx": {
+        "el": {
+          "talk": -0.1,
+          "sight": -0.1,
+          "strip": -0.1
+        }
+      }
+    },
+    {
+      "name": "Mess Hall Token",
+      "type": "Earrings",
+      "rarity": "silver",
+      "price": 2500,
+      "flavor": "The cook gives you the good portions when he sees these.",
+      "fx": {
+        "food": 0.2,
+        "item": 0.2
+      }
+    },
+    {
+      "name": "Moonsilver Chain",
+      "type": "Necklace",
+      "rarity": "silver",
+      "price": 3200,
+      "flavor": "Cool against the skin, even after a long fight.",
+      "fx": {
+        "xplus": {
+          "enRegen": 0.02
+        },
+        "plus": {
+          "mind": 8
+        }
+      }
+    },
+    {
+      "name": "Iron Will Pendant",
+      "type": "Necklace",
+      "rarity": "silver",
+      "price": 4000,
+      "flavor": "A weight around your neck that reminds you who is in charge.",
+      "fx": {
+        "srate": {
+          "wpRegen": 1.25,
+          "wpDef": 1.1
+        }
+      }
+    },
+    {
+      "name": "Scholar's Monocle",
+      "type": "Misc",
+      "rarity": "silver",
+      "price": 4500,
+      "flavor": "You learn more from every fight. Mostly about what not to do.",
+      "fx": {
+        "srate": {
+          "exp": 1.1
+        },
+        "growth": 1.1
+      }
+    },
+    {
+      "name": "Field Medic Kit",
+      "type": "Misc",
+      "rarity": "silver",
+      "price": 3000,
+      "flavor": "Bandages, ointment and a very firm bedside manner.",
+      "fx": {
+        "srate": {
+          "recovery": 1.25
+        },
+        "rest": 8
+      }
+    },
+    {
+      "name": "Warden's Gauntlet",
+      "type": "Bracelet",
+      "rarity": "gold",
+      "price": 12000,
+      "flavor": "Made for a warden who settles her disputes personally.",
+      "fx": {
+        "rate": {
+          "str": 1.2
+        },
+        "critDmg": 1.15
+      }
+    },
+    {
+      "name": "Wellspring Bangle",
+      "type": "Bracelet",
+      "rarity": "gold",
+      "price": 11000,
+      "flavor": "Nobody knows where the energy comes from. Nobody is complaining.",
+      "fx": {
+        "plus": {
+          "stamina": 400
+        },
+        "xplus": {
+          "staRegen": 0.03
+        }
+      }
+    },
+    {
+      "name": "Golden Viper",
+      "type": "Ring",
+      "rarity": "gold",
+      "price": 12000,
+      "flavor": "It coils around your finger and strikes before you decide to.",
+      "fx": {
+        "rate": {
+          "dex": 1.15,
+          "agi": 1.12
+        }
+      }
+    },
+    {
+      "name": "Treasurer's Seal",
+      "type": "Ring",
+      "rarity": "gold",
+      "price": 15000,
+      "flavor": "Every contract in the prison becomes a little kinder to you.",
+      "fx": {
+        "income": 1.15,
+        "edictCost": 0.9
+      }
+    },
+    {
+      "name": "Ward of Composure",
+      "type": "Earrings",
+      "rarity": "gold",
+      "price": 10000,
+      "flavor": "Let them talk and let them stare. You don't even blink.",
+      "fx": {
+        "el": {
+          "talk": -0.25,
+          "sight": -0.25
+        }
+      }
+    },
+    {
+      "name": "Aegis Pendant",
+      "type": "Necklace",
+      "rarity": "gold",
+      "price": 13000,
+      "flavor": "Blades slide off the air around you. Very disappointing for the blades.",
+      "fx": {
+        "el": {
+          "slash": -0.15,
+          "pierce": -0.15,
+          "blunt": -0.15
+        }
+      }
+    },
+    {
+      "name": "Quartermaster's Ledger",
+      "type": "Misc",
+      "rarity": "gold",
+      "price": 14000,
+      "flavor": "Decrees practically write themselves. Your accountant will need a raise.",
+      "fx": {
+        "edictPoints": 1,
+        "expense": 100
+      }
+    },
+    {
+      "name": "Trainer's Whistle",
+      "type": "Misc",
+      "rarity": "gold",
+      "price": 15000,
+      "flavor": "Blow it and your body remembers it has more to give.",
+      "fx": {
+        "growth": 1.25
+      }
+    },
+    {
+      "name": "Otherworld Engine",
+      "type": "Necklace",
+      "rarity": "platinum",
+      "price": 40000,
+      "flavor": "It hums against your chest. Where Nami comes from, this is a watch battery.",
+      "fx": {
+        "rate": {
+          "str": 1.12,
+          "dex": 1.12,
+          "agi": 1.12,
+          "end": 1.12,
+          "mind": 1.12
+        }
+      }
+    },
+    {
+      "name": "Warden's Absolute",
+      "type": "Ring",
+      "rarity": "platinum",
+      "price": 45000,
+      "flavor": "Wear this and every inmate, clerk and supplier quietly falls in line.",
+      "fx": {
+        "order": 2,
+        "edictCost": 0.8,
+        "expense": -100
+      }
+    },
+    {
+      "name": "Perfect Reflex Cuff",
+      "type": "Bracelet",
+      "rarity": "platinum",
+      "price": 38000,
+      "flavor": "It moves your arm before you know you're in danger. A little unsettling.",
+      "fx": {
+        "xrate": {
+          "eva": 1.4
+        },
+        "xplus": {
+          "cnt": 0.15,
+          "critEva": 0.2
+        }
+      }
+    },
+    {
+      "name": "Chastity Star",
+      "type": "Earrings",
+      "rarity": "platinum",
+      "price": 42000,
+      "flavor": "A holy relic from far away. Nami had to look up what it was for.",
+      "fx": {
+        "el": {
+          "talk": -0.3,
+          "sight": -0.3,
+          "strip": -0.3,
+          "petting": -0.3,
+          "sex": -0.3
+        },
+        "desire": 0.8,
+        "sens": {
+          "all": 0.8
+        }
+      }
+    },
+    {
+      "name": "Nami's Golden Ticket",
+      "type": "Misc",
+      "rarity": "platinum",
+      "price": 50000,
+      "flavor": "Good for one of everything, forever. She swears she doesn't have another.",
+      "fx": {
+        "income": 1.25,
+        "growth": 1.15,
+        "srate": {
+          "exp": 1.15
+        },
+        "fatigue": 0.85
+      }
+    },
+    {
+      "name": "Love Bite Choker",
+      "type": "Necklace",
+      "rarity": "lewd",
+      "price": 2500,
+      "flavor": "Tight enough to remember it's there. Everybody looks at your neck now.",
+      "fx": {
+        "plus": {
+          "charm": 15
+        },
+        "desireArea": {
+          "mouth": 1.3
+        },
+        "sens": {
+          "mouth": 1.3
+        }
+      }
+    },
+    {
+      "name": "Nipple Bells",
+      "type": "Earrings",
+      "rarity": "lewd",
+      "price": 3000,
+      "flavor": "Not actually earrings. Everybody in the block can hear you coming.",
+      "fx": {
+        "sens": {
+          "boobs": 1.3,
+          "nipples": 1.3
+        },
+        "desireArea": {
+          "boobs": 1.25
+        },
+        "rate": {
+          "charm": 1.05
+        }
+      }
+    },
+    {
+      "name": "Honey Band",
+      "type": "Ring",
+      "rarity": "lewd",
+      "price": 4000,
+      "flavor": "Your body says yes a lot sooner than your mouth does.",
+      "fx": {
+        "desireReq": 0.85,
+        "plus": {
+          "charm": 5
+        }
+      }
+    },
+    {
+      "name": "Silk Rope Harness",
+      "type": "Misc",
+      "rarity": "lewd",
+      "price": 3500,
+      "flavor": "Worn under the uniform. Comes undone with one good pull.",
+      "fx": {
+        "rate": {
+          "charm": 1.15
+        },
+        "el": {
+          "strip": 0.2,
+          "petting": 0.1
+        }
+      }
+    },
+    {
+      "name": "Slut Stamp",
+      "type": "Bracelet",
+      "rarity": "lewd",
+      "price": 4500,
+      "flavor": "An ink stamp on the wrist. It gets you into all the best back rooms.",
+      "fx": {
+        "reaction": 25,
+        "income": 1.1
+      }
+    },
+    {
+      "name": "Vibrating Egg",
+      "type": "Misc",
+      "rarity": "lewd",
+      "price": 6000,
+      "flavor": "A remote-controlled toy. Nami kept the remote, of course.",
+      "fx": {
+        "startPleasure": 0.2,
+        "desire": 1.25,
+        "sens": {
+          "pussy": 1.2,
+          "clit": 1.2
+        }
+      }
+    },
+    {
+      "name": "Cherry Lip Tint",
+      "type": "Misc",
+      "rarity": "lewd",
+      "price": 3000,
+      "flavor": "Tastes sweet. Men seem to finish a lot harder around it.",
+      "fx": {
+        "sens": {
+          "mouth": 1.4
+        },
+        "cum": 1.3,
+        "rate": {
+          "charm": 1.05
+        }
+      }
+    },
+    {
+      "name": "Breeder's Charm",
+      "type": "Necklace",
+      "rarity": "lewd",
+      "price": 7000,
+      "flavor": "A fertility charm from Nami's homeland. It works on everybody nearby.",
+      "fx": {
+        "sens": {
+          "pussy": 1.3,
+          "anal": 1.3
+        },
+        "desireArea": {
+          "pussy": 1.35,
+          "butt": 1.2
+        },
+        "cum": 1.4
+      }
+    },
+    {
+      "name": "Waitress Garter",
+      "type": "Bracelet",
+      "rarity": "lewd",
+      "price": 5000,
+      "flavor": "It's hard to stay mad at a woman wearing one of these.",
+      "fx": {
+        "rate": {
+          "charm": 1.2
+        },
+        "anger": -15
+      }
+    },
+    {
+      "name": "Bloodpact Gauntlet",
+      "type": "Bracelet",
+      "rarity": "cursed",
+      "price": 9000,
+      "flavor": "It feeds on your strength, then hands back a lot more of it.",
+      "fx": {
+        "rate": {
+          "str": 1.5,
+          "stamina": 0.6
+        }
+      }
+    },
+    {
+      "name": "Glass Cannon",
+      "type": "Ring",
+      "rarity": "cursed",
+      "price": 10000,
+      "flavor": "One perfect blow, and every one you take back hurts twice as much.",
+      "fx": {
+        "critDmg": 1.6,
+        "xrate": {
+          "crit": 1.25
+        },
+        "rate": {
+          "end": 0.5
+        }
+      }
+    },
+    {
+      "name": "Succubus Crown",
+      "type": "Earrings",
+      "rarity": "cursed",
+      "price": 12000,
+      "flavor": "Twin horns of black gold. Everybody wants you, and you can't say no as easily.",
+      "fx": {
+        "rate": {
+          "charm": 1.6
+        },
+        "el": {
+          "talk": 0.3,
+          "sight": 0.3,
+          "petting": 0.3,
+          "sex": 0.3
+        },
+        "desire": 1.5
+      }
+    },
+    {
+      "name": "Hollow Locket",
+      "type": "Necklace",
+      "rarity": "cursed",
+      "price": 8000,
+      "flavor": "Empty inside. Your willpower pours out endlessly, and so does your energy.",
+      "fx": {
+        "srate": {
+          "wpRegen": 2
+        },
+        "rate": {
+          "energy": 0.6
+        }
+      }
+    },
+    {
+      "name": "Debtor's Coin",
+      "type": "Misc",
+      "rarity": "cursed",
+      "price": 7000,
+      "flavor": "Money flows to you from everywhere. And the bills follow right behind it.",
+      "fx": {
+        "income": 1.5,
+        "expense": 300,
+        "edictCost": 1.3
+      }
+    },
+    {
+      "name": "Insomnia Band",
+      "type": "Bracelet",
+      "rarity": "cursed",
+      "price": 9000,
+      "flavor": "You never feel tired again. You also never quite wake up.",
+      "fx": {
+        "fatigue": 0.6,
+        "rest": -30,
+        "rate": {
+          "mind": 0.7
+        }
+      }
+    },
+    {
+      "name": "Mask of the Mad Warden",
+      "type": "Necklace",
+      "rarity": "cursed",
+      "price": 15000,
+      "flavor": "It whispers that the whole prison deserves a beating. The prison agrees less and less.",
+      "fx": {
+        "rate": {
+          "str": 1.3,
+          "dex": 1.3,
+          "agi": 1.3,
+          "end": 1.3,
+          "mind": 0.25
+        },
+        "order": -2
+      }
+    },
+    {
+      "name": "Chain of Penance",
+      "type": "Ring",
+      "rarity": "cursed",
+      "price": 11000,
+      "flavor": "Nothing can hurt you much now. You just can't get out of the way anymore.",
+      "fx": {
+        "rate": {
+          "end": 2,
+          "agi": 0.3
+        },
+        "xrate": {
+          "eva": 0.5
+        }
+      }
+    },
+    {
+      "name": "Nerd's Pink Rotor",
+      "type": "Misc",
+      "rarity": "lewd",
+      "price": 5000,
+      "flavor": "Confiscated from the Nerds and improved. It stays on until you take this off.",
+      "fx": {
+        "toys": [
+          "clit"
+        ],
+        "sens": {
+          "clit": 1.3
+        },
+        "desireArea": {
+          "pussy": 1.2
+        },
+        "plus": {
+          "charm": 8
+        }
+      }
+    },
+    {
+      "name": "Nerd's Penis Dildo",
+      "type": "Misc",
+      "rarity": "lewd",
+      "price": 6000,
+      "flavor": "It always finds its way back in. No panties, the Chief Warden insisted.",
+      "fx": {
+        "toys": [
+          "pussy"
+        ],
+        "sens": {
+          "pussy": 1.3
+        },
+        "desireArea": {
+          "pussy": 1.3
+        },
+        "plus": {
+          "charm": 8
+        }
+      }
+    },
+    {
+      "name": "Nerd's Anal Beads",
+      "type": "Misc",
+      "rarity": "lewd",
+      "price": 5500,
+      "flavor": "Pull them out if you like. They'll be back the moment you stand up.",
+      "fx": {
+        "toys": [
+          "anal"
+        ],
+        "sens": {
+          "anal": 1.35
+        },
+        "desireArea": {
+          "butt": 1.3
+        },
+        "plus": {
+          "charm": 8
+        }
+      }
+    },
+    {
+      "name": "Nami's Private Collection",
+      "type": "Misc",
+      "rarity": "lewd",
+      "price": 15000,
+      "flavor": "The whole set, on one small clasp. I picked them out for you personally.",
+      "fx": {
+        "toys": [
+          "clit",
+          "pussy",
+          "anal"
+        ],
+        "sens": {
+          "clit": 1.4,
+          "pussy": 1.4,
+          "anal": 1.4
+        },
+        "desire": 1.25,
+        "rate": {
+          "charm": 1.2
+        }
+      }
+    },
+    {
+      "name": "Interrogator's Studs",
+      "type": "Earrings",
+      "rarity": "gold",
+      "price": 10500,
+      "flavor": "Two little silver hooks. They tingle every time somebody lies to her face.",
+      "fx": {
+        "el": {
+          "talk": -0.15
+        },
+        "srate": {
+          "wpAtk": 1.25
+        }
+      }
+    },
+    {
+      "name": "Matron's Locket",
+      "type": "Necklace",
+      "rarity": "gold",
+      "price": 11000,
+      "flavor": "It belonged to a war nurse. She never lost a patient, or her temper.",
+      "fx": {
+        "srate": {
+          "recovery": 1.25
+        },
+        "infFatigue": 0.75,
+        "infPatience": 0.85
+      }
+    },
+    {
+      "name": "Iron Curfew",
+      "type": "Bracelet",
+      "rarity": "platinum",
+      "price": 36000,
+      "flavor": "Forged from the old cell bars. The whole prison feels it when she raises her fist.",
+      "fx": {
+        "order": 2,
+        "el": {
+          "slash": -0.15,
+          "pierce": -0.15,
+          "blunt": -0.15
+        }
+      }
+    },
+    {
+      "name": "Master Key Ring",
+      "type": "Misc",
+      "rarity": "platinum",
+      "price": 40000,
+      "flavor": "Every door, every drawer, every ledger in the prison. Nami made copies. Of course she did.",
+      "fx": {
+        "edictCost": 0.85,
+        "edictEvery": 2
+      }
+    },
+    {
+      "name": "Nurse's Pin",
+      "type": "Misc",
+      "rarity": "silver",
+      "price": 2600,
+      "flavor": "A tiny red cross. Patients trust whoever wears it.",
+      "fx": {
+        "infGold": 1.2,
+        "infPatience": 0.85
+      }
+    },
+    {
+      "name": "Stable Bell",
+      "type": "Misc",
+      "rarity": "silver",
+      "price": 2600,
+      "flavor": "The animals come running when it rings. The buyers too.",
+      "fx": {
+        "barnSale": 1.25,
+        "barnCare": 0.85
+      }
+    },
+    {
+      "name": "Bartender's Shaker",
+      "type": "Bracelet",
+      "rarity": "gold",
+      "price": 9500,
+      "flavor": "A flick of the wrist and every drink tastes better. So do the tips.",
+      "fx": {
+        "jobs": {
+          "waitress": 1.35
+        },
+        "anger": -1
+      }
+    },
+    {
+      "name": "Receptionist's Fountain Pen",
+      "type": "Misc",
+      "rarity": "gold",
+      "price": 9500,
+      "flavor": "Gold nib, perfect ink. Visitors sign faster and pay more for the privilege.",
+      "fx": {
+        "jobs": {
+          "receptionist": 1.35
+        },
+        "plus": {
+          "mind": 10
+        }
+      }
+    },
+    {
+      "name": "Glory Hole Gloss",
+      "type": "Misc",
+      "rarity": "lewd",
+      "price": 6000,
+      "flavor": "Cherry flavored, extra shiny. The other side of the wall can tell.",
+      "fx": {
+        "sens": {
+          "mouth": 1.3
+        },
+        "cum": 1.3,
+        "jobs": {
+          "glory": 1.35
+        }
+      }
+    },
+    {
+      "name": "Stripper's Body Glitter",
+      "type": "Misc",
+      "rarity": "lewd",
+      "price": 6500,
+      "flavor": "Under the stage lights she shines like a jewel. Every eye follows the sparkle.",
+      "fx": {
+        "reaction": 10,
+        "jobs": {
+          "stripper": 1.35
+        },
+        "startPleasure": 0.1
+      }
+    },
+    {
+      "name": "Breeding Tattoo",
+      "type": "Misc",
+      "rarity": "lewd",
+      "price": 8000,
+      "flavor": "A temporary womb crest from a carnival in the south. It glows when someone gets close.",
+      "fx": {
+        "desireArea": {
+          "pussy": 1.4
+        },
+        "sens": {
+          "pussy": 1.25
+        },
+        "cum": 1.5
+      }
+    },
+    {
+      "name": "Nami's Remote",
+      "type": "Misc",
+      "rarity": "lewd",
+      "price": 7500,
+      "flavor": "The egg is inside you. The remote is in my pocket. Good luck, Chief Warden.",
+      "fx": {
+        "remote": 0.25,
+        "sens": {
+          "all": 1.1
+        }
+      }
+    },
+    {
+      "name": "Leash Collar",
+      "type": "Necklace",
+      "rarity": "lewd",
+      "price": 7000,
+      "flavor": "A ring on the front, just the right size for a leash. The inmates read it as surrender.",
+      "fx": {
+        "desire": 1.25,
+        "anger": -2
+      }
+    },
+    {
+      "name": "Lust Brand",
+      "type": "Misc",
+      "rarity": "cursed",
+      "price": 7000,
+      "flavor": "It burns, then it learns. Her body grows faster than ever, and always a little too hot.",
+      "fx": {
+        "growth": 1.3,
+        "startPleasure": 0.2
+      }
+    },
+    {
+      "name": "Warden's Debt Contract",
+      "type": "Misc",
+      "rarity": "cursed",
+      "price": 7500,
+      "flavor": "Nami lends the prison money at a very friendly rate. Collected every week. In full.",
+      "fx": {
+        "income": 1.4,
+        "debt": 0.2
+      }
+    },
+    {
+      "name": "Cracked Halo",
+      "type": "Earrings",
+      "rarity": "cursed",
+      "price": 8000,
+      "flavor": "She never feels tired again. She never truly rests again either.",
+      "fx": {
+        "fatigue": 0.5,
+        "rest": -100,
+        "srate": {
+          "wpRegen": 1.3
+        }
+      }
+    },
+    {
+      "name": "Nami's Espresso",
+      "type": "Consumable",
+      "rarity": "supply",
+      "price": 300,
+      "consumable": true,
+      "daily": 2,
+      "icon": "SUPPLY_ESPRESSO",
+      "flavor": "Black, strong and served with a wink. Used immediately.",
+      "fx": {
+        "use": {
+          "fatigue": -25
+        }
+      }
+    },
+    {
+      "name": "Aphrodisiac Candy",
+      "type": "Consumable",
+      "rarity": "supply",
+      "price": 800,
+      "consumable": true,
+      "daily": 1,
+      "icon": "SUPPLY_CANDY",
+      "flavor": "Sweet, pink and a little sticky. It kicks in at the worst possible moment.",
+      "fx": {
+        "use": {
+          "candy": 15
+        }
+      }
+    },
+    {
+      "name": "Chamomile Tea",
+      "type": "Consumable",
+      "rarity": "supply",
+      "price": 500,
+      "consumable": true,
+      "daily": 1,
+      "icon": "SUPPLY_TEA",
+      "flavor": "Hot, calm and boring. Exactly what a frustrated Warden needs.",
+      "fx": {
+        "use": {
+          "calm": 1
+        }
+      }
+    },
+    {
+      "name": "Bribe Envelope",
+      "type": "Consumable",
+      "rarity": "supply",
+      "price": 1500,
+      "consumable": true,
+      "daily": 1,
+      "icon": "SUPPLY_BRIBE",
+      "flavor": "A thick envelope for the guards. They suddenly remember how to do their jobs.",
+      "fx": {
+        "use": {
+          "order": 5
+        }
+      }
+    }
+  ]
+}

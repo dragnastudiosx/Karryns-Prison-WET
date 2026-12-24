@@ -1,0 +1,16 @@
+{
+ "volume": 90,
+ "regions": {
+  "20": { "file": "foot_0", "naked": "foot_naked_0" },
+  "21": { "file": "foot_1" },
+  "22": { "file": "foot_2" },
+  "23": { "file": "foot_3", "naked": "foot_naked_3" },
+  "24": { "file": "foot_4" },
+  "25": { "file": "foot_5" },
+  "26": { "file": "foot_7" },
+  "27": { "file": "+Footstep1", "volume": 70 },
+  "28": { "file": "" },
+  "29": null,
+  "30": null
+ }
+}

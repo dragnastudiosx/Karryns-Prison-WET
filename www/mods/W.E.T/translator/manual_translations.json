@@ -1,0 +1,5 @@
+{
+ "_help": "Hand-made translations. They win over the machine translation and survive Clear Cache. Key = the original text exactly as in the game, including codes like \\C[2]. Group by language code; * applies to every language.",
+ "*": {},
+ "es": {}
+}

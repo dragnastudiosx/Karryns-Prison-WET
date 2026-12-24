@@ -1,0 +1,2863 @@
+{
+ "pose": 2,
+ "size": [
+  1440,
+  810
+ ],
+ "source": [
+  2816,
+  1584
+ ],
+ "layers": [
+  {
+   "file": "body_cowgirl_shadow",
+   "layer": "body_cowgirl_shadow",
+   "z": 0,
+   "cond": null,
+   "group": "",
+   "psd": "body_cowgirl_shadow#",
+   "visible": true,
+   "bbox": [
+    144,
+    47,
+    956,
+    666
+   ]
+  },
+  {
+   "file": "body_cowgirl_shadow_bed",
+   "layer": "body_cowgirl_shadow_bed",
+   "z": 1,
+   "cond": null,
+   "group": "",
+   "psd": "body_cowgirl_shadow_bed",
+   "visible": true,
+   "bbox": [
+    0,
+    560,
+    1110,
+    810
+   ]
+  },
+  {
+   "file": "backa_orc_normal",
+   "layer": "backa_orc_normal",
+   "z": 2,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_orc_normal",
+   "visible": false,
+   "bbox": [
+    176,
+    463,
+    944,
+    810
+   ]
+  },
+  {
+   "file": "backa_orc_dark",
+   "layer": "backa_orc_dark",
+   "z": 3,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_orc_dark",
+   "visible": false,
+   "bbox": [
+    176,
+    463,
+    944,
+    810
+   ]
+  },
+  {
+   "file": "backa_nerd_normal",
+   "layer": "backa_nerd_normal",
+   "z": 4,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_nerd_normal",
+   "visible": false,
+   "bbox": [
+    218,
+    463,
+    900,
+    810
+   ]
+  },
+  {
+   "file": "backa_nerd_pale",
+   "layer": "backa_nerd_pale",
+   "z": 5,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_nerd_pale",
+   "visible": false,
+   "bbox": [
+    218,
+    463,
+    900,
+    810
+   ]
+  },
+  {
+   "file": "backa_nerd_black",
+   "layer": "backa_nerd_black",
+   "z": 6,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_nerd_black",
+   "visible": false,
+   "bbox": [
+    218,
+    463,
+    900,
+    810
+   ]
+  },
+  {
+   "file": "backa_lizardman_normal",
+   "layer": "backa_lizardman_normal",
+   "z": 7,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_lizardman_normal",
+   "visible": false,
+   "bbox": [
+    231,
+    474,
+    1004,
+    810
+   ]
+  },
+  {
+   "file": "backa_lizardman_dark",
+   "layer": "backa_lizardman_dark",
+   "z": 8,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_lizardman_dark",
+   "visible": false,
+   "bbox": [
+    239,
+    474,
+    1004,
+    810
+   ]
+  },
+  {
+   "file": "backa_human_normal",
+   "layer": "backa_human_normal",
+   "z": 9,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_human_normal",
+   "visible": false,
+   "bbox": [
+    236,
+    467,
+    882,
+    810
+   ]
+  },
+  {
+   "file": "backa_human_black",
+   "layer": "backa_human_black",
+   "z": 10,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_human_black",
+   "visible": false,
+   "bbox": [
+    236,
+    467,
+    882,
+    810
+   ]
+  },
+  {
+   "file": "backa_human_pale",
+   "layer": "backa_human_pale",
+   "z": 11,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_human_pale",
+   "visible": false,
+   "bbox": [
+    236,
+    467,
+    882,
+    810
+   ]
+  },
+  {
+   "file": "backa_goblin_normal",
+   "layer": "backa_goblin_normal",
+   "z": 12,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_goblin_normal",
+   "visible": true,
+   "bbox": [
+    252,
+    512,
+    818,
+    810
+   ]
+  },
+  {
+   "file": "backa_goblin_dark",
+   "layer": "backa_goblin_dark",
+   "z": 13,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_goblin_dark",
+   "visible": false,
+   "bbox": [
+    252,
+    512,
+    818,
+    810
+   ]
+  },
+  {
+   "file": "wounds1_all",
+   "layer": "wounds1_all",
+   "z": 14,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds1_all",
+   "visible": false,
+   "bbox": [
+    399,
+    705,
+    450,
+    761
+   ]
+  },
+  {
+   "file": "wounds2_all",
+   "layer": "wounds2_all",
+   "z": 15,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds2_all",
+   "visible": false,
+   "bbox": [
+    691,
+    632,
+    719,
+    661
+   ]
+  },
+  {
+   "file": "wounds3_all",
+   "layer": "wounds3_all",
+   "z": 16,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds3_all",
+   "visible": false,
+   "bbox": [
+    378,
+    630,
+    405,
+    667
+   ]
+  },
+  {
+   "file": "wounds5_only_goblin",
+   "layer": "wounds5_only_goblin",
+   "z": 17,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds5_only goblin",
+   "visible": false,
+   "bbox": [
+    619,
+    693,
+    774,
+    810
+   ]
+  },
+  {
+   "file": "wounds6_only_goblin",
+   "layer": "wounds6_only_goblin",
+   "z": 18,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds6_only goblin",
+   "visible": false,
+   "bbox": [
+    418,
+    677,
+    578,
+    810
+   ]
+  },
+  {
+   "file": "wounds6_humans_lizard_nerd_orc",
+   "layer": "wounds6_humans_lizard_nerd_orc",
+   "z": 19,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds6_humans_lizard_nerd_orc",
+   "visible": false,
+   "bbox": [
+    734,
+    656,
+    889,
+    783
+   ]
+  },
+  {
+   "file": "wounds5_humans_lizard_nerd_orc",
+   "layer": "wounds5_humans_lizard_nerd_orc",
+   "z": 20,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds5_humans_lizard_nerd_orc",
+   "visible": true,
+   "bbox": [
+    276,
+    577,
+    436,
+    732
+   ]
+  },
+  {
+   "file": "wounds7_humans_lizard_nerd_orc",
+   "layer": "wounds7_humans_lizard_nerd_orc",
+   "z": 21,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds7_humans_lizard_nerd_orc",
+   "visible": true,
+   "bbox": [
+    241,
+    634,
+    469,
+    810
+   ]
+  },
+  {
+   "file": "wounds8_humans_lizard_nerd_orc",
+   "layer": "wounds8_humans_lizard_nerd_orc",
+   "z": 22,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds8_humans_lizard_nerd_orc",
+   "visible": true,
+   "bbox": [
+    554,
+    609,
+    781,
+    810
+   ]
+  },
+  {
+   "file": "wounds7_only_goblin",
+   "layer": "wounds7_only_goblin",
+   "z": 23,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds7_only goblin",
+   "visible": false,
+   "bbox": [
+    319,
+    634,
+    547,
+    810
+   ]
+  },
+  {
+   "file": "wounds8_only_goblin",
+   "layer": "wounds8_only_goblin",
+   "z": 24,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds8_only goblin",
+   "visible": false,
+   "bbox": [
+    589,
+    590,
+    816,
+    810
+   ]
+  },
+  {
+   "file": "h_cup",
+   "layer": "h_cup",
+   "z": 25,
+   "cond": null,
+   "group": "",
+   "psd": "h_cup",
+   "visible": false,
+   "bbox": [
+    429,
+    302,
+    696,
+    313
+   ]
+  },
+  {
+   "file": "k_cup",
+   "layer": "k_cup",
+   "z": 26,
+   "cond": null,
+   "group": "",
+   "psd": "k_cup",
+   "visible": false,
+   "bbox": [
+    371,
+    231,
+    739,
+    370
+   ]
+  },
+  {
+   "file": "pcup",
+   "layer": "pcup",
+   "z": 27,
+   "cond": null,
+   "group": "",
+   "psd": "pcup_",
+   "visible": false,
+   "bbox": [
+    322,
+    234,
+    781,
+    392
+   ]
+  },
+  {
+   "file": "body_cowgirl_shadow__2",
+   "layer": "body_cowgirl_shadow",
+   "z": 28,
+   "cond": null,
+   "group": "",
+   "psd": "body_cowgirl_shadow#",
+   "visible": true,
+   "bbox": [
+    225,
+    618,
+    914,
+    810
+   ]
+  },
+  {
+   "file": "bodybase_cowgirl",
+   "layer": "bodybase_cowgirl",
+   "z": 29,
+   "cond": null,
+   "group": "",
+   "psd": "bodybase_cowgirl",
+   "visible": false,
+   "bbox": [
+    36,
+    0,
+    1098,
+    810
+   ]
+  },
+  {
+   "file": "bodybase_cowgirl_pussy_view",
+   "layer": "bodybase_cowgirl_pussy_view",
+   "z": 30,
+   "cond": null,
+   "group": "",
+   "psd": "bodybase_cowgirl_pussy_view",
+   "visible": false,
+   "bbox": [
+    36,
+    0,
+    1098,
+    810
+   ]
+  },
+  {
+   "file": "bodybase_cowgirl_pussy_sex",
+   "layer": "bodybase_cowgirl_pussy_sex",
+   "z": 31,
+   "cond": null,
+   "group": "",
+   "psd": "bodybase_cowgirl_pussy_sex",
+   "visible": false,
+   "bbox": [
+    36,
+    0,
+    1098,
+    810
+   ]
+  },
+  {
+   "file": "bodybase_cowgirl_anal_sex",
+   "layer": "bodybase_cowgirl_anal_sex",
+   "z": 32,
+   "cond": null,
+   "group": "",
+   "psd": "bodybase_cowgirl_anal_sex",
+   "visible": false,
+   "bbox": [
+    36,
+    0,
+    1098,
+    810
+   ]
+  },
+  {
+   "file": "pubic_hair_normal_b",
+   "layer": "pubic_hair_normal_b",
+   "z": 33,
+   "cond": null,
+   "group": "",
+   "psd": "pubic_hair__normal_b",
+   "visible": false,
+   "bbox": [
+    517,
+    627,
+    614,
+    672
+   ]
+  },
+  {
+   "file": "pubic_hair_view_normal_b",
+   "layer": "pubic_hair_view_normal_b",
+   "z": 34,
+   "cond": null,
+   "group": "",
+   "psd": "pubic_hair_view__normal_b",
+   "visible": false,
+   "bbox": [
+    524,
+    627,
+    611,
+    672
+   ]
+  },
+  {
+   "file": "pubic_hair_sexpussy_normal_b",
+   "layer": "pubic_hair_sexpussy_normal_b",
+   "z": 35,
+   "cond": null,
+   "group": "",
+   "psd": "pubic_hair_sexpussy_normal_b",
+   "visible": false,
+   "bbox": [
+    529,
+    620,
+    633,
+    668
+   ]
+  },
+  {
+   "file": "pubic_hair_blushy_b",
+   "layer": "pubic_hair_blushy_b",
+   "z": 36,
+   "cond": null,
+   "group": "",
+   "psd": "pubic_hair_blushy_b",
+   "visible": false,
+   "bbox": [
+    506,
+    580,
+    620,
+    673
+   ]
+  },
+  {
+   "file": "pubic_hair_view_blushy_b",
+   "layer": "pubic_hair_view_blushy_b",
+   "z": 37,
+   "cond": null,
+   "group": "",
+   "psd": "pubic_hair_view_blushy_b",
+   "visible": false,
+   "bbox": [
+    518,
+    580,
+    620,
+    673
+   ]
+  },
+  {
+   "file": "pubic_hair_sexpussy_blushy_b",
+   "layer": "pubic_hair_sexpussy_blushy_b",
+   "z": 38,
+   "cond": null,
+   "group": "",
+   "psd": "pubic_hair_sexpussy_blushy_b",
+   "visible": false,
+   "bbox": [
+    527,
+    582,
+    648,
+    665
+   ]
+  },
+  {
+   "file": "pubic_hair_normal_y",
+   "layer": "pubic_hair_normal_y",
+   "z": 39,
+   "cond": null,
+   "group": "",
+   "psd": "pubic_hair__normal_y",
+   "visible": false,
+   "bbox": [
+    517,
+    627,
+    614,
+    672
+   ]
+  },
+  {
+   "file": "pubic_hair_view_normal_y",
+   "layer": "pubic_hair_view_normal_y",
+   "z": 40,
+   "cond": null,
+   "group": "",
+   "psd": "pubic_hair_view__normal_y",
+   "visible": false,
+   "bbox": [
+    524,
+    627,
+    611,
+    672
+   ]
+  },
+  {
+   "file": "pubic_hair_sexpussy_normal_y",
+   "layer": "pubic_hair_sexpussy_normal_y",
+   "z": 41,
+   "cond": null,
+   "group": "",
+   "psd": "pubic_hair_sexpussy_normal_y",
+   "visible": false,
+   "bbox": [
+    529,
+    620,
+    633,
+    668
+   ]
+  },
+  {
+   "file": "pubic_hair_blushy_y",
+   "layer": "pubic_hair_blushy_y",
+   "z": 42,
+   "cond": null,
+   "group": "",
+   "psd": "pubic_hair_blushy_y",
+   "visible": false,
+   "bbox": [
+    506,
+    580,
+    620,
+    673
+   ]
+  },
+  {
+   "file": "pubic_hair_view_blushy_y",
+   "layer": "pubic_hair_view_blushy_y",
+   "z": 43,
+   "cond": null,
+   "group": "",
+   "psd": "pubic_hair_view_blushy_y",
+   "visible": false,
+   "bbox": [
+    518,
+    580,
+    620,
+    673
+   ]
+  },
+  {
+   "file": "pubic_hair_sexpussy_blushy_y",
+   "layer": "pubic_hair_sexpussy_blushy_y",
+   "z": 44,
+   "cond": null,
+   "group": "",
+   "psd": "pubic_hair_sexpussy_blushy_y",
+   "visible": false,
+   "bbox": [
+    527,
+    582,
+    648,
+    665
+   ]
+  },
+  {
+   "file": "pubic_hair_normal_p",
+   "layer": "pubic_hair_normal_p",
+   "z": 45,
+   "cond": null,
+   "group": "",
+   "psd": "pubic_hair__normal_p",
+   "visible": false,
+   "bbox": [
+    517,
+    627,
+    614,
+    672
+   ]
+  },
+  {
+   "file": "pubic_hair_view_normal_p",
+   "layer": "pubic_hair_view_normal_p",
+   "z": 46,
+   "cond": null,
+   "group": "",
+   "psd": "pubic_hair_view__normal_p",
+   "visible": false,
+   "bbox": [
+    524,
+    627,
+    611,
+    672
+   ]
+  },
+  {
+   "file": "pubic_hair_sexpussy_normal_p",
+   "layer": "pubic_hair_sexpussy_normal_p",
+   "z": 47,
+   "cond": null,
+   "group": "",
+   "psd": "pubic_hair_sexpussy_normal_p",
+   "visible": false,
+   "bbox": [
+    529,
+    620,
+    633,
+    668
+   ]
+  },
+  {
+   "file": "pubic_hair_blushy_p",
+   "layer": "pubic_hair_blushy_p",
+   "z": 48,
+   "cond": null,
+   "group": "",
+   "psd": "pubic_hair_blushy_p",
+   "visible": false,
+   "bbox": [
+    506,
+    580,
+    620,
+    673
+   ]
+  },
+  {
+   "file": "pubic_hair_view_blushy_p",
+   "layer": "pubic_hair_view_blushy_p",
+   "z": 49,
+   "cond": null,
+   "group": "",
+   "psd": "pubic_hair_view_blushy_p",
+   "visible": false,
+   "bbox": [
+    518,
+    580,
+    620,
+    673
+   ]
+  },
+  {
+   "file": "pubic_hair_sexpussy_blushy_p",
+   "layer": "pubic_hair_sexpussy_blushy_p",
+   "z": 50,
+   "cond": null,
+   "group": "",
+   "psd": "pubic_hair_sexpussy_blushy_p",
+   "visible": false,
+   "bbox": [
+    527,
+    582,
+    648,
+    665
+   ]
+  },
+  {
+   "file": "zaa_wet_pussy_sex",
+   "layer": "zaa_wet_pussy_sex",
+   "z": 51,
+   "cond": null,
+   "group": "",
+   "psd": "zaa_wet_pussy_sex",
+   "visible": false,
+   "bbox": [
+    478,
+    560,
+    657,
+    669
+   ]
+  },
+  {
+   "file": "zaa_wet_anal_sex",
+   "layer": "zaa_wet_anal_sex",
+   "z": 52,
+   "cond": null,
+   "group": "",
+   "psd": "zaa_wet_anal_sex",
+   "visible": false,
+   "bbox": [
+    478,
+    560,
+    657,
+    669
+   ]
+  },
+  {
+   "file": "zaa_wet_pussy_view",
+   "layer": "zaa_wet_pussy_view",
+   "z": 53,
+   "cond": null,
+   "group": "",
+   "psd": "zaa_wet_pussy_view",
+   "visible": false,
+   "bbox": [
+    478,
+    560,
+    620,
+    668
+   ]
+  },
+  {
+   "file": "zaa_wet_normal",
+   "layer": "zaa_wet_normal",
+   "z": 54,
+   "cond": null,
+   "group": "",
+   "psd": "zaa_wet_normal (bodybase_cowgirl)",
+   "visible": false,
+   "bbox": [
+    480,
+    567,
+    620,
+    680
+   ]
+  },
+  {
+   "file": "zaa_crotch_1",
+   "layer": "zaa_crotch_1",
+   "z": 55,
+   "cond": null,
+   "group": "",
+   "psd": "zaa_crotch_1",
+   "visible": false,
+   "bbox": [
+    505,
+    570,
+    620,
+    668
+   ]
+  },
+  {
+   "file": "zaa_anaru_1",
+   "layer": "zaa_anaru_1",
+   "z": 56,
+   "cond": null,
+   "group": "",
+   "psd": "zaa_anaru_1",
+   "visible": true,
+   "bbox": [
+    520,
+    529,
+    618,
+    608
+   ]
+  },
+  {
+   "file": "stray_butt_2",
+   "layer": "stray_butt_2",
+   "z": 57,
+   "cond": null,
+   "group": "",
+   "psd": "stray_butt_2",
+   "visible": false,
+   "bbox": [
+    511,
+    506,
+    647,
+    559
+   ]
+  },
+  {
+   "file": "stray_butt_1",
+   "layer": "stray_butt_1",
+   "z": 58,
+   "cond": null,
+   "group": "",
+   "psd": "stray_butt_1",
+   "visible": false,
+   "bbox": [
+    511,
+    506,
+    542,
+    559
+   ]
+  },
+  {
+   "file": "stray_pussy_2",
+   "layer": "stray_pussy_2",
+   "z": 59,
+   "cond": null,
+   "group": "",
+   "psd": "stray_pussy_2",
+   "visible": false,
+   "bbox": [
+    498,
+    578,
+    624,
+    628
+   ]
+  },
+  {
+   "file": "stray_pussy_1",
+   "layer": "stray_pussy_1",
+   "z": 60,
+   "cond": null,
+   "group": "",
+   "psd": "stray_pussy_1",
+   "visible": false,
+   "bbox": [
+    498,
+    600,
+    555,
+    628
+   ]
+  },
+  {
+   "file": "zaa_butt_close_1",
+   "layer": "zaa_butt_close_1",
+   "z": 61,
+   "cond": null,
+   "group": "",
+   "psd": "zaa_butt_close_1",
+   "visible": true,
+   "bbox": [
+    280,
+    435,
+    831,
+    639
+   ]
+  },
+  {
+   "file": "chin_hard_orc_normal_pussy",
+   "layer": "chin_hard_orc_normal_pussy",
+   "z": 62,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_orc_normal_pussy",
+   "visible": false,
+   "bbox": [
+    527,
+    612,
+    613,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_orc_dark_pussy",
+   "layer": "chin_hard_orc_dark_pussy",
+   "z": 63,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_orc_dark_pussy",
+   "visible": false,
+   "bbox": [
+    527,
+    612,
+    613,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_skin_pale_pussy",
+   "layer": "chin_hard_nerd_skin_pale_pussy",
+   "z": 64,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_nerd_skin_pale_pussy",
+   "visible": true,
+   "bbox": [
+    490,
+    612,
+    673,
+    706
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_skin_normal_pussy",
+   "layer": "chin_hard_nerd_skin_normal_pussy",
+   "z": 65,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_nerd_skin_normal_pussy",
+   "visible": false,
+   "bbox": [
+    490,
+    612,
+    673,
+    706
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_skin_black_pussy",
+   "layer": "chin_hard_nerd_skin_black_pussy",
+   "z": 66,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_nerd_skin_black_pussy",
+   "visible": false,
+   "bbox": [
+    490,
+    612,
+    673,
+    706
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_half_pale_pussy",
+   "layer": "chin_hard_nerd_half_pale_pussy",
+   "z": 67,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_nerd_half_pale_pussy",
+   "visible": false,
+   "bbox": [
+    490,
+    612,
+    673,
+    706
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_half_normal_pussy",
+   "layer": "chin_hard_nerd_half_normal_pussy",
+   "z": 68,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_nerd_half_normal_pussy",
+   "visible": false,
+   "bbox": [
+    490,
+    612,
+    673,
+    706
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_half_black_pussy",
+   "layer": "chin_hard_nerd_half_black_pussy",
+   "z": 69,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_nerd_half_black_pussy",
+   "visible": false,
+   "bbox": [
+    490,
+    612,
+    673,
+    706
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_cut_pale_pussy",
+   "layer": "chin_hard_nerd_cut_pale_pussy",
+   "z": 70,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_nerd_cut_pale_pussy",
+   "visible": false,
+   "bbox": [
+    490,
+    612,
+    673,
+    706
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_cut_normal_pussy",
+   "layer": "chin_hard_nerd_cut_normal_pussy",
+   "z": 71,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_nerd_cut_normal_pussy",
+   "visible": false,
+   "bbox": [
+    490,
+    612,
+    673,
+    706
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_cut_black_pussy",
+   "layer": "chin_hard_nerd_cut_black_pussy",
+   "z": 72,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_nerd_cut_black_pussy",
+   "visible": false,
+   "bbox": [
+    490,
+    612,
+    673,
+    706
+   ]
+  },
+  {
+   "file": "chin_hard_lizardman_normal_pussy",
+   "layer": "chin_hard_lizardman_normal_pussy",
+   "z": 73,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_lizardman_normal_pussy",
+   "visible": false,
+   "bbox": [
+    521,
+    612,
+    615,
+    671
+   ]
+  },
+  {
+   "file": "chin_hard_lizardman_dark_pussy",
+   "layer": "chin_hard_lizardman_dark_pussy",
+   "z": 74,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_lizardman_dark_pussy",
+   "visible": false,
+   "bbox": [
+    521,
+    612,
+    615,
+    671
+   ]
+  },
+  {
+   "file": "chin_hard_human_skin_pale_pussy",
+   "layer": "chin_hard_human_skin_pale_pussy",
+   "z": 75,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_human_skin_pale_pussy",
+   "visible": false,
+   "bbox": [
+    491,
+    612,
+    674,
+    714
+   ]
+  },
+  {
+   "file": "chin_hard_human_skin_normal_pussy",
+   "layer": "chin_hard_human_skin_normal_pussy",
+   "z": 76,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_human_skin_normal_pussy",
+   "visible": false,
+   "bbox": [
+    490,
+    612,
+    674,
+    714
+   ]
+  },
+  {
+   "file": "chin_hard_human_skin_black_pussy",
+   "layer": "chin_hard_human_skin_black_pussy",
+   "z": 77,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_human_skin_black_pussy",
+   "visible": false,
+   "bbox": [
+    491,
+    612,
+    673,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_half_pale_pussy",
+   "layer": "chin_hard_human_half_pale_pussy",
+   "z": 78,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_human_half_pale_pussy",
+   "visible": false,
+   "bbox": [
+    491,
+    612,
+    674,
+    714
+   ]
+  },
+  {
+   "file": "chin_hard_human_half_normal_pussy",
+   "layer": "chin_hard_human_half_normal_pussy",
+   "z": 79,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_human_half_normal_pussy",
+   "visible": false,
+   "bbox": [
+    491,
+    612,
+    674,
+    714
+   ]
+  },
+  {
+   "file": "chin_hard_human_half_black_pussy",
+   "layer": "chin_hard_human_half_black_pussy",
+   "z": 80,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_human_half_black_pussy",
+   "visible": false,
+   "bbox": [
+    491,
+    612,
+    673,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_cut_pale_pussy",
+   "layer": "chin_hard_human_cut_pale_pussy",
+   "z": 81,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_human_cut_pale_pussy",
+   "visible": false,
+   "bbox": [
+    490,
+    612,
+    674,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_cut_normal_pussy",
+   "layer": "chin_hard_human_cut_normal_pussy",
+   "z": 82,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_human_cut_normal_pussy",
+   "visible": false,
+   "bbox": [
+    491,
+    612,
+    674,
+    714
+   ]
+  },
+  {
+   "file": "chin_hard_human_cut_black_pussy",
+   "layer": "chin_hard_human_cut_black_pussy",
+   "z": 83,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_human_cut_black_pussy",
+   "visible": false,
+   "bbox": [
+    490,
+    612,
+    674,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_goblin_normal_pussy",
+   "layer": "chin_hard_goblin_normal_pussy",
+   "z": 84,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_goblin_normal_pussy",
+   "visible": false,
+   "bbox": [
+    527,
+    612,
+    613,
+    695
+   ]
+  },
+  {
+   "file": "chin_hard_goblin_dark_pussy",
+   "layer": "chin_hard_goblin_dark_pussy",
+   "z": 85,
+   "cond": null,
+   "group": "pussy cocks",
+   "psd": "chin_hard_goblin_dark_pussy",
+   "visible": false,
+   "bbox": [
+    527,
+    612,
+    613,
+    695
+   ]
+  },
+  {
+   "file": "chin_hard_orc_normal",
+   "layer": "chin_hard_orc_normal",
+   "z": 86,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_orc_normal",
+   "visible": false,
+   "bbox": [
+    522,
+    451,
+    623,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_orc_normal_ghost",
+   "layer": "chin_hard_orc_normal_ghost",
+   "z": 87,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_orc_normal (60%)",
+   "visible": false,
+   "bbox": [
+    522,
+    451,
+    623,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_orc_dark",
+   "layer": "chin_hard_orc_dark",
+   "z": 88,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_orc_dark",
+   "visible": false,
+   "bbox": [
+    522,
+    451,
+    622,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_orc_dark_ghost",
+   "layer": "chin_hard_orc_dark_ghost",
+   "z": 89,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_orc_dark (60%)",
+   "visible": false,
+   "bbox": [
+    522,
+    451,
+    622,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_skin_pale",
+   "layer": "chin_hard_nerd_skin_pale",
+   "z": 90,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_nerd_skin_pale",
+   "visible": false,
+   "bbox": [
+    490,
+    444,
+    666,
+    674
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_skin_pale_ghost",
+   "layer": "chin_hard_nerd_skin_pale_ghost",
+   "z": 91,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_nerd_skin_pale (60%)",
+   "visible": false,
+   "bbox": [
+    490,
+    444,
+    666,
+    674
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_skin_normal",
+   "layer": "chin_hard_nerd_skin_normal",
+   "z": 92,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_nerd_skin_normal",
+   "visible": false,
+   "bbox": [
+    490,
+    444,
+    666,
+    674
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_skin_normal_ghost",
+   "layer": "chin_hard_nerd_skin_normal_ghost",
+   "z": 93,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_nerd_skin_normal (60%)",
+   "visible": false,
+   "bbox": [
+    490,
+    444,
+    666,
+    674
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_skin_black",
+   "layer": "chin_hard_nerd_skin_black",
+   "z": 94,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_nerd_skin_black",
+   "visible": false,
+   "bbox": [
+    490,
+    444,
+    666,
+    674
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_skin_black_ghost",
+   "layer": "chin_hard_nerd_skin_black_ghost",
+   "z": 95,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_nerd_skin_black (60%)",
+   "visible": false,
+   "bbox": [
+    490,
+    444,
+    666,
+    674
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_half_pale",
+   "layer": "chin_hard_nerd_half_pale",
+   "z": 96,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_nerd_half_pale",
+   "visible": false,
+   "bbox": [
+    490,
+    451,
+    666,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_half_pale_ghost",
+   "layer": "chin_hard_nerd_half_pale_ghost",
+   "z": 97,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_nerd_half_pale (60%)",
+   "visible": false,
+   "bbox": [
+    490,
+    451,
+    666,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_half_normal",
+   "layer": "chin_hard_nerd_half_normal",
+   "z": 98,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_nerd_half_normal",
+   "visible": false,
+   "bbox": [
+    490,
+    451,
+    666,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_half_normal_ghost",
+   "layer": "chin_hard_nerd_half_normal_ghost",
+   "z": 99,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_nerd_half_normal (60%)",
+   "visible": false,
+   "bbox": [
+    490,
+    451,
+    666,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_half_black",
+   "layer": "chin_hard_nerd_half_black",
+   "z": 100,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_nerd_half_black",
+   "visible": false,
+   "bbox": [
+    490,
+    451,
+    666,
+    674
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_half_black_ghost",
+   "layer": "chin_hard_nerd_half_black_ghost",
+   "z": 101,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_nerd_half_black (60%)",
+   "visible": false,
+   "bbox": [
+    490,
+    451,
+    666,
+    674
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_cut_pale",
+   "layer": "chin_hard_nerd_cut_pale",
+   "z": 102,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_nerd_cut_pale",
+   "visible": false,
+   "bbox": [
+    490,
+    451,
+    666,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_cut_pale_ghost",
+   "layer": "chin_hard_nerd_cut_pale_ghost",
+   "z": 103,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_nerd_cut_pale (60%)",
+   "visible": false,
+   "bbox": [
+    490,
+    451,
+    666,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_cut_normal",
+   "layer": "chin_hard_nerd_cut_normal",
+   "z": 104,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_nerd_cut_normal",
+   "visible": false,
+   "bbox": [
+    490,
+    451,
+    666,
+    674
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_cut_normal_ghost",
+   "layer": "chin_hard_nerd_cut_normal_ghost",
+   "z": 105,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_nerd_cut_normal (60%)",
+   "visible": false,
+   "bbox": [
+    490,
+    451,
+    666,
+    674
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_cut_black",
+   "layer": "chin_hard_nerd_cut_black",
+   "z": 106,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_nerd_cut_black",
+   "visible": false,
+   "bbox": [
+    490,
+    451,
+    666,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_cut_black_ghost",
+   "layer": "chin_hard_nerd_cut_black_ghost",
+   "z": 107,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_nerd_cut_black (60%)",
+   "visible": false,
+   "bbox": [
+    490,
+    451,
+    666,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_lizardman_normal",
+   "layer": "chin_hard_lizardman_normal",
+   "z": 108,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_lizardman_normal",
+   "visible": false,
+   "bbox": [
+    520,
+    444,
+    614,
+    670
+   ]
+  },
+  {
+   "file": "chin_hard_lizardman_normal_ghost",
+   "layer": "chin_hard_lizardman_normal_ghost",
+   "z": 109,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_lizardman_normal (60%)",
+   "visible": false,
+   "bbox": [
+    520,
+    444,
+    614,
+    670
+   ]
+  },
+  {
+   "file": "chin_hard_lizardman_dark",
+   "layer": "chin_hard_lizardman_dark",
+   "z": 110,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_lizardman_dark",
+   "visible": false,
+   "bbox": [
+    520,
+    446,
+    614,
+    670
+   ]
+  },
+  {
+   "file": "chin_hard_lizardman_dark_ghost",
+   "layer": "chin_hard_lizardman_dark_ghost",
+   "z": 111,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_lizardman_dark (60%)",
+   "visible": false,
+   "bbox": [
+    520,
+    446,
+    614,
+    670
+   ]
+  },
+  {
+   "file": "chin_hard_human_skin_pale",
+   "layer": "chin_hard_human_skin_pale",
+   "z": 112,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_human_skin_pale",
+   "visible": false,
+   "bbox": [
+    491,
+    444,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_skin_pale_ghost",
+   "layer": "chin_hard_human_skin_pale_ghost",
+   "z": 113,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_human_skin_pale (60%)",
+   "visible": false,
+   "bbox": [
+    491,
+    444,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_skin_normal",
+   "layer": "chin_hard_human_skin_normal",
+   "z": 114,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_human_skin_normal",
+   "visible": false,
+   "bbox": [
+    490,
+    444,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_skin_normal_ghost",
+   "layer": "chin_hard_human_skin_normal_ghost",
+   "z": 115,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_human_skin_normal (60%)",
+   "visible": false,
+   "bbox": [
+    490,
+    444,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_skin_black",
+   "layer": "chin_hard_human_skin_black",
+   "z": 116,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_human_skin_black",
+   "visible": false,
+   "bbox": [
+    491,
+    444,
+    666,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_skin_black_ghost",
+   "layer": "chin_hard_human_skin_black_ghost",
+   "z": 117,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_human_skin_black (60%)",
+   "visible": false,
+   "bbox": [
+    491,
+    444,
+    666,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_half_pale",
+   "layer": "chin_hard_human_half_pale",
+   "z": 118,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_human_half_pale",
+   "visible": false,
+   "bbox": [
+    491,
+    451,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_half_pale_ghost",
+   "layer": "chin_hard_human_half_pale_ghost",
+   "z": 119,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_human_half_pale (60%)",
+   "visible": false,
+   "bbox": [
+    491,
+    451,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_half_normal",
+   "layer": "chin_hard_human_half_normal",
+   "z": 120,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_human_half_normal",
+   "visible": false,
+   "bbox": [
+    491,
+    451,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_half_normal_ghost",
+   "layer": "chin_hard_human_half_normal_ghost",
+   "z": 121,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_human_half_normal (60%)",
+   "visible": false,
+   "bbox": [
+    491,
+    451,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_half_black",
+   "layer": "chin_hard_human_half_black",
+   "z": 122,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_human_half_black",
+   "visible": false,
+   "bbox": [
+    491,
+    451,
+    666,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_half_black_ghost",
+   "layer": "chin_hard_human_half_black_ghost",
+   "z": 123,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_human_half_black (60%)",
+   "visible": false,
+   "bbox": [
+    491,
+    451,
+    666,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_cut_pale",
+   "layer": "chin_hard_human_cut_pale",
+   "z": 124,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_human_cut_pale",
+   "visible": false,
+   "bbox": [
+    490,
+    451,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_cut_pale_ghost",
+   "layer": "chin_hard_human_cut_pale_ghost",
+   "z": 125,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_human_cut_pale (60%)",
+   "visible": false,
+   "bbox": [
+    490,
+    451,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_cut_normal",
+   "layer": "chin_hard_human_cut_normal",
+   "z": 126,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_human_cut_normal",
+   "visible": false,
+   "bbox": [
+    491,
+    451,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_cut_normal_ghost",
+   "layer": "chin_hard_human_cut_normal_ghost",
+   "z": 127,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_human_cut_normal (60%)",
+   "visible": false,
+   "bbox": [
+    491,
+    451,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_cut_black",
+   "layer": "chin_hard_human_cut_black",
+   "z": 128,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_human_cut_black",
+   "visible": false,
+   "bbox": [
+    490,
+    451,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_cut_black_ghost",
+   "layer": "chin_hard_human_cut_black_ghost",
+   "z": 129,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_human_cut_black (60%)",
+   "visible": false,
+   "bbox": [
+    490,
+    451,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_goblin_normal",
+   "layer": "chin_hard_goblin_normal",
+   "z": 130,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_goblin_normal",
+   "visible": false,
+   "bbox": [
+    525,
+    451,
+    615,
+    694
+   ]
+  },
+  {
+   "file": "chin_hard_goblin_normal_ghost",
+   "layer": "chin_hard_goblin_normal_ghost",
+   "z": 131,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_goblin_normal (60%)",
+   "visible": false,
+   "bbox": [
+    525,
+    451,
+    615,
+    694
+   ]
+  },
+  {
+   "file": "chin_hard_goblin_dark",
+   "layer": "chin_hard_goblin_dark",
+   "z": 132,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_goblin_dark",
+   "visible": true,
+   "bbox": [
+    525,
+    451,
+    615,
+    694
+   ]
+  },
+  {
+   "file": "chin_hard_goblin_dark_ghost",
+   "layer": "chin_hard_goblin_dark_ghost",
+   "z": 133,
+   "cond": null,
+   "group": "normal cocks",
+   "psd": "chin_hard_goblin_dark (60%)",
+   "visible": false,
+   "bbox": [
+    525,
+    451,
+    615,
+    694
+   ]
+  },
+  {
+   "file": "chin_hard_human_cut_pale_anal",
+   "layer": "chin_hard_human_cut_pale_anal",
+   "z": 134,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_human_cut_pale_anal",
+   "visible": false,
+   "bbox": [
+    490,
+    553,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_cut_normal_anal",
+   "layer": "chin_hard_human_cut_normal_anal",
+   "z": 135,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_human_cut_normal_anal",
+   "visible": false,
+   "bbox": [
+    491,
+    553,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_cut_black_anal",
+   "layer": "chin_hard_human_cut_black_anal",
+   "z": 136,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_human_cut_black_anal",
+   "visible": false,
+   "bbox": [
+    490,
+    553,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_goblin_normal_anal",
+   "layer": "chin_hard_goblin_normal_anal",
+   "z": 137,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_goblin_normal_anal",
+   "visible": false,
+   "bbox": [
+    525,
+    553,
+    610,
+    694
+   ]
+  },
+  {
+   "file": "chin_hard_goblin_dark_anal",
+   "layer": "chin_hard_goblin_dark_anal",
+   "z": 138,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_goblin_dark_anal",
+   "visible": false,
+   "bbox": [
+    525,
+    553,
+    610,
+    694
+   ]
+  },
+  {
+   "file": "chin_hard_orc_normal_anal",
+   "layer": "chin_hard_orc_normal_anal",
+   "z": 139,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_orc_normal_anal",
+   "visible": false,
+   "bbox": [
+    522,
+    553,
+    623,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_orc_dark_anal",
+   "layer": "chin_hard_orc_dark_anal",
+   "z": 140,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_orc_dark_anal",
+   "visible": false,
+   "bbox": [
+    522,
+    553,
+    614,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_skin_pale_anal",
+   "layer": "chin_hard_nerd_skin_pale_anal",
+   "z": 141,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_nerd_skin_pale_anal",
+   "visible": false,
+   "bbox": [
+    490,
+    553,
+    666,
+    674
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_skin_normal_anal",
+   "layer": "chin_hard_nerd_skin_normal_anal",
+   "z": 142,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_nerd_skin_normal_anal",
+   "visible": false,
+   "bbox": [
+    490,
+    553,
+    666,
+    674
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_skin_black_anal",
+   "layer": "chin_hard_nerd_skin_black_anal",
+   "z": 143,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_nerd_skin_black_anal",
+   "visible": false,
+   "bbox": [
+    490,
+    553,
+    666,
+    674
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_half_pale_anal",
+   "layer": "chin_hard_nerd_half_pale_anal",
+   "z": 144,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_nerd_half_pale_anal",
+   "visible": false,
+   "bbox": [
+    490,
+    553,
+    666,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_half_normal_anal",
+   "layer": "chin_hard_nerd_half_normal_anal",
+   "z": 145,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_nerd_half_normal_anal",
+   "visible": false,
+   "bbox": [
+    490,
+    553,
+    666,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_half_black_anal",
+   "layer": "chin_hard_nerd_half_black_anal",
+   "z": 146,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_nerd_half_black_anal",
+   "visible": false,
+   "bbox": [
+    490,
+    553,
+    666,
+    674
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_cut_pale_anal",
+   "layer": "chin_hard_nerd_cut_pale_anal",
+   "z": 147,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_nerd_cut_pale_anal",
+   "visible": false,
+   "bbox": [
+    490,
+    553,
+    666,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_cut_normal_anal",
+   "layer": "chin_hard_nerd_cut_normal_anal",
+   "z": 148,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_nerd_cut_normal_anal",
+   "visible": false,
+   "bbox": [
+    490,
+    553,
+    666,
+    674
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_cut_black_anal",
+   "layer": "chin_hard_nerd_cut_black_anal",
+   "z": 149,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_nerd_cut_black_anal",
+   "visible": false,
+   "bbox": [
+    490,
+    553,
+    666,
+    673
+   ]
+  },
+  {
+   "file": "chin_hard_lizardman_normal_anal",
+   "layer": "chin_hard_lizardman_normal_anal",
+   "z": 150,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_lizardman_normal_anal",
+   "visible": false,
+   "bbox": [
+    520,
+    553,
+    610,
+    670
+   ]
+  },
+  {
+   "file": "chin_hard_lizardman_dark_anal",
+   "layer": "chin_hard_lizardman_dark_anal",
+   "z": 151,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_lizardman_dark_anal",
+   "visible": false,
+   "bbox": [
+    520,
+    553,
+    610,
+    670
+   ]
+  },
+  {
+   "file": "chin_hard_human_skin_pale_anal",
+   "layer": "chin_hard_human_skin_pale_anal",
+   "z": 152,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_human_skin_pale_anal",
+   "visible": false,
+   "bbox": [
+    491,
+    553,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_skin_normal_anal",
+   "layer": "chin_hard_human_skin_normal_anal",
+   "z": 153,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_human_skin_normal_anal",
+   "visible": false,
+   "bbox": [
+    490,
+    553,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_skin_black_anal",
+   "layer": "chin_hard_human_skin_black_anal",
+   "z": 154,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_human_skin_black_anal",
+   "visible": false,
+   "bbox": [
+    491,
+    553,
+    666,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_half_pale_anal",
+   "layer": "chin_hard_human_half_pale_anal",
+   "z": 155,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_human_half_pale_anal",
+   "visible": false,
+   "bbox": [
+    491,
+    553,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_half_normal_anal",
+   "layer": "chin_hard_human_half_normal_anal",
+   "z": 156,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_human_half_normal_anal",
+   "visible": false,
+   "bbox": [
+    491,
+    553,
+    667,
+    713
+   ]
+  },
+  {
+   "file": "chin_hard_human_half_black_anal",
+   "layer": "chin_hard_human_half_black_anal",
+   "z": 157,
+   "cond": null,
+   "group": "anal cocks",
+   "psd": "chin_hard_human_half_black_anal",
+   "visible": false,
+   "bbox": [
+    491,
+    553,
+    666,
+    713
+   ]
+  },
+  {
+   "file": "zaa_chin_soft_1",
+   "layer": "zaa_chin_soft_1",
+   "z": 158,
+   "cond": null,
+   "group": "",
+   "psd": "zaa_chin_soft_1",
+   "visible": false,
+   "bbox": [
+    537,
+    629,
+    651,
+    681
+   ]
+  },
+  {
+   "file": "zaa_chin_hard_1",
+   "layer": "zaa_chin_hard_1",
+   "z": 159,
+   "cond": null,
+   "group": "",
+   "psd": "zaa_chin_hard_1",
+   "visible": false,
+   "bbox": [
+    535,
+    446,
+    611,
+    655
+   ]
+  },
+  {
+   "file": "mouth_default",
+   "layer": "mouth_default",
+   "z": 160,
+   "cond": null,
+   "group": "",
+   "psd": "mouth_default",
+   "visible": false,
+   "bbox": [
+    449,
+    87,
+    477,
+    113
+   ]
+  },
+  {
+   "file": "mouth_kiss",
+   "layer": "mouth_kiss",
+   "z": 161,
+   "cond": null,
+   "group": "",
+   "psd": "mouth_kiss",
+   "visible": false,
+   "bbox": [
+    438,
+    72,
+    493,
+    127
+   ]
+  },
+  {
+   "file": "mouth_ahegao",
+   "layer": "mouth_ahegao",
+   "z": 162,
+   "cond": null,
+   "group": "",
+   "psd": "mouth_ahegao",
+   "visible": false,
+   "bbox": [
+    441,
+    72,
+    491,
+    123
+   ]
+  },
+  {
+   "file": "mouth_smile_open",
+   "layer": "mouth_smile_open",
+   "z": 163,
+   "cond": null,
+   "group": "",
+   "psd": "mouth_smile_open",
+   "visible": false,
+   "bbox": [
+    437,
+    72,
+    491,
+    130
+   ]
+  },
+  {
+   "file": "mouth_open_huh",
+   "layer": "mouth_open_huh",
+   "z": 164,
+   "cond": null,
+   "group": "",
+   "psd": "mouth_open_huh",
+   "visible": false,
+   "bbox": [
+    438,
+    72,
+    493,
+    129
+   ]
+  },
+  {
+   "file": "mouth_smile_open_big",
+   "layer": "mouth_smile_open_big",
+   "z": 165,
+   "cond": null,
+   "group": "",
+   "psd": "mouth_smile_open_big",
+   "visible": true,
+   "bbox": [
+    435,
+    68,
+    499,
+    125
+   ]
+  },
+  {
+   "file": "mouth_smile",
+   "layer": "mouth_smile",
+   "z": 166,
+   "cond": null,
+   "group": "",
+   "psd": "mouth_smile",
+   "visible": false,
+   "bbox": [
+    439,
+    68,
+    494,
+    125
+   ]
+  },
+  {
+   "file": "mouth_serious",
+   "layer": "mouth_serious",
+   "z": 167,
+   "cond": null,
+   "group": "",
+   "psd": "mouth_serious",
+   "visible": false,
+   "bbox": [
+    437,
+    70,
+    496,
+    124
+   ]
+  },
+  {
+   "file": "mouth_open",
+   "layer": "mouth_open",
+   "z": 168,
+   "cond": null,
+   "group": "",
+   "psd": "mouth_open",
+   "visible": false,
+   "bbox": [
+    438,
+    65,
+    493,
+    123
+   ]
+  },
+  {
+   "file": "mouth_licking_lips",
+   "layer": "mouth_licking_lips",
+   "z": 169,
+   "cond": null,
+   "group": "",
+   "psd": "mouth_licking_lips",
+   "visible": false,
+   "bbox": [
+    434,
+    69,
+    494,
+    126
+   ]
+  },
+  {
+   "file": "zaa_face_close_1",
+   "layer": "zaa_face_close_1",
+   "z": 170,
+   "cond": null,
+   "group": "",
+   "psd": "zaa_face_close_1",
+   "visible": true,
+   "bbox": [
+    442,
+    49,
+    470,
+    90
+   ]
+  },
+  {
+   "file": "eyes_default",
+   "layer": "eyes_default",
+   "z": 171,
+   "cond": null,
+   "group": "",
+   "psd": "eyes_default",
+   "visible": false,
+   "bbox": [
+    455,
+    31,
+    494,
+    63
+   ]
+  },
+  {
+   "file": "eyes_default_h",
+   "layer": "eyes_default_h",
+   "z": 172,
+   "cond": null,
+   "group": "",
+   "psd": "eyes_default_h",
+   "visible": false,
+   "bbox": [
+    455,
+    31,
+    494,
+    63
+   ]
+  },
+  {
+   "file": "eyes_sexy",
+   "layer": "eyes_sexy",
+   "z": 173,
+   "cond": null,
+   "group": "",
+   "psd": "eyes_sexy",
+   "visible": false,
+   "bbox": [
+    456,
+    29,
+    493,
+    60
+   ]
+  },
+  {
+   "file": "eyes_sexy_h",
+   "layer": "eyes_sexy_h",
+   "z": 174,
+   "cond": null,
+   "group": "",
+   "psd": "eyes_sexy_h",
+   "visible": false,
+   "bbox": [
+    456,
+    29,
+    493,
+    60
+   ]
+  },
+  {
+   "file": "eyes_closed",
+   "layer": "eyes_closed",
+   "z": 175,
+   "cond": null,
+   "group": "",
+   "psd": "eyes_closed",
+   "visible": true,
+   "bbox": [
+    460,
+    30,
+    493,
+    61
+   ]
+  },
+  {
+   "file": "hairp",
+   "layer": "hairp",
+   "z": 176,
+   "cond": null,
+   "group": "",
+   "psd": "hairp_",
+   "visible": false,
+   "bbox": [
+    423,
+    0,
+    631,
+    152
+   ]
+  },
+  {
+   "file": "hairb",
+   "layer": "hairb",
+   "z": 177,
+   "cond": null,
+   "group": "",
+   "psd": "hairb_",
+   "visible": true,
+   "bbox": [
+    423,
+    0,
+    631,
+    152
+   ]
+  },
+  {
+   "file": "hairy",
+   "layer": "hairy",
+   "z": 178,
+   "cond": null,
+   "group": "",
+   "psd": "hairy_",
+   "visible": false,
+   "bbox": [
+    423,
+    0,
+    631,
+    152
+   ]
+  },
+  {
+   "file": "eyebrows_default",
+   "layer": "eyebrows_default",
+   "z": 179,
+   "cond": null,
+   "group": "",
+   "psd": "eyebrows_default",
+   "visible": true,
+   "bbox": [
+    453,
+    19,
+    488,
+    43
+   ]
+  },
+  {
+   "file": "eyebrows_nico",
+   "layer": "eyebrows_nico",
+   "z": 180,
+   "cond": null,
+   "group": "",
+   "psd": "eyebrows_nico",
+   "visible": false,
+   "bbox": [
+    453,
+    19,
+    493,
+    41
+   ]
+  },
+  {
+   "file": "eyebrows_oko",
+   "layer": "eyebrows_oko",
+   "z": 181,
+   "cond": null,
+   "group": "",
+   "psd": "eyebrows_oko",
+   "visible": false,
+   "bbox": [
+    450,
+    18,
+    488,
+    45
+   ]
+  },
+  {
+   "file": "eyebrows_koma",
+   "layer": "eyebrows_koma",
+   "z": 182,
+   "cond": null,
+   "group": "",
+   "psd": "eyebrows_koma",
+   "visible": false,
+   "bbox": [
+    452,
+    25,
+    490,
+    40
+   ]
+  },
+  {
+   "file": "eyebrows_kiri",
+   "layer": "eyebrows_kiri",
+   "z": 183,
+   "cond": null,
+   "group": "",
+   "psd": "eyebrows_kiri",
+   "visible": false,
+   "bbox": [
+    453,
+    19,
+    491,
+    46
+   ]
+  },
+  {
+   "file": "stray_face_2",
+   "layer": "stray_face_2",
+   "z": 184,
+   "cond": null,
+   "group": "",
+   "psd": "stray_face_2",
+   "visible": false,
+   "bbox": [
+    463,
+    71,
+    496,
+    110
+   ]
+  },
+  {
+   "file": "stray_face_1",
+   "layer": "stray_face_1",
+   "z": 185,
+   "cond": null,
+   "group": "",
+   "psd": "stray_face_1",
+   "visible": false,
+   "bbox": [
+    464,
+    71,
+    474,
+    91
+   ]
+  },
+  {
+   "file": "sweat_1",
+   "layer": "sweat_1",
+   "z": 186,
+   "cond": null,
+   "group": "",
+   "psd": "sweat_1",
+   "visible": false,
+   "bbox": [
+    481,
+    70,
+    492,
+    91
+   ]
+  },
+  {
+   "file": "hat",
+   "layer": "hat",
+   "z": 187,
+   "cond": null,
+   "group": "",
+   "psd": "hat",
+   "visible": true,
+   "bbox": [
+    549,
+    0,
+    610,
+    18
+   ]
+  },
+  {
+   "file": "smoke_postsex",
+   "layer": "smoke_postsex",
+   "z": 188,
+   "cond": null,
+   "group": "",
+   "psd": "smoke_postsex",
+   "visible": false,
+   "bbox": [
+    6,
+    37,
+    1422,
+    787
+   ]
+  },
+  {
+   "file": "border_black_effect",
+   "layer": "border_black_effect",
+   "z": 189,
+   "cond": null,
+   "group": "",
+   "psd": "border_black_effect",
+   "visible": false,
+   "bbox": [
+    0,
+    0,
+    1440,
+    810
+   ]
+  }
+ ]
+}

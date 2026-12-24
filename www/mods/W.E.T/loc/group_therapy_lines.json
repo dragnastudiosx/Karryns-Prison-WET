@@ -1,0 +1,322 @@
+{
+  "_help": "Group Therapy (js/71_group_therapy.js). Karryn: gt_* con grupos por nivel de lujuria \"1\"-\"3\" y variantes @proud (orgullosa agrietada) / @nympho (ninfómana o rota). Pacientes: gtp_* con variantes @orc @goblin @lizardman @nerd @human. Narración: n_gt_*. Cada entrada es una lista de filas (máx. ~70 caracteres por fila). {hand} {mouth} {pussy} {anal} = nombre del paciente en ese agujero, {name} = el que habla.",
+
+  "gt_offer": {
+    "1": [["...You know what? I can't keep running from bed to bed.", "Everyone who's hard, get over here. All of you. At once."],
+          ["Fine. Group therapy. One nurse, every patient,", "and nobody waits in line."]],
+    "2": [["Mmh... why make you boys wait your turn?", "Come here, all of you. The nurse will take care of everyone at once.♥"],
+          ["Out of bed. Sheets off, cocks out.", "Today's treatment is a group session.♥"]],
+    "3": [["I want all of them. Every hard cock in this ward. Now.♥", "Gather round the bed, boys. The nurse is spreading her legs.♥"],
+          ["One at a time is so boring...", "Fill every hole I have. Doctor's orders.♥"]]
+  },
+  "gt_offer@proud": [["...This is for efficiency. Nothing else.", "All of you. Over here, before I change my mind."],
+                     ["(What am I saying...? The Chief Warden, calling them over like a...)", "...Just get over here. All of you."]],
+  "gt_offer@nympho": [["Boys~ Who wants to share the nurse?♥", "Everyone gets a hole. Hurry up, I'm already dripping.♥"],
+                      ["Forget the charts. Forget the bandages.", "I want four cocks in me before the clock moves again.♥"]],
+
+  "gt_start": {
+    "1": [["Hah... like this? Legs up, everything open...", "Don't stare like that... just do it."]],
+    "2": [["There. My pussy, my ass, my hand, my mouth...", "Pick a hole, boys. The nurse is all yours.♥"]],
+    "3": [["Look at me... spread wide open on a patient's bed.♥", "My pussy's twitching. Somebody shove it in already.♥"]]
+  },
+  "gt_start@proud": [["(I'm holding my own legs open for them... This is insane.)", "Hurry up and get it over with."]],
+  "gt_start@nympho": [["Holes are open, boys~♥ Don't make me beg...", "...Or do. I'll beg. I'll beg so loud the guards hear it.♥"]],
+
+  "gt_hand": {
+    "1": [["S-so hard... and hot. Just my hand for you, okay?"]],
+    "2": [["Gimme that cock. I'll jerk it while the others fuck me.♥"]],
+    "3": [["Mmh, you're leaking all over my fingers... Good boy.♥", "Keep that precum coming.♥"]]
+  },
+  "gt_hand@proud": [["Tch. Fine, I'll hold it. Don't you dare enjoy it."]],
+  "gt_hand@nympho": [["One for my hand... ahh, it's throbbing like crazy.♥"]],
+
+  "gt_pussy": {
+    "1": [["Hnngh! It's... inside... all the way in at once...!"]],
+    "2": [["Ahh♥ Yes... stretch my pussy out, push it all the way in♥"]],
+    "3": [["Fuck yes♥ Right to the back♥ My pussy was starving for this♥"]]
+  },
+  "gt_pussy@proud": [["Ngh...! Not so rough... you animal...!", "(It's so deep... I can feel the shape of it...)"]],
+  "gt_pussy@nympho": [["Ohh♥ Finally♥ Pound it♥ Pound this slutty nurse pussy♥"]],
+
+  "gt_anal": {
+    "1": [["W-wait, both...? Hah... ahh! My ass...!", "Two at once... they're rubbing together inside me...!"]],
+    "2": [["Ahh♥ My ass too♥ Both holes stuffed full...♥"]],
+    "3": [["Yes♥ Fuck my ass too♥ Grind it against the one in my pussy♥"]]
+  },
+  "gt_anal@proud": [["Hngh...! T-that hole is not for that...!", "(Two of them inside me... and I'm... squeezing them...)"]],
+  "gt_anal@nympho": [["Double-stuffed nurse♥ Best medicine in the whole prison♥"]],
+
+  "gt_mouth": {
+    "1": [["Hah... you too? Fine... put it in my mouth— mmgh!"]],
+    "2": [["Bring it here. I'll suck you off while they fuck me— nngh♥"]],
+    "3": [["Give me that cock. My mouth is the last empty hole♥ Mmmph♥"]]
+  },
+  "gt_mouth@proud": [["Don't you dare— mmgh?! Mmmh!!"]],
+  "gt_mouth@nympho": [["Aaah~♥ Stuff my throat too♥ Mmhph♥"]],
+
+  "gt_fuck": {
+    "1": [["Mmh! Mmgh...!", "(Every hole... all at the same time... I can't think...)"],
+          ["(Their cocks... I can feel them rubbing through my insides...)"],
+          ["(They're not even taking turns... they're just using me...)"]],
+    "2": [["Mmmh♥ Mmgh♥", "(So good... I'm being used like a fuck toy... and I love it...)"],
+          ["(The bed's creaking... the whole ward can hear us fucking...♥)"],
+          ["(Deeper... harder... don't you dare stop...♥)"]],
+    "3": [["Mmmhh♥♥", "(My pussy, my ass, my mouth... all full of cock♥)"],
+          ["(I'm a cum-hungry nurse whore♥ Fill me, fill every hole♥)"],
+          ["(Fuck me harder♥ Wreck me♥ Ruin me for anyone else♥)"]]
+  },
+  "gt_fuck@proud": [["Mmgh...! Mmh...!", "(Why... why does it feel this good...?)"],
+                    ["(I'm the Warden... I'm the Warden... ahh... I can't...)"],
+                    ["(My body's moving on its own... I'm grinding back on them...)"]],
+  "gt_fuck@nympho": [["Mmmh♥ Mmmh♥", "(Yes yes yes♥ This is what I'm for♥)"],
+                     ["(Four cocks♥ Four♥ I could stay like this forever♥)"],
+                     ["(Use me♥ I'm the ward's cum dump♥ Everyone gets a turn♥)"]],
+
+  "gt_peak": {
+    "1": [["(It's coming... something huge is coming...!)"]],
+    "2": [["(I'm gonna cum... cum with every hole stuffed...!♥)"]],
+    "3": [["(Cumming♥ I'm cumming all over your cocks♥)"]]
+  },
+  "gt_peak@proud": [["(No... not in front of them... not like this...!)"]],
+  "gt_peak@nympho": [["(Cum with me♥ All together♥ Fill me up while I cum♥)"]],
+
+  "gt_orgasm": {
+    "1": [["Mmmhhh——!!"]],
+    "2": [["Mmmhh♥♥——!!"]],
+    "3": [["Mmmmhhhh♥♥♥——!!"]]
+  },
+  "gt_orgasm@proud": [["Mmmgh——!!", "(I came... I came from this...)"]],
+  "gt_orgasm@nympho": [["Mmmmhhhh♥♥♥——!!", "(Cumming so hard♥ My holes won't stop squeezing♥)"]],
+
+  "gt_cum_hand": {
+    "1": [["(It's spraying all over my chest... so much...)"]],
+    "2": [["(Hot... his cum's all over my tits♥)"]],
+    "3": [["(Yes♥ Paint my tits white♥)"]]
+  },
+  "gt_cum_hand@proud": [["(Disgusting... it's dripping down my breasts...)"]],
+
+  "gt_cum_anal": {
+    "1": [["(Inside my ass... he came inside my ass...!)"]],
+    "2": [["(My ass is getting filled... so warm♥)"]],
+    "3": [["(Pump it all in♥ Fill my ass with cum♥)"]]
+  },
+  "gt_cum_anal@proud": [["(He's... emptying himself into me... I can feel it pulsing...)"]],
+
+  "gt_cum_pussy": {
+    "1": [["(Deep... inside... it's flooding into my womb...!)"]],
+    "2": [["(A creampie♥ So much... it's overflowing♥)"]],
+    "3": [["(Breed me♥ Fill this nurse pussy to the brim♥)"]]
+  },
+  "gt_cum_pussy@proud": [["(Not inside... he came inside... and I let him...)"]],
+  "gt_cum_pussy@nympho": [["(Ahh♥ That's it♥ Dump it all in my womb♥)"]],
+
+  "gt_cum_mouth": {
+    "1": [["*gulp*... hah... hah... I swallowed it... all of it..."]],
+    "2": [["*gulp*... Mmh♥ So thick... and salty♥", "Thank you for the meal♥"]],
+    "3": [["Ahh~♥ *shows her tongue* All gone♥", "Got any more for me?♥"]]
+  },
+  "gt_cum_mouth@proud": [["Kgh... *cough*... you came... right down my throat..."]],
+  "gt_cum_mouth@nympho": [["Mmmh♥ So good♥", "Your cum is the best medicine in this whole ward♥"]],
+
+  "gt_after": {
+    "1": [["Hah... hah... I'm... soaked... everywhere...", "Was that... really a treatment...?"]],
+    "2": [["Haaah... cum leaking out of both holes...♥", "I think... every patient's been treated...♥"]],
+    "3": [["Ehehe... look at me... a cum-soaked nurse♥", "Same time tomorrow, boys?♥"]]
+  },
+  "gt_after@proud": [["...Get out. All of you. Now.", "(And never... never tell anyone about this...)"]],
+  "gt_after@nympho": [["More... I want more... but my legs won't move♥", "Group therapy every day from now on. Doctor's orders♥"]],
+
+  "gt_end": {
+    "1": [["(I need a shower... and a very long nap.)", "...The infirmary is closed for today."]],
+    "2": [["...The infirmary is closed for today.", "(My legs are still shaking...♥)"]],
+    "3": [["The infirmary's closed, boys♥", "Come back sick tomorrow♥"]]
+  },
+  "gt_end@proud": [["(The report will say the patients were treated.", "That is all it will say.)"]],
+
+  "gtp_join": [["Group session? Hell yes, nurse!"], ["Wait, all of us? At the same time?!"], ["Move over, I want a hole too!"], ["The Warden's offering herself up?! I'm in!"]],
+  "gtp_join@orc": [["ORC FIRST! ORC GETS HOLE!"]],
+  "gtp_join@goblin": [["Hehehe! Goblin wants the butt! Goblin always wants the butt!"]],
+  "gtp_join@lizardman": [["Sssss... a feast for all of usss..."]],
+  "gtp_join@nerd": [["I-is this real? Is this actually happening?!"]],
+
+  "gtp_hand": [["Your hand's so soft, Warden..."], ["Squeeze it... yeah, just like that..."]],
+  "gtp_hand@orc": [["SMALL HAND. SQUEEZE HARDER."]],
+  "gtp_hand@goblin": [["Hehe, the Warden's jerking me off!"]],
+  "gtp_hand@lizardman": [["Ssslower... yesss..."]],
+  "gtp_hand@nerd": [["Th-the Warden's hand... on my...!"]],
+
+  "gtp_pussy": [["Fuck, she's so tight!"], ["Hah! The Warden's pussy is all mine!"], ["She's squeezing me like a vice...!"]],
+  "gtp_pussy@orc": [["TIGHT HUMAN HOLE! GOOD HOLE!"]],
+  "gtp_pussy@goblin": [["Goblin is inside the Warden! Hehehe!"]],
+  "gtp_pussy@lizardman": [["Ssso warm... ssso wet..."]],
+  "gtp_pussy@nerd": [["I-I'm inside... I'm actually inside her...!"]],
+
+  "gtp_anal": [["Her ass is gripping me so hard...!"], ["I can feel the other guy's cock through her!"]],
+  "gtp_anal@orc": [["BUTT HOLE! ORC TAKES BUTT!"]],
+  "gtp_anal@goblin": [["Goblin got the butt! Best hole!"]],
+  "gtp_anal@lizardman": [["Tight... ssso tight..."]],
+  "gtp_anal@nerd": [["S-she's taking it in the ass... incredible...!"]],
+
+  "gtp_mouth": [["Open wide, nurse. Here's your medicine."], ["Look at those lips wrapped around my cock..."]],
+  "gtp_mouth@orc": [["SUCK! SUCK ORC COCK!"]],
+  "gtp_mouth@goblin": [["Goblin cock in Warden mouth! Hehehe!"]],
+  "gtp_mouth@lizardman": [["Ssswallow it, nurse..."]],
+  "gtp_mouth@nerd": [["Her tongue... her tongue is...!"]],
+
+  "gtp_fuck": [["Fuck her harder! She loves it!"], ["The Warden's a total slut for cock!"], ["Look at those tits bounce!"], ["Stop hogging her pussy, I'm next!"], ["She's dripping all over the sheets!"]],
+  "gtp_fuck@orc": [["BREED! BREED!"]],
+  "gtp_fuck@goblin": [["Hehehe! Warden is goblin toy now!"]],
+  "gtp_fuck@lizardman": [["Sssmell her... she'sss in heat..."]],
+  "gtp_fuck@nerd": [["This is better than any book...!"]],
+
+  "gtp_cum": [["Fuck... I'm cumming!"], ["Take it, nurse...!"], ["Here it comes...!"]],
+  "gtp_cum@orc": [["GRAAAAH!!"]],
+  "gtp_cum@goblin": [["GYAAH! Goblin cums!"]],
+  "gtp_cum@lizardman": [["Hsssss——!"]],
+  "gtp_cum@nerd": [["Ahh—! I'm—!"]],
+
+  "gtp_after": [["Best... treatment... ever..."], ["I'm gonna get sick every day now..."], ["Look at her... dripping from everywhere..."]],
+  "gtp_after@orc": [["Orc... feels healed."]],
+  "gtp_after@goblin": [["Goblin comes back tomorrow! Brings friends!"]],
+  "gtp_after@lizardman": [["Sssatisfied..."]],
+  "gtp_after@nerd": [["I'll never forget this... never..."]],
+
+  "n_gt_gather": [["Karryn waves the other patients over. Sheets fly off and cocks rise all around her bed."]],
+  "n_gt_lie": [["Karryn lies back on the bed and pulls her legs up, spreading herself open for the whole ward."]],
+  "n_gt_hand": [["{hand} shoves his cock into Karryn's hand. Her fingers close around it."]],
+  "n_gt_pussy": [["{pussy} lines up and drives his cock deep into Karryn's pussy."]],
+  "n_gt_anal": [["{anal} forces his way into Karryn's ass, right under the cock already filling her pussy."]],
+  "n_gt_mouth": [["{mouth} grabs her head and pushes his cock between Karryn's lips."]],
+  "n_gt_fuck": [["The bed creaks as the patients use Karryn all at once."], ["Wet slaps echo through the infirmary."], ["Karryn's breasts bounce with every thrust."]],
+  "n_gt_peak": [["The thrusts get faster and rougher. Everyone is close."]],
+  "n_gt_orgasm": [["Karryn's whole body convulses. Every hole clamps down at once."]],
+  "n_gt_cum_hand": [["{hand} cums all over Karryn's breasts and belly."]],
+  "n_gt_cum_anal": [["{anal} buries himself in Karryn's ass and cums deep inside."]],
+  "n_gt_cum_pussy": [["{pussy} slams in one last time and floods Karryn's pussy with cum."]],
+  "n_gt_cum_mouth": [["{mouth} cums straight down Karryn's throat."]],
+  "n_gt_after": [["One by one the cocks slide out. Cum leaks from every hole."]],
+  "n_gt_end": [["The patients stagger back to their cells, drained and grinning."]],
+
+  "gt_offer@exhausted": {
+    "1": [["Hah... hah... I can't... my legs...", "(Everything's going dark... No... not in front of them...)"]],
+    "2": [["I... need to sit... just for a...", "(My body won't listen... and they're all getting out of bed...)"]],
+    "3": [["Haah... so tired... I can't stand...", "(They're all staring at me... and I can't even move...)"]]
+  },
+  "gt_offer@exhausted@proud": [["Stay... in your beds...! That's an... order...", "(Damn it... my knees... not now...!)"]],
+  "gt_offer@exhausted@nympho": [["Haah... I'm all out of strength...", "(If they wanted to do anything to me now... I couldn't stop them...♥)"]],
+  "gt_start@exhausted": {
+    "1": [["N-no... get off... I'm the... Warden...", "(I can't even lift my arms...)"]],
+    "2": [["Stop... pulling my legs... apart...", "(I don't have the strength to push them away...)"]],
+    "3": [["Ah... they're spreading me open...", "(I can't fight it... and some part of me doesn't want to...)"]]
+  },
+  "gt_start@exhausted@proud": [["Don't you... dare... touch me...!", "(Move, damn you...! Why won't my body move...?!)"]],
+  "gt_start@exhausted@nympho": [["Mmh... I can't move... so do whatever you want...♥"]],
+  "gt_hand@exhausted": {
+    "1": [["(He's pressing my hand around his cock... I can't even let go...)"]],
+    "3": [["(My fingers closed around it on their own...)"]]
+  },
+  "gt_hand@exhausted@proud": [["(Using my own hand on himself... the bastard...)"]],
+  "gt_hand@exhausted@nympho": [["(So hot... even my limp hand wants to squeeze it...♥)"]],
+  "gt_pussy@exhausted": {
+    "1": [["Nngh...! S-stop... it's going in...!"]],
+    "2": [["Ahh...! He just... shoved it in... I couldn't stop him..."]],
+    "3": [["Hngh...! So deep... and I can't even close my legs..."]]
+  },
+  "gt_pussy@exhausted@proud": [["Get... out...! Get it out of me...!"]],
+  "gt_pussy@exhausted@nympho": [["Ahh...♥ It's inside... I'm too tired to even pretend I don't want it..."]],
+  "gt_anal@exhausted": {
+    "1": [["N-not there too...! Hah... ahh...!"]],
+    "3": [["Both holes... while I can't move... ahh...!"]]
+  },
+  "gt_anal@exhausted@proud": [["(My ass too... they're treating me like a toy...!)"]],
+  "gt_anal@exhausted@nympho": [["Hah...♥ Both at once... and I can't do a thing about it...♥"]],
+  "gt_mouth@exhausted": {
+    "1": [["Mmgh—!? (He's forcing it into my mouth...!)"]],
+    "3": [["Mmh... (I can't turn my head away... I can't even breathe properly...)"]]
+  },
+  "gt_mouth@exhausted@proud": [["Mmmgh—!! (I'll bite... I should bite... but I don't have the strength...!)"]],
+  "gt_mouth@exhausted@nympho": [["Mmh...♥ (Even like this... my tongue is still moving...)"]],
+  "gt_fuck@exhausted": {
+    "1": [["(They're using me... like I'm a doll...)"], ["(I can't... keep my eyes open... but I can feel everything...)"]],
+    "2": [["(Every time I try to push one away, another one grabs me...)"], ["Mmh... mmgh...! (Too much... too much...)"]],
+    "3": [["(They don't care that I'm exhausted... they just keep going...)"], ["(My body's giving up... but it's still reacting...)"]]
+  },
+  "gt_fuck@exhausted@proud": [["(I'll remember every face... every single one...)"], ["(This is nothing... I won't break... I won't...!)"]],
+  "gt_fuck@exhausted@nympho": [["(I can't move a muscle... and it feels so good...♥)"], ["Mmh...♥ (Use me... I'm all yours...)"]],
+  "gt_peak@exhausted": {
+    "1": [["(No... not like this... I can't cum like this...!)"]],
+    "3": [["(It's coming... even though I can barely stay awake...!)"]]
+  },
+  "gt_peak@exhausted@proud": [["(Don't... don't you dare cum for them...!)"]],
+  "gt_peak@exhausted@nympho": [["(I'm going to cum... while they use my limp body...♥)"]],
+  "gt_orgasm@exhausted": [["Hnnngh——!!"], ["Mmmhhh——!! (No...!)"]],
+  "gt_cum_hand@exhausted": [["(He's spraying all over me... I can't even wipe it off...)"]],
+  "gt_cum_anal@exhausted": [["(Inside... my ass... and I couldn't do anything...)"]],
+  "gt_cum_pussy@exhausted": [["(He came inside... I'm too weak to even push him out...)"]],
+  "gt_cum_mouth@exhausted": {
+    "1": [["*cough*... *gulp*... hah... he made me... swallow it..."]],
+    "3": [["*gulp*... hah... hah... it's all... in my stomach..."]]
+  },
+  "gt_cum_mouth@exhausted@proud": [["*cough* *cough*...! You... bastard...!"]],
+  "gt_cum_mouth@exhausted@nympho": [["*gulp*...♥ Hah... I couldn't spit it out even if I wanted to..."]],
+  "gt_after@exhausted": {
+    "1": [["Hah... hah... it's... over...?", "(I can't feel my legs...)"]],
+    "3": [["Haah... haah... they used... all of me...", "(...and I just let them.)"]]
+  },
+  "gt_after@exhausted@proud": [["Hah... hah... remember this... all of you...", "(Every... last... one...)"]],
+  "gt_after@exhausted@nympho": [["Haah...♥ I'm completely drained... and full of them..."]],
+  "gt_end@exhausted": {
+    "1": [["(I passed out on duty... and they...)", "(...I need to sleep. I can't think about this now.)"]],
+    "3": [["(The whole ward had their way with me...)", "(...I should make sure I rest next time. Or should I...?)"]]
+  },
+  "gt_end@exhausted@proud": [["(Never again... I will never let myself fall like that again...)"]],
+  "gt_end@exhausted@nympho": [["(Mmh... maybe I should get tired more often...♥)"]],
+
+  "gtp_join@exhausted": [["Hey... the nurse just collapsed."], ["She's out cold! Nobody's watching!"], ["Look at her, she can't even stand up..."], ["The Warden's all ours, boys!"]],
+  "gtp_hand@exhausted": [["Come on, Warden, hold it for me. Oh wait, you can't."], ["Her hand's all limp... I'll do the squeezing."]],
+  "gtp_pussy@exhausted": [["She can't even close her legs, hah!"], ["Shh... the Warden's taking a nap. I'll be quick."], ["Too tired to fight back, huh?"]],
+  "gtp_anal@exhausted": [["Since she's not complaining..."], ["Her ass is all mine while she's out of it."]],
+  "gtp_mouth@exhausted": [["Open up. Oh, it's already open."], ["Here's your medicine, nurse. Doctor's orders."]],
+  "gtp_fuck@exhausted": [["Should've taken a break, Warden!"], ["Who's in charge now, huh?"], ["She's twitching, she likes it!"], ["Hurry up, she might wake up!"]],
+  "gtp_cum@exhausted": [["Take it, Warden...!"], ["Here's for all the beatings...!"]],
+  "gtp_after@exhausted": [["Best shift ever."], ["Think she'll remember any of this?"], ["Let's get out of here before the guards come."]],
+
+  "n_gt_gather@exhausted": [["Karryn's knees give out and she slumps onto the nearest bed. One by one, the patients climb out of theirs."]],
+  "n_gt_lie@exhausted": [["Rough hands pull Karryn onto her back and spread her legs. She can barely lift a finger to stop them."]],
+  "n_gt_hand@exhausted": [["{hand} wraps Karryn's limp fingers around his cock and holds them there."]],
+  "n_gt_pussy@exhausted": [["{pussy} pins her thighs open and pushes into Karryn's pussy."]],
+  "n_gt_anal@exhausted": [["{anal} slides under her and forces his way into Karryn's ass."]],
+  "n_gt_mouth@exhausted": [["{mouth} tilts her head back and slips his cock between Karryn's parted lips."]],
+  "n_gt_fuck@exhausted": [["The patients take turns holding her down, though she has no strength left to resist."], ["The bed creaks. Karryn's arms hang limp over the edge."], ["Nobody keeps watch. Nobody needs to."]],
+  "n_gt_after@exhausted": [["One by one they pull out, leaving Karryn sprawled across the sheets."]],
+  "n_gt_end@exhausted": [["The patients slip back to their cells before anyone notices. Karryn lies alone in the ward until she can stand again."]],
+  "n_gt_touch_boobs": [["{name} reaches over and gropes Karryn's breast."], ["{name} squeezes one of Karryn's bouncing breasts."]],
+  "n_gt_touch_nipples": [["{name} pinches Karryn's nipple hard."], ["{name} twists Karryn's nipple between his fingers."]],
+  "n_gt_touch_butt": [["{name} grabs Karryn's ass and spreads it wider."], ["{name} squeezes Karryn's ass with both hands."]],
+  "n_gt_touch_clit": [["{name} rubs Karryn's clit while he thrusts."], ["{name}'s thumb finds Karryn's clit."]],
+  "n_gt_touch_kiss": [["{name} turns Karryn's face and kisses her deeply."]],
+  "n_gt_touch_boobs@exhausted": [["{name} gropes Karryn's limp body freely."]],
+  "n_gt_touch_nipples@exhausted": [["{name} pinches Karryn's nipple. She barely reacts."]],
+  "gt_touch_top": {"1": [["Ah! N-not my breasts too...!"]], "2": [["Ahh... hands everywhere... ngh..."], ["Mmh... don't pinch them... ahh..."]], "3": [["Ahh♥ Yes♥ Squeeze them♥"], ["Play with them♥ Everyone♥"]]},
+  "gt_touch_top@proud": [["(Hands everywhere... I'll remember each one...)"]],
+  "gt_touch_top@nympho": [["Ahh♥ More hands♥ Grab everything♥"]],
+  "gt_touch_top@exhausted": [["(Someone's... grabbing my chest...)"]],
+  "gt_touch_bottom": {"1": [["Ngh! Don't spread me like that...!"]], "2": [["Ahh... you're stretching me open..."]], "3": [["Ahh♥ Spread me♥ Show everyone♥"]]},
+  "gt_touch_bottom@proud": [["(Damn them... grabbing me like meat...)"]],
+  "gt_touch_bottom@nympho": [["Ahh♥ Squeeze my ass♥ Harder♥"]],
+  "gt_touch_bottom@exhausted": [["(My hips... they're pulling me...)"]],
+  "gt_touch_front": {"1": [["Ah! N-not my clit... not now!"]], "2": [["Ahh! Too much... I can't...!"]], "3": [["Ahh♥ Rub it♥ I'm gonna cum♥"]]},
+  "gt_touch_front@proud": [["Ngh...! (Don't... make me cum... in front of them...)"]],
+  "gt_touch_front@nympho": [["Ahh♥ Yes♥ Everywhere at once♥"]],
+  "gt_touch_front@exhausted": [["Ah...! (Even now... my body reacts...)"]],
+  "gt_touch_kiss": {"1": [["Mmph...! Chu... mmh..."]], "2": [["Mmh... chu... too many of you..."]], "3": [["Mmh♥ chu♥ Kiss me more♥"]]},
+  "gt_touch_kiss@proud": [["Mmph...! (Don't you dare... mmh...)"]],
+  "gt_touch_kiss@nympho": [["Chu♥ Mmh♥ Everyone kiss me♥"]],
+  "gt_touch_kiss@exhausted": [["Mmh... (Can't even turn my head away...)"]],
+  "gtp_touch": [["My turn to touch."], ["Look at her squirm."], ["Can't keep my hands off her."]],
+  "gtp_touch@orc": [["Orc grabs too."]],
+  "gtp_touch@goblin": [["Hehe! Goblin wants some too!"]],
+  "gtp_touch@lizardman": [["Ssso sssoft everywhere..."]],
+  "gtp_touch@nerd": [["I-I'm touching the warden...!"]],
+  "gtp_touch@human": [["Make some room, I want a feel."]]
+}

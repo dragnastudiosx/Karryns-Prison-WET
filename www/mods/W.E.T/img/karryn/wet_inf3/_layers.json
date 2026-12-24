@@ -1,0 +1,1483 @@
+{
+ "pose": 3,
+ "size": [
+  1440,
+  810
+ ],
+ "source": [
+  2816,
+  1584
+ ],
+ "layers": [
+  {
+   "file": "body_suck_shadow",
+   "layer": "body_suck_shadow",
+   "z": 0,
+   "cond": null,
+   "group": "",
+   "psd": "body_suck_shadow",
+   "visible": true,
+   "bbox": [
+    278,
+    99,
+    1387,
+    768
+   ]
+  },
+  {
+   "file": "bed",
+   "layer": "bed",
+   "z": 1,
+   "cond": null,
+   "group": "",
+   "psd": "bed#",
+   "visible": true,
+   "bbox": [
+    0,
+    574,
+    1300,
+    810
+   ]
+  },
+  {
+   "file": "bed_body_shadow",
+   "layer": "bed_body_shadow",
+   "z": 2,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "bed_body_shadow",
+   "visible": false,
+   "bbox": [
+    114,
+    560,
+    1000,
+    810
+   ]
+  },
+  {
+   "file": "bed_body_shadow_orc",
+   "layer": "bed_body_shadow_orc",
+   "z": 3,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "bed_body_shadow_orc",
+   "visible": true,
+   "bbox": [
+    28,
+    560,
+    1083,
+    810
+   ]
+  },
+  {
+   "file": "bed_body_shadow_nerds",
+   "layer": "bed_body_shadow_nerds",
+   "z": 4,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "bed_body_shadow_nerds",
+   "visible": false,
+   "bbox": [
+    114,
+    560,
+    1000,
+    810
+   ]
+  },
+  {
+   "file": "bed_body_shadow_lizardman",
+   "layer": "bed_body_shadow_lizardman",
+   "z": 5,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "bed_body_shadow_lizardman",
+   "visible": false,
+   "bbox": [
+    114,
+    560,
+    1027,
+    810
+   ]
+  },
+  {
+   "file": "bed_body_shadow_goblins",
+   "layer": "bed_body_shadow_goblins",
+   "z": 6,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "bed_body_shadow_goblins",
+   "visible": false,
+   "bbox": [
+    199,
+    573,
+    935,
+    810
+   ]
+  },
+  {
+   "file": "backa_orc_normal",
+   "layer": "backa_orc_normal",
+   "z": 7,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_orc_normal",
+   "visible": true,
+   "bbox": [
+    176,
+    463,
+    944,
+    810
+   ]
+  },
+  {
+   "file": "backa_orc_dark",
+   "layer": "backa_orc_dark",
+   "z": 8,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_orc_dark",
+   "visible": false,
+   "bbox": [
+    176,
+    463,
+    944,
+    810
+   ]
+  },
+  {
+   "file": "backa_nerd_normal",
+   "layer": "backa_nerd_normal",
+   "z": 9,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_nerd_normal",
+   "visible": false,
+   "bbox": [
+    218,
+    463,
+    900,
+    810
+   ]
+  },
+  {
+   "file": "backa_nerd_pale",
+   "layer": "backa_nerd_pale",
+   "z": 10,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_nerd_pale",
+   "visible": false,
+   "bbox": [
+    218,
+    463,
+    900,
+    810
+   ]
+  },
+  {
+   "file": "backa_nerd_black",
+   "layer": "backa_nerd_black",
+   "z": 11,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_nerd_black",
+   "visible": false,
+   "bbox": [
+    218,
+    463,
+    900,
+    810
+   ]
+  },
+  {
+   "file": "backa_lizardman_normal",
+   "layer": "backa_lizardman_normal",
+   "z": 12,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_lizardman_normal",
+   "visible": false,
+   "bbox": [
+    231,
+    474,
+    1004,
+    810
+   ]
+  },
+  {
+   "file": "backa_lizardman_dark",
+   "layer": "backa_lizardman_dark",
+   "z": 13,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_lizardman_dark",
+   "visible": false,
+   "bbox": [
+    239,
+    474,
+    1004,
+    810
+   ]
+  },
+  {
+   "file": "backa_human_normal",
+   "layer": "backa_human_normal",
+   "z": 14,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_human_normal",
+   "visible": false,
+   "bbox": [
+    236,
+    467,
+    882,
+    810
+   ]
+  },
+  {
+   "file": "backa_human_black",
+   "layer": "backa_human_black",
+   "z": 15,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_human_black",
+   "visible": false,
+   "bbox": [
+    236,
+    467,
+    882,
+    810
+   ]
+  },
+  {
+   "file": "backa_human_pale",
+   "layer": "backa_human_pale",
+   "z": 16,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_human_pale",
+   "visible": false,
+   "bbox": [
+    236,
+    467,
+    882,
+    810
+   ]
+  },
+  {
+   "file": "backa_goblin_normal",
+   "layer": "backa_goblin_normal",
+   "z": 17,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_goblin_normal",
+   "visible": false,
+   "bbox": [
+    252,
+    512,
+    818,
+    810
+   ]
+  },
+  {
+   "file": "backa_goblin_dark",
+   "layer": "backa_goblin_dark",
+   "z": 18,
+   "cond": null,
+   "group": "Prisoners (elements)",
+   "psd": "backA_goblin_dark",
+   "visible": false,
+   "bbox": [
+    252,
+    512,
+    818,
+    810
+   ]
+  },
+  {
+   "file": "wounds1_all",
+   "layer": "wounds1_all",
+   "z": 19,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds1_all",
+   "visible": false,
+   "bbox": [
+    399,
+    705,
+    450,
+    761
+   ]
+  },
+  {
+   "file": "wounds2_all",
+   "layer": "wounds2_all",
+   "z": 20,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds2_all",
+   "visible": false,
+   "bbox": [
+    691,
+    632,
+    719,
+    661
+   ]
+  },
+  {
+   "file": "wounds3_all",
+   "layer": "wounds3_all",
+   "z": 21,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds3_all",
+   "visible": false,
+   "bbox": [
+    378,
+    630,
+    405,
+    667
+   ]
+  },
+  {
+   "file": "wounds5_only_goblin",
+   "layer": "wounds5_only_goblin",
+   "z": 22,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds5_only goblin",
+   "visible": false,
+   "bbox": [
+    619,
+    693,
+    774,
+    810
+   ]
+  },
+  {
+   "file": "wounds6_only_goblin",
+   "layer": "wounds6_only_goblin",
+   "z": 23,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds6_only goblin",
+   "visible": false,
+   "bbox": [
+    418,
+    677,
+    578,
+    810
+   ]
+  },
+  {
+   "file": "wounds6_humans_lizard_nerd_orc",
+   "layer": "wounds6_humans_lizard_nerd_orc",
+   "z": 24,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds6_humans_lizard_nerd_orc",
+   "visible": false,
+   "bbox": [
+    734,
+    656,
+    889,
+    783
+   ]
+  },
+  {
+   "file": "wounds5_humans_lizard_nerd_orc",
+   "layer": "wounds5_humans_lizard_nerd_orc",
+   "z": 25,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds5_humans_lizard_nerd_orc",
+   "visible": true,
+   "bbox": [
+    276,
+    577,
+    436,
+    732
+   ]
+  },
+  {
+   "file": "wounds7_humans_lizard_nerd_orc",
+   "layer": "wounds7_humans_lizard_nerd_orc",
+   "z": 26,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds7_humans_lizard_nerd_orc",
+   "visible": true,
+   "bbox": [
+    241,
+    634,
+    469,
+    810
+   ]
+  },
+  {
+   "file": "wounds8_humans_lizard_nerd_orc",
+   "layer": "wounds8_humans_lizard_nerd_orc",
+   "z": 27,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds8_humans_lizard_nerd_orc",
+   "visible": true,
+   "bbox": [
+    554,
+    609,
+    781,
+    810
+   ]
+  },
+  {
+   "file": "wounds7_only_goblin",
+   "layer": "wounds7_only_goblin",
+   "z": 28,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds7_only goblin",
+   "visible": false,
+   "bbox": [
+    319,
+    634,
+    547,
+    810
+   ]
+  },
+  {
+   "file": "wounds8_only_goblin",
+   "layer": "wounds8_only_goblin",
+   "z": 29,
+   "cond": null,
+   "group": "Prisoners (Wounds)",
+   "psd": "Wounds8_only goblin",
+   "visible": false,
+   "bbox": [
+    589,
+    590,
+    816,
+    810
+   ]
+  },
+  {
+   "file": "kcup_shadow",
+   "layer": "kcup_shadow",
+   "z": 30,
+   "cond": null,
+   "group": "",
+   "psd": "kcup_shadow",
+   "visible": true,
+   "bbox": [
+    410,
+    556,
+    1012,
+    810
+   ]
+  },
+  {
+   "file": "hcup_shadow",
+   "layer": "hcup_shadow",
+   "z": 31,
+   "cond": null,
+   "group": "",
+   "psd": "hcup_shadow",
+   "visible": false,
+   "bbox": [
+    422,
+    564,
+    1027,
+    772
+   ]
+  },
+  {
+   "file": "pcup_shadow",
+   "layer": "pcup_shadow",
+   "z": 32,
+   "cond": null,
+   "group": "",
+   "psd": "pcup_shadow",
+   "visible": false,
+   "bbox": [
+    398,
+    537,
+    1076,
+    810
+   ]
+  },
+  {
+   "file": "chin_hard_orc_normal",
+   "layer": "chin_hard_orc_normal",
+   "z": 33,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_orc_normal",
+   "visible": true,
+   "bbox": [
+    525,
+    460,
+    616,
+    682
+   ]
+  },
+  {
+   "file": "chin_hard_orc_dark",
+   "layer": "chin_hard_orc_dark",
+   "z": 34,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_orc_dark",
+   "visible": false,
+   "bbox": [
+    525,
+    460,
+    616,
+    681
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_skin_pale",
+   "layer": "chin_hard_nerd_skin_pale",
+   "z": 35,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_nerd_skin_pale",
+   "visible": false,
+   "bbox": [
+    498,
+    443,
+    659,
+    672
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_skin_normal",
+   "layer": "chin_hard_nerd_skin_normal",
+   "z": 36,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_nerd_skin_normal",
+   "visible": false,
+   "bbox": [
+    498,
+    443,
+    659,
+    672
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_skin_black",
+   "layer": "chin_hard_nerd_skin_black",
+   "z": 37,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_nerd_skin_black",
+   "visible": false,
+   "bbox": [
+    498,
+    443,
+    659,
+    672
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_half_pale",
+   "layer": "chin_hard_nerd_half_pale",
+   "z": 38,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_nerd_half_pale",
+   "visible": false,
+   "bbox": [
+    498,
+    451,
+    659,
+    672
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_half_normal",
+   "layer": "chin_hard_nerd_half_normal",
+   "z": 39,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_nerd_half_normal",
+   "visible": false,
+   "bbox": [
+    498,
+    451,
+    659,
+    672
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_half_black",
+   "layer": "chin_hard_nerd_half_black",
+   "z": 40,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_nerd_half_black",
+   "visible": false,
+   "bbox": [
+    498,
+    451,
+    659,
+    672
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_cut_pale",
+   "layer": "chin_hard_nerd_cut_pale",
+   "z": 41,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_nerd_cut_pale",
+   "visible": false,
+   "bbox": [
+    498,
+    451,
+    659,
+    672
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_cut_normal",
+   "layer": "chin_hard_nerd_cut_normal",
+   "z": 42,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_nerd_cut_normal",
+   "visible": false,
+   "bbox": [
+    498,
+    451,
+    659,
+    672
+   ]
+  },
+  {
+   "file": "chin_hard_nerd_cut_black",
+   "layer": "chin_hard_nerd_cut_black",
+   "z": 43,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_nerd_cut_black",
+   "visible": false,
+   "bbox": [
+    498,
+    451,
+    659,
+    672
+   ]
+  },
+  {
+   "file": "chin_hard_lizardman_normal",
+   "layer": "chin_hard_lizardman_normal",
+   "z": 44,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_lizardman_normal",
+   "visible": false,
+   "bbox": [
+    526,
+    443,
+    612,
+    669
+   ]
+  },
+  {
+   "file": "chin_hard_lizardman_dark",
+   "layer": "chin_hard_lizardman_dark",
+   "z": 45,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_lizardman_dark",
+   "visible": false,
+   "bbox": [
+    526,
+    443,
+    612,
+    669
+   ]
+  },
+  {
+   "file": "chin_hard_human_skin_pale",
+   "layer": "chin_hard_human_skin_pale",
+   "z": 46,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_human_skin_pale",
+   "visible": false,
+   "bbox": [
+    499,
+    443,
+    659,
+    711
+   ]
+  },
+  {
+   "file": "chin_hard_human_skin_normal",
+   "layer": "chin_hard_human_skin_normal",
+   "z": 47,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_human_skin_normal",
+   "visible": false,
+   "bbox": [
+    499,
+    443,
+    659,
+    711
+   ]
+  },
+  {
+   "file": "chin_hard_human_skin_black",
+   "layer": "chin_hard_human_skin_black",
+   "z": 48,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_human_skin_black",
+   "visible": false,
+   "bbox": [
+    499,
+    443,
+    659,
+    711
+   ]
+  },
+  {
+   "file": "chin_hard_human_half_pale",
+   "layer": "chin_hard_human_half_pale",
+   "z": 49,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_human_half_pale",
+   "visible": false,
+   "bbox": [
+    499,
+    451,
+    659,
+    711
+   ]
+  },
+  {
+   "file": "chin_hard_human_half_normal",
+   "layer": "chin_hard_human_half_normal",
+   "z": 50,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_human_half_normal",
+   "visible": false,
+   "bbox": [
+    499,
+    451,
+    659,
+    711
+   ]
+  },
+  {
+   "file": "chin_hard_human_half_black",
+   "layer": "chin_hard_human_half_black",
+   "z": 51,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_human_half_black",
+   "visible": false,
+   "bbox": [
+    499,
+    451,
+    659,
+    711
+   ]
+  },
+  {
+   "file": "chin_hard_human_cut_pale",
+   "layer": "chin_hard_human_cut_pale",
+   "z": 52,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_human_cut_pale",
+   "visible": false,
+   "bbox": [
+    499,
+    451,
+    660,
+    711
+   ]
+  },
+  {
+   "file": "chin_hard_human_cut_normal",
+   "layer": "chin_hard_human_cut_normal",
+   "z": 53,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_human_cut_normal",
+   "visible": false,
+   "bbox": [
+    499,
+    451,
+    659,
+    711
+   ]
+  },
+  {
+   "file": "chin_hard_human_cut_black",
+   "layer": "chin_hard_human_cut_black",
+   "z": 54,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_human_cut_black",
+   "visible": false,
+   "bbox": [
+    499,
+    451,
+    660,
+    711
+   ]
+  },
+  {
+   "file": "chin_hard_goblin_normal",
+   "layer": "chin_hard_goblin_normal",
+   "z": 55,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_goblin_normal",
+   "visible": false,
+   "bbox": [
+    530,
+    451,
+    612,
+    693
+   ]
+  },
+  {
+   "file": "chin_hard_goblin_dark",
+   "layer": "chin_hard_goblin_dark",
+   "z": 56,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_goblin_dark",
+   "visible": false,
+   "bbox": [
+    530,
+    451,
+    612,
+    692
+   ]
+  },
+  {
+   "file": "zaa_chin_hard_1",
+   "layer": "zaa_chin_hard_1",
+   "z": 57,
+   "cond": null,
+   "group": "",
+   "psd": "zaa_chin_hard_1",
+   "visible": false,
+   "bbox": [
+    538,
+    487,
+    621,
+    693
+   ]
+  },
+  {
+   "file": "tongue_animation",
+   "layer": "tongue_animation",
+   "z": 58,
+   "cond": null,
+   "group": "",
+   "psd": "tongue_animation",
+   "visible": false,
+   "bbox": [
+    546,
+    553,
+    591,
+    596
+   ]
+  },
+  {
+   "file": "bodybase_suck",
+   "layer": "bodybase_suck",
+   "z": 59,
+   "cond": null,
+   "group": "",
+   "psd": "bodybase_suck",
+   "visible": false,
+   "bbox": [
+    392,
+    352,
+    1299,
+    810
+   ]
+  },
+  {
+   "file": "bodybase_suck_animation",
+   "layer": "bodybase_suck_animation",
+   "z": 60,
+   "cond": null,
+   "group": "",
+   "psd": "bodybase_suck_animation",
+   "visible": true,
+   "bbox": [
+    392,
+    390,
+    1299,
+    810
+   ]
+  },
+  {
+   "file": "bed__2",
+   "layer": "bed",
+   "z": 61,
+   "cond": null,
+   "group": "",
+   "psd": "bed#",
+   "visible": true,
+   "bbox": [
+    1105,
+    735,
+    1240,
+    810
+   ]
+  },
+  {
+   "file": "hcup",
+   "layer": "hcup",
+   "z": 62,
+   "cond": null,
+   "group": "",
+   "psd": "hcup_",
+   "visible": false,
+   "bbox": [
+    601,
+    497,
+    950,
+    718
+   ]
+  },
+  {
+   "file": "kcup",
+   "layer": "kcup",
+   "z": 63,
+   "cond": null,
+   "group": "",
+   "psd": "kcup_",
+   "visible": true,
+   "bbox": [
+    540,
+    484,
+    1007,
+    797
+   ]
+  },
+  {
+   "file": "bodybase_suck__2",
+   "layer": "bodybase_suck",
+   "z": 64,
+   "cond": null,
+   "group": "",
+   "psd": "bodybase_suck#",
+   "visible": true,
+   "bbox": [
+    490,
+    586,
+    600,
+    711
+   ]
+  },
+  {
+   "file": "chin_hard_cut_only_human_and_nerd",
+   "layer": "chin_hard_cut_only_human_and_nerd",
+   "z": 65,
+   "cond": null,
+   "group": "",
+   "psd": "chin_hard_cut_only_human_and_nerd",
+   "visible": false,
+   "bbox": [
+    520,
+    630,
+    620,
+    698
+   ]
+  },
+  {
+   "file": "pcup",
+   "layer": "pcup",
+   "z": 66,
+   "cond": null,
+   "group": "",
+   "psd": "pcup_",
+   "visible": false,
+   "bbox": [
+    439,
+    446,
+    1145,
+    810
+   ]
+  },
+  {
+   "file": "bodybase_suck_head_animation",
+   "layer": "bodybase_suck_head_animation",
+   "z": 67,
+   "cond": null,
+   "group": "",
+   "psd": "bodybase_suck_head_animation",
+   "visible": true,
+   "bbox": [
+    425,
+    352,
+    651,
+    595
+   ]
+  },
+  {
+   "file": "mouth_suck1",
+   "layer": "mouth_suck1",
+   "z": 68,
+   "cond": null,
+   "group": "",
+   "psd": "mouth_suck1",
+   "visible": false,
+   "bbox": [
+    529,
+    555,
+    582,
+    588
+   ]
+  },
+  {
+   "file": "mouth_suck2",
+   "layer": "mouth_suck2",
+   "z": 69,
+   "cond": null,
+   "group": "",
+   "psd": "mouth_suck2",
+   "visible": true,
+   "bbox": [
+    529,
+    559,
+    610,
+    595
+   ]
+  },
+  {
+   "file": "sweat_1",
+   "layer": "sweat_1",
+   "z": 70,
+   "cond": null,
+   "group": "",
+   "psd": "sweat_1",
+   "visible": false,
+   "bbox": [
+    525,
+    381,
+    537,
+    416
+   ]
+  },
+  {
+   "file": "hairp",
+   "layer": "hairp",
+   "z": 71,
+   "cond": null,
+   "group": "",
+   "psd": "hairp_",
+   "visible": false,
+   "bbox": [
+    348,
+    263,
+    684,
+    673
+   ]
+  },
+  {
+   "file": "hairy",
+   "layer": "hairy",
+   "z": 72,
+   "cond": null,
+   "group": "",
+   "psd": "hairy_",
+   "visible": false,
+   "bbox": [
+    348,
+    263,
+    684,
+    673
+   ]
+  },
+  {
+   "file": "hairb",
+   "layer": "hairb",
+   "z": 73,
+   "cond": null,
+   "group": "",
+   "psd": "hairb_",
+   "visible": false,
+   "bbox": [
+    348,
+    263,
+    684,
+    673
+   ]
+  },
+  {
+   "file": "zaa_face_1",
+   "layer": "zaa_face_1",
+   "z": 74,
+   "cond": null,
+   "group": "",
+   "psd": "zaa_face_1",
+   "visible": true,
+   "bbox": [
+    495,
+    489,
+    573,
+    589
+   ]
+  },
+  {
+   "file": "eyes_one_open_one_closed",
+   "layer": "eyes_one_open_one_closed",
+   "z": 75,
+   "cond": null,
+   "group": "",
+   "psd": "eyes_one_open_one_closed",
+   "visible": false,
+   "bbox": [
+    447,
+    421,
+    594,
+    544
+   ]
+  },
+  {
+   "file": "eyes_one_open_one_closed_h",
+   "layer": "eyes_one_open_one_closed_h",
+   "z": 76,
+   "cond": null,
+   "group": "",
+   "psd": "eyes_one_open_one_closed_h",
+   "visible": true,
+   "bbox": [
+    447,
+    421,
+    594,
+    544
+   ]
+  },
+  {
+   "file": "eyes_default",
+   "layer": "eyes_default",
+   "z": 77,
+   "cond": null,
+   "group": "",
+   "psd": "eyes_default",
+   "visible": false,
+   "bbox": [
+    447,
+    419,
+    591,
+    544
+   ]
+  },
+  {
+   "file": "eyes_default_h",
+   "layer": "eyes_default_h",
+   "z": 78,
+   "cond": null,
+   "group": "",
+   "psd": "eyes_default_h",
+   "visible": false,
+   "bbox": [
+    447,
+    419,
+    591,
+    544
+   ]
+  },
+  {
+   "file": "eyebrows_far_oko1",
+   "layer": "eyebrows_far_oko1",
+   "z": 79,
+   "cond": null,
+   "group": "",
+   "psd": "eyebrows_far_oko1",
+   "visible": false,
+   "bbox": [
+    436,
+    406,
+    570,
+    515
+   ]
+  },
+  {
+   "file": "eyebrows_far_nico2",
+   "layer": "eyebrows_far_nico2",
+   "z": 80,
+   "cond": null,
+   "group": "",
+   "psd": "eyebrows_far_nico2",
+   "visible": false,
+   "bbox": [
+    442,
+    412,
+    588,
+    523
+   ]
+  },
+  {
+   "file": "eyebrows_far_nico1",
+   "layer": "eyebrows_far_nico1",
+   "z": 81,
+   "cond": null,
+   "group": "",
+   "psd": "eyebrows_far_nico1",
+   "visible": false,
+   "bbox": [
+    441,
+    414,
+    587,
+    524
+   ]
+  },
+  {
+   "file": "eyebrows_far_koma2",
+   "layer": "eyebrows_far_koma2",
+   "z": 82,
+   "cond": null,
+   "group": "",
+   "psd": "eyebrows_far_koma2",
+   "visible": false,
+   "bbox": [
+    442,
+    419,
+    585,
+    533
+   ]
+  },
+  {
+   "file": "eyebrows_far_koma1",
+   "layer": "eyebrows_far_koma1",
+   "z": 83,
+   "cond": null,
+   "group": "",
+   "psd": "eyebrows_far_koma1",
+   "visible": false,
+   "bbox": [
+    447,
+    419,
+    586,
+    533
+   ]
+  },
+  {
+   "file": "eyebrows_far_kiri2",
+   "layer": "eyebrows_far_kiri2",
+   "z": 84,
+   "cond": null,
+   "group": "",
+   "psd": "eyebrows_far_kiri2",
+   "visible": false,
+   "bbox": [
+    426,
+    402,
+    570,
+    517
+   ]
+  },
+  {
+   "file": "eyebrows_far_kiri1",
+   "layer": "eyebrows_far_kiri1",
+   "z": 85,
+   "cond": null,
+   "group": "",
+   "psd": "eyebrows_far_kiri1",
+   "visible": true,
+   "bbox": [
+    428,
+    406,
+    565,
+    514
+   ]
+  },
+  {
+   "file": "stray_face_close_2",
+   "layer": "stray_face_close_2",
+   "z": 86,
+   "cond": null,
+   "group": "",
+   "psd": "stray_face_close_2",
+   "visible": false,
+   "bbox": [
+    504,
+    534,
+    610,
+    582
+   ]
+  },
+  {
+   "file": "stray_face_close_1",
+   "layer": "stray_face_close_1",
+   "z": 87,
+   "cond": null,
+   "group": "",
+   "psd": "stray_face_close_1",
+   "visible": false,
+   "bbox": [
+    582,
+    534,
+    610,
+    556
+   ]
+  },
+  {
+   "file": "stray_boobs_2_pcup",
+   "layer": "stray_boobs_2_pcup",
+   "z": 88,
+   "cond": null,
+   "group": "",
+   "psd": "stray_boobs_2_pcup",
+   "visible": true,
+   "bbox": [
+    586,
+    697,
+    702,
+    749
+   ]
+  },
+  {
+   "file": "stray_boobs_1_pcup",
+   "layer": "stray_boobs_1_pcup",
+   "z": 89,
+   "cond": null,
+   "group": "",
+   "psd": "stray_boobs_1 pcup",
+   "visible": true,
+   "bbox": [
+    683,
+    699,
+    702,
+    749
+   ]
+  },
+  {
+   "file": "zaa_boobs_boobs_1_kcup_copia",
+   "layer": "zaa_boobs_boobs_1_kcup_copia",
+   "z": 90,
+   "cond": null,
+   "group": "",
+   "psd": "zaa_boobs_boobs_1_kcup copia",
+   "visible": false,
+   "bbox": [
+    634,
+    574,
+    765,
+    698
+   ]
+  },
+  {
+   "file": "zaa_boobs_boobs_1_kcup",
+   "layer": "zaa_boobs_boobs_1_kcup",
+   "z": 91,
+   "cond": null,
+   "group": "",
+   "psd": "zaa_boobs_boobs_1_kcup",
+   "visible": false,
+   "bbox": [
+    630,
+    584,
+    793,
+    738
+   ]
+  },
+  {
+   "file": "zaa_boobs_boobs_1_pcup",
+   "layer": "zaa_boobs_boobs_1_pcup",
+   "z": 92,
+   "cond": null,
+   "group": "",
+   "psd": "zaa_boobs_boobs_1_pcup",
+   "visible": false,
+   "bbox": [
+    528,
+    617,
+    800,
+    810
+   ]
+  },
+  {
+   "file": "stray_boobs_2",
+   "layer": "stray_boobs_2",
+   "z": 93,
+   "cond": null,
+   "group": "",
+   "psd": "stray_boobs_2",
+   "visible": false,
+   "bbox": [
+    651,
+    626,
+    768,
+    678
+   ]
+  },
+  {
+   "file": "stray_boobs_1",
+   "layer": "stray_boobs_1",
+   "z": 94,
+   "cond": null,
+   "group": "",
+   "psd": "stray_boobs_1",
+   "visible": false,
+   "bbox": [
+    748,
+    628,
+    768,
+    678
+   ]
+  },
+  {
+   "file": "hat",
+   "layer": "hat",
+   "z": 95,
+   "cond": null,
+   "group": "",
+   "psd": "hat",
+   "visible": true,
+   "bbox": [
+    319,
+    219,
+    581,
+    419
+   ]
+  },
+  {
+   "file": "smoke_postsex",
+   "layer": "smoke_postsex",
+   "z": 96,
+   "cond": null,
+   "group": "",
+   "psd": "smoke_postsex",
+   "visible": false,
+   "bbox": [
+    6,
+    37,
+    1422,
+    787
+   ]
+  },
+  {
+   "file": "border_black_effect",
+   "layer": "border_black_effect",
+   "z": 97,
+   "cond": null,
+   "group": "",
+   "psd": "border_black_effect",
+   "visible": false,
+   "bbox": [
+    0,
+    0,
+    1440,
+    810
+   ]
+  }
+ ]
+}

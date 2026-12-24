@@ -1,0 +1,55 @@
+{
+ "_help": "Fixed terms: they are protected before the text is sent and always come out like this. Value: a string, or per language {\"es\": \"...\", \"*\": fallback}. Keys starting with _ are ignored.",
+ "Karryn": "Karryn",
+ "Nami": "Nami",
+ "Fort Ganon": {
+  "es": "Fuerte Ganon",
+  "*": "Fort Ganon"
+ },
+ "Yasu": "Yasu",
+ "Tonkin": "Tonkin",
+ "Cargill": "Cargill",
+ "Aron": "Aron",
+ "Noinim": "Noinim",
+ "Gobriel": "Gobriel",
+ "W.E.T": "W.E.T",
+ "the Chief Warden": {
+  "es": "la Directora"
+ },
+ "Chief Warden": {
+  "es": "Directora"
+ },
+ "the Warden": {
+  "es": "la Directora"
+ },
+ "el jefe de guardia": {
+  "es": "la Directora"
+ },
+ "la jefa de guardia": {
+  "es": "la Directora"
+ },
+ "del jefe de guardia": {
+  "es": "de la Directora"
+ },
+ "al jefe de guardia": {
+  "es": "a la Directora"
+ },
+ "jefe de guardia": {
+  "es": "Directora"
+ },
+ "jefa de guardia": {
+  "es": "Directora"
+ },
+ "el jefe de vigilancia": {
+  "es": "la Directora"
+ },
+ "del jefe de vigilancia": {
+  "es": "de la Directora"
+ },
+ "al jefe de vigilancia": {
+  "es": "a la Directora"
+ },
+ "jefe de vigilancia": {
+  "es": "Directora"
+ }
+}

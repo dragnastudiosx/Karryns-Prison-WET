@@ -1,0 +1,358 @@
+{
+ "k_intro": {
+  "proud": ["Wh-what is this?! Get me out of this wall this instant!", "Stuck. Stuck like a cork in a bottle... This is beneath me!", ["Whoever is on the other side...", "Don't you DARE touch me!"]],
+  "cracking": ["Damn it, I can't move my hips at all... and everything is hanging out back there...", ["I can't see a thing behind me...", "Why is my heart beating this fast?"]],
+  "0": ["N-no, no, no! I'm stuck! Somebody help me!", "My whole lower half is on the other side... anyone could just walk up and...!"],
+  "1": ["I'm stuck... and my ass is sticking out for the whole cell block to see...", ["Please, nobody come this way...", "...please."]],
+  "2": ["Stuck in a wall with my butt in the air... I know exactly how this ends.", "Mmh... I can feel the draft on my pussy. Someone's going to notice soon."],
+  "3": ["Ahh~ My holes are just on display back there, aren't they? Free for anyone~", "Stuck... and dripping already. Come on, boys, I won't even see your faces~"],
+  "nympho": ["A glory hole, but I'm the hole~ Line up, boys! Every one of you!", ["I can't see you, I can't stop you...", "So just use me already~!"]]
+ },
+ "k_hear": {
+  "proud": ["Footsteps... Stay back! I am the Warden of this prison!", "I hear you breathing back there. Touch me and you'll rot in solitary!"],
+  "cracking": ["S-someone's there... I can feel him staring at my ass...", "Another one... my legs are shaking, damn it..."],
+  "0": ["Who's there?! Don't... don't come any closer!", "I can hear him unzipping... no, no, no..."],
+  "1": ["Someone's behind me... I can hear him jerking off...", "Ugh... his breath is on my ass..."],
+  "2": ["Another one... I can smell his cock from here.", "Mmh, he's taking his time looking. Like what you see?"],
+  "3": ["Ooh, next one~ Is he big? Please be big~", "I can hear him stroking it... hurry up and put it in~"],
+  "nympho": ["Next! Don't keep my holes waiting~", "Another cock for the Warden~ Come on, I'm right here, wide open~"]
+ },
+ "k_hear@givein": {
+  "proud": ["...Just get it over with. I'm not enjoying this."],
+  "2": ["I'll... I'll push back for you. Just this once."],
+  "3": ["Here, I'll arch my back for you~ Easy access~"]
+ },
+ "k_tease": {
+  "proud": ["Don't rub that filthy thing on me!", "Get that... THING away from my body!"],
+  "cracking": ["He's rubbing it... right on my... nnh, stop teasing!"],
+  "0": ["N-no! It's touching! It's touching me!", "Please, not there, not there...!"],
+  "1": ["It's so hot... he's sliding it up and down my slit...", "Ngh... just... stop teasing..."],
+  "2": ["Mmh... quit teasing me and stick it in already.", "He's painting my lips with his precum... nasty bastard~"],
+  "3": ["Ahh~ rubbing the tip on me~ Put it in, put it in, put it in~!", "You're making me drip all over your cock~"],
+  "nympho": ["Stop teasing and FUCK me!", "I'm grinding back on it, see? I want it~"]
+ },
+ "k_insert_pussy": {
+  "proud": ["Hngh?! Get it out! Get it out of my pussy!", "You worm... How dare you put that inside the Warden!"],
+  "cracking": ["Hah... it's in... my pussy's swallowing it whole...", "D-damn it... why does it slide in so easily..."],
+  "0": ["Aaah! It's inside! It's inside my pussy!", "N-no! Pull it out! It's too deep!"],
+  "1": ["Nnngh... it's stretching me open...", "It's in... all the way in... I can't even see who's fucking me..."],
+  "2": ["Ahh~ Yes, right in my pussy~", "Fuck... that fills me up nicely..."],
+  "3": ["Ohh~ Pussy's full~ Now pound it~!", "Yes! Fuck my pussy, whoever you are~!"],
+  "nympho": ["Finally! Fill me up! Fuck my cunt raw!", "Ahh~ That's it, bottom it out~!"]
+ },
+ "k_insert_anal": {
+  "proud": ["Wh- NOT THERE! That's not where it goes!", "My ass?! You disgusting animal!"],
+  "cracking": ["In my ass... he's stuffing my ass... and I'm letting him...", "Hngh... it's opening me up back there..."],
+  "0": ["Not my butt! It hurts! It's too big for there!", "Aaaah! Wrong hole! Wrong hole!"],
+  "1": ["Ugh... he's forcing it into my ass...", "My asshole is being stretched... nngh..."],
+  "2": ["Mmh, going for the ass, huh? Fine... slow at first...", "Ahh... my ass is so full..."],
+  "3": ["Yes, my ass~! Ram it in my ass~!", "Ooh, butt stuff~ Stretch me out~"],
+  "nympho": ["My ass is yours! Fuck it till it gapes!", "Ahh~ Anal~ Deeper~!"]
+ },
+ "k_thrust": {
+  "proud": ["...I won't make a sound... I won't...!", "Hmph... is that all...? Nngh...", "This means nothing. NOTHING!"],
+  "cracking": ["Nnh... ahh... stop... it's hitting the spot...", "Don't... make me moan... hah..."],
+  "0": ["Ah! Ah! Stop it! Stop!", "It hurts... it's too much...", "Nnngh...!"],
+  "1": ["Ahh... nngh... it's going so deep...", "Hah... hah... my legs are shaking...", "I can hear it squelching... so embarrassing..."],
+  "2": ["Ahh~ Yes, like that~", "Mmh~ Keep going... keep fucking me...", "Haah~ My pussy's making such lewd noises~"],
+  "3": ["Ah! Ahh! More! Harder!", "Yes, yes, yes! Use me!", "Fuck! I love being stuck like this~!"],
+  "nympho": ["Fuck me! Fuck me! Fuck me!", "Harder! I'm just a hole in a wall! USE ME!", "Ohhh~ I can't think about anything but cock~"]
+ },
+ "k_thrust@resist": {
+  "proud": ["I'll clench until it snaps off!", "You'll pay for this... ngh... every one of you!"],
+  "cracking": ["I'm... fighting it... nnh... I'm fighting it!"],
+  "0": ["Let go! Let me go!", "Stop! I'll kick you, I swear!"],
+  "1": ["N-no... I won't enjoy this... I won't..."],
+  "2": ["Hah... I'm not... pushing back... I'm not..."]
+ },
+ "k_thrust@givein": {
+  "proud": ["...Hngh... fine... just... keep that pace..."],
+  "1": ["I'll... push back a little... ahh..."],
+  "2": ["Mmh~ I'm meeting every thrust~", "Push, push, push~"],
+  "3": ["I'm bouncing my ass back on you~ Feel it~?", "Grind it in~ Deeper~"]
+ },
+ "k_fast": {
+  "proud": ["S-slow d- ngh! Don't you dare go faster!", "You brute... hngh... hngh..."],
+  "cracking": ["Too fast! Too... ahh! My head's going white!"],
+  "0": ["Ah! Ah! Ah! T-too fast! Too rough!", "He's slamming into me! Stop!"],
+  "1": ["Ahh! He's pounding me so hard... my whole body's shaking!", "My tits are swinging everywhere...!"],
+  "2": ["Hah! Hah! Yes! Pound me!", "That's it, slam it in! Ahh!"],
+  "3": ["Fuck yes! Wreck me! WRECK ME!", "Harder! Faster! Break the wall!"],
+  "nympho": ["YES! YES! Pound my holes into the wall!", "Ahh! Ahh! Cock! Cock! COCK!"]
+ },
+ "k_spank": {
+  "proud": ["Kyah?! You- you SPANKED me?!", "Don't you dare slap the Warden's ass!"],
+  "cracking": ["Hyah! N-not my butt...! Why did that feel...!"],
+  "0": ["Ow! Ow! That hurts!", "Kyaa! Stop hitting me!"],
+  "1": ["Hngh! My ass is stinging...", "Ah! He's spanking me like a naughty girl..."],
+  "2": ["Ahn! Again... do it again...", "Mmh, my ass must be bright red by now..."],
+  "3": ["Ahh~! Spank me harder~! Mark me up~!", "Yes! Slap my fat ass~!"],
+  "nympho": ["Harder! Leave a handprint!", "Hyaaan~! More, more! I'm a bad Warden~!"]
+ },
+ "k_dp": {
+  "proud": ["TWO?! Both holes?! This is- this is-!!", "Get out! Both of you, get OUT!"],
+  "cracking": ["Both... at once... I'm so full I can't breathe...!"],
+  "0": ["Two at once?! It's tearing me apart!", "No! Not both! Please!"],
+  "1": ["Both holes... they're rubbing against each other inside me...", "I'm stuffed... completely stuffed..."],
+  "2": ["Ahh! Double! Both my holes are full!", "Two cocks... I can feel them both throbbing..."],
+  "3": ["Pussy AND ass~! Spit-roasted from behind~!", "Yes! Fill every hole I've got back there~!"],
+  "nympho": ["Both! Both! Fuck both my holes raw!", "Double stuffed Warden~! This is heaven~!"]
+ },
+ "k_cum_pussy": {
+  "proud": ["No... he came... he came inside me...", "Inside?! You filthy pig! Pull it out!"],
+  "cracking": ["It's so hot... flooding my womb... nnnh...", "He's pumping it in... and my pussy's squeezing it..."],
+  "0": ["Nooo! Not inside! Not inside!", "It's hot! It's filling me up!"],
+  "1": ["Ugh... he came inside... it's so warm...", "I can feel it pumping... all of it..."],
+  "2": ["Ahh~ So much... it's filling me up~", "Mmh, every last drop, huh?"],
+  "3": ["Yes~ Cum inside~! Breed me~!", "Ahh~ Pump it all in~ Hot cum in my pussy~"],
+  "nympho": ["Creampie~! More! I want every one of you inside me!", "Yes! Stuff my womb full~!"]
+ },
+ "k_cum_anal": {
+  "proud": ["In my ass... you... finished in my ass...", "Disgusting! It's leaking out of me!"],
+  "cracking": ["My ass is so full of cum... nngh..."],
+  "0": ["Gross! Gross! It's inside my butt!", "It's so hot... in my butt..."],
+  "1": ["He came in my ass... it's dripping out...", "Ugh... so much... in my ass..."],
+  "2": ["Mmh~ an anal creampie... it's so warm~", "It's pouring out of my ass already~"],
+  "3": ["Fill my ass~! Ahh, so hot~!", "Cum in my butt~ Deeper~"],
+  "nympho": ["My ass is a cum dump~! Next!", "Ahh~ Pump my ass full~!"]
+ },
+ "k_cum_butt": {
+  "proud": ["Wh- on my ass?! You're painting me with that filth?!"],
+  "cracking": ["It's... all over my butt... hot and sticky..."],
+  "0": ["Eek! It's all over me! Gross!"],
+  "1": ["He pulled out... and shot it all over my butt...", "So sticky... it's running down my thighs..."],
+  "2": ["Mmh, cum all over my ass~ What a mess~"],
+  "3": ["Aww, why waste it outside~? Next one goes inside, okay~?"],
+  "nympho": ["No! Inside! I want it INSIDE!", "Don't waste it on my ass~!"]
+ },
+ "k_orgasm": {
+  "proud": ["NO-! I'm not- I'm NOT CUMMING-!! Aaaaahh!!", "Th-this isn't- HNNNGGH-!!"],
+  "cracking": ["I- I'm cumming...! From being stuck in a wall... aaahn!!", "Why does it feel so good- AHHH!"],
+  "0": ["Something's coming- something's- aaaaah!", "Nooo! My body's- AAHH!"],
+  "1": ["I'm... I'm cumming...! Ahhhh!", "Nnngh! I'm cumming on a stranger's cock!"],
+  "2": ["Cumming! I'm cumming! Aaahn!", "Ahh~! I can't- I'm cumming~!"],
+  "3": ["CUMMING! I'm cumming so hard~!", "Ahhh~! Stuck in a wall and cumming my brains out~!"],
+  "nympho": ["CUMMIIIING~!! More! Don't stop!", "Ohhh~ Yes~! Keep fucking me while I cum~!"]
+ },
+ "k_after_man": {
+  "proud": ["Haah... haah... is it... over?", "...You'll all regret this."],
+  "cracking": ["My legs... I can't feel my legs...", "Hah... I'm leaking... everywhere..."],
+  "0": ["It's over... please let it be over...", "Hah... hah... my body's shaking..."],
+  "1": ["Haah... he's gone... but I'm still stuck...", "It's dripping down my legs..."],
+  "2": ["Mmh... that was good... who's next?", "Haah... don't leave me empty for long..."],
+  "3": ["Next~! I'm still open~!", "Ahh~ Don't let it go cold, someone fill me again~"],
+  "nympho": ["NEXT! I want more!", "Who's next? My holes are getting lonely~"]
+ },
+ "k_end": {
+  "proud": ["...Not a word of this. To anyone. EVER.", ["It's over...", "I'll find out who you were. Every last one of you."]],
+  "cracking": ["...It's quiet now... and I'm still... throbbing...", ["Why...", "Why do I want them to come back...?"]],
+  "0": ["It's over... it's finally over...", "Someone... please just get me out of here..."],
+  "1": ["They're gone... I'm so sticky...", "I can't believe I let so many... just use me..."],
+  "2": ["Haah... that was... a lot of cock.", "Mmh... I'll be feeling that for days."],
+  "3": ["Already over~? I could have taken a dozen more~", "So full... I love this wall~"],
+  "nympho": ["More! Where did everyone go?! Come back!", "I'm going to get stuck here again. On purpose~"]
+ },
+ "k_att_resist": {
+  "proud": ["I'll clench so hard it breaks off!", "Kick, kick! Get away from me!"],
+  "cracking": ["I won't let my body give in... I won't!"],
+  "0": ["Stay back! I'll kick you!"],
+  "1": ["I'm not going to make this easy for you!"],
+  "2": ["Hmph. Not this time."],
+  "3": ["Fine, make me work for it~"],
+  "nympho": ["Hmph~ You'll have to force me~"]
+ },
+ "k_att_endure": {
+  "proud": ["...I'll endure it. It's beneath me anyway."],
+  "cracking": ["Just... breathe... it'll be over soon..."],
+  "0": ["Just endure it... just endure it..."],
+  "1": ["Bite your lip, Karryn... it'll be over soon."],
+  "2": ["Mmh... let's see what you've got."],
+  "3": ["I'll just... take it~"],
+  "nympho": ["Use me however you want~"]
+ },
+ "k_att_givein": {
+  "proud": ["...Ngh. Just this once... I'll push back..."],
+  "cracking": ["I'm... pushing my hips back... why am I pushing back...?"],
+  "0": ["I-if I relax... maybe it hurts less..."],
+  "1": ["I'll... spread for you... just a little..."],
+  "2": ["Here, I'll arch my back for you~"],
+  "3": ["Come on, I'm wiggling my ass for you~"],
+  "nympho": ["Spreading wide! Both holes ready~!"]
+ },
+
+ "m_arrive": {
+  "any": ["Heh, look at this. A free ass sticking out of the wall.", "Well, well... somebody's stuck."],
+  "human": ["Holy shit, is that the Warden's ass? I'd know that fat butt anywhere.", "Guys, the Warden's stuck in the wall! Finders keepers.", "Look at these cheeks. Been dreaming of this since day one."],
+  "nerd": ["I-is this real? The Warden's... rear end... unguarded?", "Statistically, I'll never get a chance like this again.", "I-I'll just... take a closer look... for science."],
+  "orc": ["Hrrgh! Warden-cow stuck in the wall! Orc gets first!", "Big ass. Good for breeding. Hrr hrr.", "Orc found tight holes in the wall. Orc is happy."],
+  "goblin": ["Kekeke! Big butt! Biiig butt, stuck, stuck!", "Gobbo found a treasure in the wall! Hehehe!", "Warden can't kick! Warden can't run! Kekeke!"],
+  "lizardman": ["Sssso... the warm-blood is trapped. Delicioussss.", "Ssssuch a warm rump... ripe for the taking.", "Your sssscent is all over the corridor, Warden."],
+  "werewolf": ["Grrrr... I smelled you from the other wing, bitch.", "Rrrh... in heat and stuck. Perfect.", "*sniff sniff* ...Grrr. Ready to be bred."]
+ },
+ "m_harden": {
+  "any": ["Hold on, gotta get it nice and hard for you.", "Look what you're doing to me, Warden."],
+  "nerd": ["C-come on, come on... don't fail me now...", "Just... thinking about it... there we go."],
+  "goblin": ["Kekeke, gobbo is getting big! Bigger! Biggest!"],
+  "orc": ["Hrrh. Orc cock wakes up."],
+  "lizardman": ["Ssslowly... it emerges."],
+  "werewolf": ["Grrr... you'll feel every inch."]
+ },
+ "m_tease": {
+  "any": ["You're soaked, Warden. Want it?", "Beg for it. Oh wait, I can't hear you through the wall."],
+  "human": ["Feel that? That's what you've been arresting us for.", "I'm gonna rub it on you till you beg."],
+  "nerd": ["S-so this is what it feels like... so soft...", "I'm going to... memorize this moment."],
+  "orc": ["Hrrh. Orc smells pussy wet. Pussy wants orc.", "Big orc cock. Small human hole. Hrr hrr."],
+  "goblin": ["Kekeke! Slap slap slap! Butt goes jiggle!", "Gobbo rubs and rubs! Warden gets wet!"],
+  "lizardman": ["Ssssuch a warm little entrance...", "Sssqueeze when I enter, warm-blood."],
+  "werewolf": ["Grrrr. You're dripping, bitch.", "Hold still. You'll take all of it."]
+ },
+ "m_insert_pussy": {
+  "any": ["Ahh, fuck, that's tight!", "Right in the pussy! Hell yeah!"],
+  "human": ["Oh FUCK, the Warden's pussy is so tight!", "Ahh, I'm in! I'm actually fucking the Warden!"],
+  "nerd": ["I-it's so warm! Is it supposed to be this warm?!", "Oh my god, oh my god, I'm inside!"],
+  "orc": ["HRRGH! Pussy tight! Good warden-cow!", "Orc cock in human pussy! Stretch, stretch!"],
+  "goblin": ["Kekeke! Gobbo is IN! Warm warm warm!", "Gobbo in the pussy! Gobbo wins!"],
+  "lizardman": ["Sssso warm... clenching around me...", "Ahhsss... your heat is intoxicating."],
+  "werewolf": ["GRRR! Take it, bitch!", "Rrrh... tight. I'll fix that."]
+ },
+ "m_insert_anal": {
+  "any": ["Ass it is!", "Hope you're ready, I'm taking your ass."],
+  "human": ["Always wanted to fuck the Warden's tight ass.", "Relax, Warden. Or don't. Ass is mine either way."],
+  "nerd": ["The... the other hole... I read about this...", "I-I'm sorry! It slipped! ...It's not slipping out though."],
+  "orc": ["Orc likes ass hole! Tight! TIGHT!", "Hrrgh! Butt-hole! Orc stretches it!"],
+  "goblin": ["Kekeke! Gobbo loves butts! Butt hole! Butt hole!", "Gobbo goes in the back door! Hehehe!"],
+  "lizardman": ["Ssssqueeze... yesss... even tighter here.", "This hole was made for me, warm-blood."],
+  "werewolf": ["Grrr... your ass belongs to the pack now.", "Rrrh! Tight bitch ass!"]
+ },
+ "m_thrust": {
+  "any": ["Fuck, you feel good.", "Take it, Warden! Take it!", "Listen to that ass clap!"],
+  "human": ["This is for every day in solitary!", "Who's in charge now, Warden? Huh?", "Squeeze it, Warden. Squeeze."],
+  "nerd": ["I-it's so good... I'm not going to last...", "Please don't tell anyone... ahh... please...", "This is... the best day... of my life..."],
+  "orc": ["HRR! HRR! HRR!", "Orc fucks! Warden takes!", "Big orc. Small hole. Good fit. Hrr."],
+  "goblin": ["Kekeke! Faster faster faster!", "Jiggle jiggle! Big butt jiggles!", "Gobbo humps! Hump hump hump!"],
+  "lizardman": ["Ssss... ssss... take it all...", "Your body ssshudders so prettily.", "I could do thisss for hours."],
+  "werewolf": ["Grrr! Grrr! You're mine!", "Rrrrh! Bitch! Bitch!", "Feel the beast, Warden!"]
+ },
+ "m_fast": {
+  "any": ["Gonna wreck this hole!", "Faster, faster!"],
+  "human": ["Fuck, fuck, fuck, gonna bust soon!", "Take it! Take all of it!"],
+  "nerd": ["I-I can't stop my hips!", "Ah! Ah! Ah! Too good!"],
+  "orc": ["HRRRAAGH! Orc goes WILD!", "Break the wall! BREAK IT!"],
+  "goblin": ["KEKEKEKE! Gobbo goes fast fast fast!", "Pound pound pound!"],
+  "lizardman": ["Sssss! The heat... it consssumes me!", "Faster now... ssss!"],
+  "werewolf": ["GRRRAAH! Pack fuck! PACK FUCK!", "Rrrh! I'll knot you, bitch!"]
+ },
+ "m_spank": {
+  "any": ["*SMACK* Look at it ripple!", "*SLAP* Red looks good on you, Warden."],
+  "human": ["*SMACK* That's for confiscating my stash!", "*SLAP* Shake it, Warden!"],
+  "nerd": ["*pat* ...Was that too hard? *SLAP* ...Oh, that felt good.", "*smack* S-sorry! *SMACK*"],
+  "orc": ["*WHAP* Orc slaps cow butt! Hrr hrr!", "*THWACK* Big hand. Big butt. Hrrgh."],
+  "goblin": ["*slap slap slap* Kekeke! Drum drum drum!", "*SLAP* Gobbo leaves handprint!"],
+  "lizardman": ["*SLAP* Ssss... the flesh reddensss.", "*WHAP* Sssuch soft tissue."],
+  "werewolf": ["*WHAM* Grrr! Bad bitch!", "*SMACK* Present that ass properly!"]
+ },
+ "m_cum_in": {
+  "any": ["Here it comes! All inside!", "Nngh! Take my load!"],
+  "human": ["Fuck! I'm cumming in the Warden! Take it all!", "Ahh! Hope you like being bred, Warden!"],
+  "nerd": ["I-I'm cumming! I'm sorry! I'm cumming inside!", "Ahh! It won't stop! It won't stop!"],
+  "orc": ["HRRRRGH! Orc seed! Breed! BREED!", "Orc fills warden-cow! Hrrrgh!"],
+  "goblin": ["KEKEKE! Gobbo babies! Gobbo babies!", "Gobbo cums! Warm gobbo cum inside!"],
+  "lizardman": ["Sssss! Accept my clutch!", "Hhhsss! Every drop... is yoursss."],
+  "werewolf": ["AROOOO! Take my seed, bitch!", "GRRRAAH! Knotted and bred!"]
+ },
+ "m_cum_out": {
+  "any": ["Pull out! Ahh, all over that ass!", "Here, a little decoration!"],
+  "human": ["Let's paint that ass white!", "Fuck! All over your cheeks, Warden!"],
+  "nerd": ["I-I pulled out! I'm a gentleman! Ahh!"],
+  "orc": ["Orc marks the cow! Hrr!"],
+  "goblin": ["Kekeke! Gobbo paints the big butt!"],
+  "lizardman": ["Sssplattered... how lovely."],
+  "werewolf": ["Grrr! Marked. Everyone will smell it."]
+ },
+ "m_leave": {
+  "any": ["Thanks for the ride, Warden.", "Next guy's gonna love this mess."],
+  "human": ["Best day in this shithole. See ya, Warden.", "I'll tell the boys where to find you."],
+  "nerd": ["Th-thank you! I'll... I'll never forget this!", "I'm going to write about this in my journal."],
+  "orc": ["Hrrh. Good hole. Orc comes back later.", "Orc is done. Next orc!"],
+  "goblin": ["Kekeke! Gobbo tells everyone! EVERYONE!", "Bye bye big butt! Hehehe!"],
+  "lizardman": ["Ssss... until next time, warm-blood.", "You will carry my ssscent for days."],
+  "werewolf": ["Grrr. You belong to the pack now.", "The others will smell you. They'll come."]
+ },
+ "m_resist": {
+  "any": ["Squirming won't help, Warden. Feels better when you clench.", "Ooh, feisty! Keep fighting, it makes you tighter."],
+  "orc": ["Cow fights! Orc fucks harder! Hrr!"],
+  "goblin": ["Kekeke! Warden wiggles! Gobbo likes wiggle!"],
+  "werewolf": ["Grrr. Fight. I like it when they fight."],
+  "nerd": ["P-please hold still... you're making it worse... I mean better..."],
+  "lizardman": ["Ssstruggle... it only excites me more."]
+ },
+ "m_givein": {
+  "any": ["Holy shit, she's pushing back on it!", "Look at her, bouncing her ass on my cock!"],
+  "human": ["The Warden's a slut! I knew it!", "Pushing back for more? What a whore!"],
+  "nerd": ["S-she likes it?! She LIKES it!"],
+  "orc": ["Cow wants orc! Hrr hrr! Good cow!"],
+  "goblin": ["Kekeke! Warden is a goblin slut!"],
+  "lizardman": ["Ssso eager... ssso willing."],
+  "werewolf": ["Grrr. Good bitch. Present."]
+ },
+ "m_proud": {
+  "any": ["Where's all that pride now, Warden?", "So proud, huh? Your pussy doesn't think so."],
+  "human": ["Bet you'll still act all high and mighty tomorrow, huh?", "Not so tough with your ass in the air, are you?"],
+  "orc": ["Proud cow. Cow moans anyway. Hrr."],
+  "werewolf": ["Grrr. Your pride smells like fear."]
+ },
+ "m_nympho": {
+  "any": ["Damn, she's begging for it. Total cocksleeve.", "She's milking me! Fucking slut!"],
+  "human": ["Everyone's gonna know the Warden's a cum dump.", "Listen to her beg! Slut Warden!"],
+  "goblin": ["Kekeke! Warden is cock-crazy!"],
+  "orc": ["Cow loves cock! Hrr hrr!"]
+ },
+ "m_sloppy": {
+  "any": ["Damn, someone already filled her up. Sloppy seconds!", "She's dripping somebody else's cum. Nasty."],
+  "human": ["It's like fucking a cream pie. Love it.", "Hear that squelching? That's the last guy's load."],
+  "nerd": ["I-it's so slippery... is that... ew... it's fine, it's fine."],
+  "goblin": ["Kekeke! Squishy squishy!"],
+  "orc": ["Other cum inside. Orc pushes it deeper. Hrr."],
+  "werewolf": ["Grrr. Another male's scent. I'll cover it."]
+ },
+ "m_orgasm": {
+  "any": ["Holy shit, she's cumming! She's squeezing me!", "She came! The Warden came on my cock!"],
+  "nerd": ["I-I made her... I made her cum?!"],
+  "orc": ["Cow cums! Orc is best! HRR!"],
+  "goblin": ["Kekeke! Warden cums from gobbo! Gobbo is a GOD!"],
+  "lizardman": ["Ssshe trembles... how delicious."],
+  "werewolf": ["Grrr. Bitch is in heat."]
+ },
+ "m_dp": {
+  "any": ["Move over, I'm taking the other hole!", "Room for one more!"],
+  "human": ["Let's stuff her together!", "Both holes, buddy. Let's go."],
+  "orc": ["Orc takes other hole! Two cocks! Hrrgh!"],
+  "goblin": ["Gobbo too! Gobbo too! Kekeke!"],
+  "werewolf": ["Grrr. Share the bitch."]
+ },
+
+ "n_intro": {
+  "any": ["Karryn's upper body is pinned on one side of the wall. On the other side, her hips are stuck fast, her ass helplessly on display."],
+  "nude": ["Karryn is stuck in the wall, completely naked. Her bare ass and dripping holes are on full display on the other side."],
+  "suit": ["Karryn is stuck in the wall, still in her uniform. On the other side, her skirt has ridden up and the string of her panties barely covers anything."]
+ },
+ "n_men": { "any": ["She can hear voices gathering behind the wall. Several of them."] },
+ "n_arrive": { "any": ["Footsteps stop right behind her.", "Someone grabs her hips with both hands.", "A rough hand squeezes one of her cheeks."] },
+ "n_soft": { "any": ["He strokes himself while staring at her ass.", "He slaps his half-hard cock against her cheek until it stiffens."] },
+ "n_tease": { "any": ["He drags the tip of his cock up and down her slit.", "The head of his cock presses against her, smearing precum."] },
+ "n_insert_pussy": { "any": ["With one push, he buries his cock in her pussy.", "Her pussy lips spread around his shaft as he forces it inside."] },
+ "n_insert_anal": { "any": ["He presses against her asshole and forces it open.", "Her ass slowly swallows his cock, inch by inch."] },
+ "n_slow": { "any": ["He pulls almost all the way out, then slides back in. Slowly.", "Long, deep strokes. He is savoring it."] },
+ "n_fast": { "any": ["His hips smack against her ass faster and faster.", "Her body jolts forward with every thrust, her tits swinging on the other side."] },
+ "n_brutal": { "any": ["He slams into her so hard the wall shakes.", "Each thrust sends a ripple through her ass. Her breasts swing wildly on the other side."] },
+ "n_spank": { "any": ["*SMACK!* A red handprint blooms on her ass.", "*SLAP!* Her cheek jiggles and reddens."] },
+ "n_dp": { "any": ["A second man forces himself into her other hole. She's stuffed from both sides.", "Two cocks pump into her at once, rubbing against each other through the thin wall inside her."] },
+ "n_cum_pussy": { "any": ["He buries himself to the hilt and floods her pussy with cum.", "His cock throbs as he pumps load after load into her womb."] },
+ "n_cum_anal": { "any": ["He pins her hips and empties himself deep in her ass.", "Hot cum gushes deep into her bowels."] },
+ "n_cum_butt": { "any": ["He pulls out at the last second and paints her ass with thick ropes of cum."] },
+ "n_leave": { "any": ["He pulls out with a wet pop. Cum drips from her gaping hole.", "He gives her ass one last squeeze and leaves."] },
+ "n_drip": { "any": ["A thick trail of cum runs down the inside of her thighs.", "Her holes twitch, leaking the loads of every man so far."] },
+ "n_orgasm": { "any": ["Karryn's whole body spasms. Her legs kick uselessly against the wall as she cums.", "Her pussy clenches and squirts around the cock inside her."] },
+ "n_choice": { "any": ["How does Karryn take him?"] },
+ "n_end": { "any": ["The footsteps fade. Karryn is left alone, stuck in the wall, her holes leaking.", "Silence. Only the sound of cum dripping onto the floor."] }
+}

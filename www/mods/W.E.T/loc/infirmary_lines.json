@@ -1,0 +1,4547 @@
+{
+ "_info": "Infirmary lines. Karryn keys: by lust level 0-3 (the highest level <= current is used), '@proud' / '@nympho' = Karryn's nature (also by level or a flat list). Each entry is a list of rows. p_* = patient lines (p_key@goblin / @orc / @human / @nerd / @lizardman for race-specific). n_* = narrator. {name} = patient, {wound} = his injury, {bed} = bed number. @cracked = proud Karryn with her pride cracked 50%+. snd_* = Karryn sounds while an action goes on (tent, tip, handjob, suck, grind, thrust) and snd_moan when she is very aroused.",
+ "start": {
+  "0": [
+   [
+    "Right. The doctor is 'busy' again, so I am the nurse today.",
+    "Nobody leaves this ward until they are patched up."
+   ],
+   [
+    "Uniform on, hat on. Let's get this over with."
+   ],
+   [
+    "Every one of these men is here because of my halberd. I suppose that makes them my responsibility."
+   ]
+  ],
+  "1": [
+   [
+    "The nurse is in. Try to behave while I treat you."
+   ],
+   [
+    "This uniform is tighter than I remember... never mind. Work."
+   ]
+  ],
+  "2": [
+   [
+    "Mm, a full ward today. Who wants to be first?"
+   ],
+   [
+    "The nurse is here, boys. Be good and maybe I'll be extra gentle."
+   ]
+  ],
+  "3": [
+   [
+    "Your favorite nurse is on duty~ Who needs a little... special care today?"
+   ],
+   [
+    "Look at all of you, lying there waiting for me. I could get used to this ward."
+   ]
+  ]
+ },
+ "start@proud": [
+  [
+   "I am the Chief Warden, not a babysitter. But I finish what I start.",
+   "Lie still and keep your hands to yourselves."
+  ],
+  [
+   "If any of you touches this uniform, you'll need a second bed."
+  ]
+ ],
+ "start@nympho": [
+  [
+   "A whole room of men who can't get up and run away... what a lovely shift.♥"
+  ],
+  [
+   "Nurse Karryn reporting for duty~ Let's see who needs the most attention.♥"
+  ]
+ ],
+ "greet": {
+  "0": [
+   [
+    "Let's see what we have here."
+   ],
+   [
+    "How are you feeling, {name}?"
+   ],
+   [
+    "Bed {bed}. Hold still, please."
+   ]
+  ],
+  "1": [
+   [
+    "Sorry for the wait. Let's take a look at you."
+   ],
+   [
+    "Feeling any better, {name}?"
+   ],
+   [
+    "Hello again. Where does it hurt this time?"
+   ],
+   [
+    "Let's see what I did to you, hm?"
+   ]
+  ],
+  "2": [
+   [
+    "There you are, {name}. Did you miss me?"
+   ],
+   [
+    "Your turn. Relax and let the nurse handle everything."
+   ],
+   [
+    "Hi there, patient. Ready for your treatment?♥"
+   ],
+   [
+    "Oh? You look happy to see me. Your face, I mean. For now.♥"
+   ]
+  ],
+  "3": [
+   [
+    "Hello again, handsome~ Where does it hurt?"
+   ],
+   [
+    "Mm, my next patient. I've been looking forward to you."
+   ],
+   [
+    "Welcome to my bed, sweetie. Let's get you undressed.♥"
+   ],
+   [
+    "There's my favorite patient. Something's swollen, I bet.♥"
+   ],
+   [
+    "Mmh, you smell like a fight. And like you need relief.♥"
+   ]
+  ]
+ },
+ "greet@proud": [
+  [
+   "Next. Don't waste my time."
+  ],
+  [
+   "Hold still and stop staring."
+  ],
+  [
+   "State your injury. Quickly."
+  ],
+  [
+   "Don't speak unless I ask you something."
+  ],
+  [
+   "You. Lie down and don't touch anything."
+  ]
+ ],
+ "greet@nympho": [
+  [
+   "Hi there~ Tell the nurse everything... in detail.♥"
+  ],
+  [
+   "My favorite bed. Let's see what's under that sheet.♥"
+  ],
+  [
+   "Ooh, a new one~ Let's see what you're hiding under there.♥"
+  ],
+  [
+   "Hello, handsome. I hope you came here hard.♥"
+  ]
+ ],
+ "chart": {
+  "0": [
+   [
+    "Let me check your chart... {wound}. That looks painful."
+   ],
+   [
+    "{wound}. I did that, didn't I? Well. Hold still."
+   ]
+  ],
+  "1": [
+   [
+    "Bruised ribs, split lip... and you've been staring at me the whole time."
+   ]
+  ],
+  "2": [
+   [
+    "{wound}... you poor thing. The nurse will make it all better."
+   ],
+   [
+    "Hmm, it says here you're 'very pent up'. I wrote that myself.♥"
+   ],
+   [
+    "Chart says rest and relief. Mostly relief.♥"
+   ]
+  ],
+  "3": [
+   [
+    "{wound}? Oh my, you'll need a very thorough treatment~"
+   ],
+   [
+    "Diagnosis: severe lack of nurse. Treatment: lots of nurse.♥"
+   ],
+   [
+    "Let's see... injuries, injuries... and a cock that needs draining.♥"
+   ]
+  ]
+ },
+ "chart@proud": [
+  [
+   "{wound}. You should have surrendered faster."
+  ],
+  [
+   "According to this, you've attacked guards three times. Pathetic."
+  ],
+  [
+   "Every injury on this chart is one you earned."
+  ]
+ ],
+ "chart_fake": {
+  "0": [
+   [
+    "Your chart says... nothing. There's nothing wrong with you, is there?"
+   ],
+   [
+    "Pulse is racing, face is red... but no injury. Hmm."
+   ]
+  ],
+  "2": [
+   [
+    "No wounds at all... so what brings you to my bed, hm?"
+   ]
+  ],
+  "3": [
+   [
+    "Faking it just to see me? That's so naughty... I like it.♥"
+   ]
+  ]
+ },
+ "chart_fake@proud": [
+  [
+   "You are perfectly healthy. Do not waste my infirmary's time."
+  ],
+  [
+   "Not a scratch on you. You'll be scrubbing toilets for this."
+  ],
+  [
+   "Malingering. I'll make a note of it. In red."
+  ]
+ ],
+ "sheet": {
+  "0": [
+   [
+    "Let me move the sheet so I can see the wound."
+   ],
+   [
+    "Sheet down. Don't be shy, it's purely medical."
+   ]
+  ],
+  "1": [
+   [
+    "Off with the sheet. I need to see the damage."
+   ]
+  ],
+  "2": [
+   [
+    "Let's take a look under here, shall we?"
+   ],
+   [
+    "Let's take a look underneath, shall we?♥"
+   ]
+  ],
+  "3": [
+   [
+    "Let's see everything~ No hiding from the nurse.♥"
+   ],
+   [
+    "Peekaboo~ Let me see everything.♥"
+   ],
+   [
+    "Off it comes. No secrets from your nurse.♥"
+   ]
+  ]
+ },
+ "sheet_erect": {
+  "0": [
+   [
+    "Ah! W-what is THAT doing standing up?!",
+    "Keep that thing under control, inmate!"
+   ],
+   [
+    "...I did not need to see that. Lie down properly."
+   ]
+  ],
+  "1": [
+   [
+    "Oh my... that's not a wound. That's very much not a wound."
+   ],
+   [
+    "W-why is it already like that?!"
+   ],
+   [
+    "Is that... what I think it is? Already?"
+   ]
+  ],
+  "2": [
+   [
+    "Well, well. Somebody's happy to see his nurse."
+   ],
+   [
+    "Well, well. Somebody's been waiting for me.♥"
+   ],
+   [
+    "Oh my, standing at attention for the nurse?♥"
+   ]
+  ],
+  "3": [
+   [
+    "Oh~ So that's what's been bothering you. I can treat that too.♥"
+   ],
+   [
+    "Mmh... it's so hard it's twitching.♥"
+   ],
+   [
+    "Look at that. Ready and throbbing for me.♥"
+   ]
+  ]
+ },
+ "sheet_erect@proud": [
+  [
+   "Disgusting. Put that away before I break it like I broke your ribs."
+  ]
+ ],
+ "sheet_erect@nympho": [
+  [
+   "Look how hard you are for me... you poor thing, it must ache.♥"
+  ]
+ ],
+ "cover": {
+  "0": [
+   [
+    "There. Sheet back on. Get some rest."
+   ],
+   [
+    "Cover up and think pure thoughts."
+   ]
+  ],
+  "1": [
+   [
+    "There. Covered up. Behave."
+   ]
+  ],
+  "2": [
+   [
+    "Let's keep that hidden for now... for now."
+   ],
+   [
+    "Cover up for now. I'll come back for that.♥"
+   ]
+  ],
+  "3": [
+   [
+    "Fine, hide it. I know where it is.♥"
+   ]
+  ]
+ },
+ "bandage": {
+  "0": [
+   [
+    "Clean the wound, wrap it tight... there."
+   ],
+   [
+    "This will sting a little. Be a man."
+   ],
+   [
+    "Bandage on. Don't pick at it."
+   ]
+  ],
+  "1": [
+   [
+    "Hold still... there we go. Doesn't that feel better?"
+   ],
+   [
+    "Arm up. Tighter... there. Don't touch it."
+   ]
+  ],
+  "2": [
+   [
+    "Gently, gently... you have such firm muscles under here."
+   ],
+   [
+    "All wrapped up like a present.♥"
+   ]
+  ],
+  "3": [
+   [
+    "All wrapped up~ Do you like the nurse touching you here?"
+   ],
+   [
+    "Nice and tight... I like things nice and tight.♥"
+   ],
+   [
+    "There, bandaged. Now, about that other swelling...♥"
+   ]
+  ]
+ },
+ "bandage@proud": [
+  [
+   "Hold still. I am not doing this twice."
+  ]
+ ],
+ "inject": {
+  "0": [
+   [
+    "Little pinch. Don't you dare cry."
+   ],
+   [
+    "Medicine. You'll feel better in a moment."
+   ]
+  ],
+  "1": [
+   [
+    "Small pinch. Don't you dare faint."
+   ]
+  ],
+  "2": [
+   [
+    "Deep breath... and in it goes. Good boy."
+   ],
+   [
+    "Here comes the needle. Big breath for me.♥"
+   ]
+  ],
+  "3": [
+   [
+    "I love putting things inside you men for a change~"
+   ],
+   [
+    "I'm going to put something in you for once.♥"
+   ],
+   [
+    "Just the tip... of the needle.♥"
+   ]
+  ]
+ },
+ "inject@proud": [
+  [
+   "Stop squirming. It's a needle, not my halberd."
+  ],
+  [
+   "Arm. Now. I don't have all day."
+  ]
+ ],
+ "reassure": {
+  "0": [
+   [
+    "You'll be fine. You're in good hands."
+   ],
+   [
+    "Just a little longer. I won't forget about you."
+   ],
+   [
+    "Relax. The worst is over."
+   ],
+   [
+    "Breathe. In and out. You're not dying on my watch."
+   ],
+   [
+    "I've seen worse. Much worse. You'll walk out of here."
+   ],
+   [
+    "Stay still and let the medicine work. That's an order."
+   ]
+  ],
+  "1": [
+   [
+    "Shh, it's alright. The nurse is here."
+   ],
+   [
+    "There, there. Nobody's going to hurt you in here."
+   ],
+   [
+    "You're doing fine. Just hold on a bit longer, okay?"
+   ],
+   [
+    "Don't look at me like that... I'm not going anywhere."
+   ]
+  ],
+  "2": [
+   [
+    "Be patient and I'll make it worth the wait."
+   ],
+   [
+    "Shh... the nurse is right here. Close your eyes.♥"
+   ],
+   [
+    "Hang in there. I'll take very good care of you.♥"
+   ],
+   [
+    "Be a good boy and wait for me. You'll like what comes next.♥"
+   ]
+  ],
+  "3": [
+   [
+    "Wait for me, okay? I'll give you something to look forward to~"
+   ],
+   [
+    "Relax, baby. When I'm done, every part of you will feel better.♥"
+   ],
+   [
+    "Don't you worry. Nurse Karryn treats all her patients... thoroughly.♥"
+   ],
+   [
+    "Shh... hold out a little. I'll make it up to you with my mouth.♥"
+   ],
+   [
+    "Good boys get the special treatment. Are you a good boy?♥"
+   ]
+  ]
+ },
+ "reassure@proud": [
+  [
+   "You'll live. Unfortunately."
+  ],
+  [
+   "You will recover. I don't allow anyone to die in my prison."
+  ],
+  [
+   "Stop whimpering. The pain is temporary. Your sentence is not."
+  ],
+  [
+   "Endure it. You managed to throw punches, you can manage this."
+  ]
+ ],
+ "rest": {
+  "0": [
+   [
+    "Phew... just a short break."
+   ],
+   [
+    "My feet are killing me. One minute."
+   ]
+  ],
+  "1": [
+   [
+    "Just a minute... I need to sit down."
+   ]
+  ],
+  "2": [
+   [
+    "Haah... it's so warm in here..."
+   ],
+   [
+    "Phew... it's getting so hot in here.♥"
+   ]
+  ],
+  "3": [
+   [
+    "Haah... I'm all sweaty and sticky... and it's not from work.♥"
+   ]
+  ]
+ },
+ "end_shift": {
+  "0": [
+   [
+    "That's enough for today. The infirmary is closed."
+   ]
+  ],
+  "1": [
+   [
+    "That's it for today. Everyone out."
+   ]
+  ],
+  "2": [
+   [
+    "Sorry boys, the nurse is off duty."
+   ]
+  ],
+  "3": [
+   [
+    "Closing time, boys♥ Dream of me♥"
+   ]
+  ]
+ },
+ "time_up": {
+  "0": [
+   [
+    "Look at the time. The shift is over."
+   ]
+  ],
+  "1": [
+   [
+    "Is it that late already?"
+   ]
+  ],
+  "2": [
+   [
+    "Time's up already? I was just getting started..."
+   ]
+  ],
+  "3": [
+   [
+    "Time's up... and I'm still horny♥"
+   ]
+  ]
+ },
+ "all_done": {
+  "0": [
+   [
+    "Every bed is empty. Good work, Karryn."
+   ]
+  ],
+  "1": [
+   [
+    "Every bed's empty. Finally."
+   ]
+  ],
+  "2": [
+   [
+    "All done... and they all left smiling."
+   ]
+  ],
+  "3": [
+   [
+    "All drained, all healed. Good work, nurse♥"
+   ]
+  ]
+ },
+ "flirt": {
+  "0": [
+   [
+    "Wh-why did I just do that..."
+   ]
+  ],
+  "1": [
+   [
+    "Hmph. Is this what you boys wanted to see?"
+   ]
+  ],
+  "2": [
+   [
+    "Like that, boys? Be good and the nurse might do more than wave.♥"
+   ],
+   [
+    "Who wants a little extra treatment today?♥"
+   ]
+  ],
+  "3": [
+   [
+    "Mm, look at all those tents going up~ The whole ward is so eager.♥"
+   ],
+   [
+    "Who wants their temperature checked... with my tongue? ♥"
+   ],
+   [
+    "Whoever cums first gets a sponge bath. ♥"
+   ],
+   [
+    "Everyone's so hard... the whole ward is pointing at me.♥"
+   ]
+  ]
+ },
+ "flirt@proud": [
+  [
+   "...This is a disgraceful thing to do. I hope you're all satisfied."
+  ]
+ ],
+ "flirt@nympho": [
+  [
+   "Who wants the nurse first? Raise your... hand.♥"
+  ]
+ ],
+ "tent": {
+  "0": [
+   [
+    "I-it's in the way of the bandage. I'm just moving it. Medically."
+   ]
+  ],
+  "1": [
+   [
+    "It's so hard under the sheet... I'm only checking it."
+   ],
+   [
+    "It's moving under the sheet... I'll just... pat it."
+   ]
+  ],
+  "2": [
+   [
+    "Tap, tap~ This tent is pitched so high."
+   ],
+   [
+    "Hmm? What's this big lump? Let me feel it.♥"
+   ],
+   [
+    "So hard under the sheet... it's poking my palm.♥"
+   ]
+  ],
+  "3": [
+   [
+    "I can feel it throbbing through the sheet... so eager.♥"
+   ],
+   [
+    "Your cock is trying to rip through the sheet. ♥"
+   ],
+   [
+    "Rub, rub... you're soaking the sheet already.♥"
+   ],
+   [
+    "I can feel it throb through the cloth.♥"
+   ]
+  ]
+ },
+ "tent@proud": [
+  [
+   "Stop pushing that thing against my hand. I am NOT enjoying this."
+  ]
+ ],
+ "tip": {
+  "0": [
+   [
+    "Just the tip... purely to check the swelling."
+   ]
+  ],
+  "1": [
+   [
+    "It twitches every time I touch it..."
+   ],
+   [
+    "Just... touching the tip. That's all."
+   ],
+   [
+    "It's slippery... why is it slippery?"
+   ]
+  ],
+  "2": [
+   [
+    "Such a sensitive little tip~ Does that feel good?"
+   ],
+   [
+    "Circle, circle... does that feel good?♥"
+   ],
+   [
+    "Your tip is so sensitive. Look at it jump.♥"
+   ]
+  ],
+  "3": [
+   [
+    "Round and round with my fingertip... it's already dripping.♥"
+   ],
+   [
+    "Just the tip... round and round... it's leaking so much. ♥"
+   ],
+   [
+    "Mmh, so much precum... let me spread it around.♥"
+   ]
+  ]
+ },
+ "tip@proud": [
+  [
+   "If this calms you down, fine. Do not get used to it."
+  ]
+ ],
+ "handjob": {
+  "0": [
+   [
+    "This is a... massage. For circulation."
+   ],
+   [
+    "Up and down... it's just a treatment, nothing more."
+   ]
+  ],
+  "1": [
+   [
+    "It's so hot in my hand... hurry up and finish."
+   ],
+   [
+    "Up... and down... does that hurt?"
+   ],
+   [
+    "Don't look at me while I'm doing this."
+   ]
+  ],
+  "2": [
+   [
+    "Let the nurse take care of all that pressure~"
+   ],
+   [
+    "Nice and slow... or do you want it faster?"
+   ],
+   [
+    "Your cock fits so nicely in my hand.♥"
+   ],
+   [
+    "Feel how warm my hand is? Keep it right there.♥"
+   ]
+  ],
+  "3": [
+   [
+    "Look how it throbs in my hand.♥ Give it all to me."
+   ],
+   [
+    "My hand's getting sticky... don't stop now.♥"
+   ],
+   [
+    "Your cock is so hot in my hand... throb for me. ♥"
+   ],
+   [
+    "Look at all that precum. Is that for your nurse? ♥"
+   ],
+   [
+    "Stroke, stroke, stroke... cum for me, patient. Doctor's orders. ♥"
+   ]
+  ]
+ },
+ "handjob@proud": [
+  [
+   "Hurry. Up. And. Finish."
+  ],
+  [
+   "I'm doing this so you'll stop complaining. Nothing else."
+  ]
+ ],
+ "handjob@nympho": [
+  [
+   "I love the way it twitches when I squeeze.♥"
+  ]
+ ],
+ "blowjob": {
+  "1": [
+   [
+    "Only because you won't calm down otherwise... just this once."
+   ],
+   [
+    "Just a little... with my mouth... only because it's treatment."
+   ]
+  ],
+  "2": [
+   [
+    "Lie back. The nurse will take care of you with her mouth~"
+   ],
+   [
+    "Let the nurse give you some oral medicine.♥"
+   ],
+   [
+    "Lie back. My mouth will take care of it.♥"
+   ]
+  ],
+  "3": [
+   [
+    "Mm, I've been staring at it the whole time. Let me taste.♥"
+   ],
+   [
+    "I've been wanting this all shift... ahn♥"
+   ],
+   [
+    "Your cock, my mouth. Perfect diagnosis.♥"
+   ]
+  ]
+ },
+ "blowjob@proud": [
+  [
+   "Not a word about this to anyone. Ever."
+  ]
+ ],
+ "lick": {
+  "1": [
+   [
+    "Lick... it tastes salty..."
+   ],
+   [
+    "*lick*... it tastes... strange."
+   ]
+  ],
+  "2": [
+   [
+    "Just the tip, slowly~"
+   ],
+   [
+    "*lick, lick*♥ Salty... and so warm.♥"
+   ]
+  ],
+  "3": [
+   [
+    "Mmh, slurp... I love this taste.♥"
+   ],
+   [
+    "Lick lick... your balls too? ♥"
+   ],
+   [
+    "I'll lick off all your sweat and precum. ♥"
+   ]
+  ]
+ },
+ "suck": {
+  "1": [
+   [
+    "Mmph... it's so big..."
+   ],
+   [
+    "Mmh... mmh... (it's filling my whole mouth...)"
+   ]
+  ],
+  "2": [
+   [
+    "Mmh, mmh... does the medicine taste good, patient?"
+   ],
+   [
+    "*Slurp*... mmh... you taste so manly.♥"
+   ],
+   [
+    "Mmmh♥ Mmh♥ (He's pushing his hips up...)"
+   ]
+  ],
+  "3": [
+   [
+    "Hmmh♥ Mmh♥ I could do this all shift."
+   ],
+   [
+    "Mmmh... cock tastes so good... ♥"
+   ],
+   [
+    "Slurp... your dick belongs in my mouth. ♥"
+   ]
+  ]
+ },
+ "suck@proud": [
+  [
+   "Mmph... hurry... up..."
+  ]
+ ],
+ "suck_hard": {
+  "1": [
+   [
+    "Mgh! Too deep... mmph!"
+   ],
+   [
+    "Mmh! Mmh! Mmh! (Just finish!)"
+   ]
+  ],
+  "2": [
+   [
+    "Mmmh! All the way down~"
+   ],
+   [
+    "*Slurp slurp slurp*♥ Give it to me♥"
+   ]
+  ],
+  "3": [
+   [
+    "Gulp... deeper, I want all of it.♥"
+   ],
+   [
+    "Gluk, gluk... fuck my throat... ♥"
+   ],
+   [
+    "Mmmph! I'm sucking you dry! ♥"
+   ]
+  ]
+ },
+ "straddle": {
+  "1": [
+   [
+    "Th-this is physical therapy. You stay still and let me do the work."
+   ],
+   [
+    "I-I'm getting on top. Don't move."
+   ]
+  ],
+  "2": [
+   [
+    "Don't move, patient. The nurse is getting on top~"
+   ],
+   [
+    "Scoot over, patient. The nurse is climbing on.♥"
+   ]
+  ],
+  "3": [
+   [
+    "Hold still, I'm climbing on. You're going to love this treatment.♥"
+   ],
+   [
+    "Hold still. I'm going to sit right on that cock.♥"
+   ]
+  ]
+ },
+ "straddle@proud": [
+  [
+   "Look at the ceiling. If you look at my backside, I'll break your other leg."
+  ]
+ ],
+ "grind": {
+  "1": [
+   [
+    "I'm just... rubbing. It doesn't count."
+   ]
+  ],
+  "2": [
+   [
+    "Feel how wet the nurse's panties are?"
+   ],
+   [
+    "Sliding up and down... feel how slippery I am?♥"
+   ]
+  ],
+  "3": [
+   [
+    "Sliding it right between my cheeks~ It's so hot.♥"
+   ],
+   [
+    "Your cock between my lips... so close to going in.♥"
+   ]
+  ]
+ },
+ "insert_pussy": {
+  "1": [
+   [
+    "Hah... it's going in... it's all the way in..."
+   ],
+   [
+    "Hngh... it's stretching me open..."
+   ]
+  ],
+  "2": [
+   [
+    "Nnh! It fills me right up...♥"
+   ],
+   [
+    "Haaah♥ Every inch... all the way inside♥"
+   ]
+  ],
+  "3": [
+   [
+    "Ahh♥ Finally inside me... don't you dare go soft.♥"
+   ],
+   [
+    "Yesss♥ Fill my pussy up♥"
+   ]
+  ]
+ },
+ "insert_pussy@proud": [
+  [
+   "Nngh... this is the worst thing I've ever done for this prison."
+  ]
+ ],
+ "insert_anal": {
+  "1": [
+   [
+    "N-not there... ahh, it's going in my...!"
+   ],
+   [
+    "Ngh... my ass... it's going in my ass..."
+   ]
+  ],
+  "2": [
+   [
+    "Nnh! In my ass... slowly, slowly..."
+   ],
+   [
+    "Hah♥ So tight... my ass is squeezing you♥"
+   ]
+  ],
+  "3": [
+   [
+    "My ass is yours, patient~ Every inch of it.♥"
+   ],
+   [
+    "Ahh♥ Stretch my ass out♥ All of it♥"
+   ]
+  ]
+ },
+ "insert_anal@proud": [
+  [
+   "Of all the indignities... ngh...!"
+  ]
+ ],
+ "ride_pussy": {
+  "1": [
+   [
+    "Hah, hah... I'm doing all the work here..."
+   ],
+   [
+    "Up... down... hah... I'm doing it..."
+   ]
+  ],
+  "2": [
+   [
+    "Up and down~ Is the therapy working?♥"
+   ],
+   [
+    "Ahh♥ It rubs every spot inside when I lift up♥"
+   ],
+   [
+    "Hah, hah♥ Does my pussy feel good, patient?♥"
+   ]
+  ],
+  "3": [
+   [
+    "Ahh♥ It hits so deep when I drop my hips♥"
+   ],
+   [
+    "Your cock is stretching my pussy so good! ♥"
+   ],
+   [
+    "Fuck, fuck, fuck... I'm riding a prisoner's cock in my infirmary! ♥"
+   ]
+  ]
+ },
+ "ride_anal": {
+  "1": [
+   [
+    "Ngh... my ass is going numb..."
+   ],
+   [
+    "Hngh... sliding up and down... in my ass..."
+   ]
+  ],
+  "2": [
+   [
+    "It feels so different back there...♥"
+   ],
+   [
+    "Ahh♥ My ass is swallowing you whole♥"
+   ]
+  ],
+  "3": [
+   [
+    "Pound my ass, patient♥ Doctor's orders♥"
+   ],
+   [
+    "My ass is gripping your cock so tight... ♥"
+   ],
+   [
+    "Anal therapy... ahh... the best treatment... ♥"
+   ]
+  ]
+ },
+ "pull_out": {
+  "0": [
+   [
+    "Haah... let me catch my breath."
+   ]
+  ],
+  "1": [
+   [
+    "Hah... that's enough for now."
+   ]
+  ],
+  "2": [
+   [
+    "Not yet~ Make it beg a little."
+   ]
+  ],
+  "3": [
+   [
+    "Mmh... it slid out all wet♥ Not done with you yet♥"
+   ]
+  ]
+ },
+ "dismount": {
+  "0": [
+   [
+    "Back to work. Fix your sheet."
+   ]
+  ],
+  "1": [
+   [
+    "I'm getting off. Back to work."
+   ]
+  ],
+  "2": [
+   [
+    "That's enough therapy for now~"
+   ]
+  ],
+  "3": [
+   [
+    "Mmh... my legs are shaking. Bye-bye, patient♥"
+   ]
+  ]
+ },
+ "stop": {
+  "0": [
+   [
+    "That's enough. Back to proper treatment."
+   ],
+   [
+    "We are done with that. Moving on."
+   ]
+  ],
+  "1": [
+   [
+    "That's enough. We're stopping here."
+   ]
+  ],
+  "2": [
+   [
+    "Let's save the rest for later~"
+   ]
+  ],
+  "3": [
+   [
+    "Aww, I have to stop? Hold that thought.♥"
+   ]
+  ]
+ },
+ "cum_cock": {
+  "0": [
+   [
+    "Kyaa! It just... went everywhere!"
+   ]
+  ],
+  "2": [
+   [
+    "Look at that mess you made~"
+   ]
+  ]
+ },
+ "cum_face": {
+  "0": [
+   [
+    "Ugh! On my face?! You're going to regret that."
+   ]
+  ],
+  "1": [
+   [
+    "Ah... it's in my hair... and on my hat..."
+   ]
+  ],
+  "2": [
+   [
+    "Haah... so warm on my face...♥"
+   ],
+   [
+    "Kyah♥ All over my face... it's so warm♥"
+   ]
+  ],
+  "3": [
+   [
+    "Mmh, a facial from my patient♥ It's good for the skin, right?"
+   ],
+   [
+    "Ahh♥ Paint my face♥ Mark me♥"
+   ]
+  ]
+ },
+ "cum_face@proud": [
+  [
+   "You FILTHY... ugh, it's dripping off my chin."
+  ]
+ ],
+ "cum_boobs": {
+  "0": [
+   [
+    "My uniform! It's soaking through!"
+   ]
+  ],
+  "1": [
+   [
+    "Ah! It got all over my chest!"
+   ]
+  ],
+  "2": [
+   [
+    "All over my chest... you saved up so much~"
+   ],
+   [
+    "Haah♥ So much on my tits♥"
+   ]
+  ],
+  "3": [
+   [
+    "Paint them white, patient♥ That's it♥"
+   ],
+   [
+    "Mmh♥ Cover my tits in it♥"
+   ]
+  ]
+ },
+ "cum_mouth": {
+  "1": [
+   [
+    "Mmph?! ...gulp. I... swallowed it."
+   ],
+   [
+    "Mmgh?! (It's... in my mouth...!)"
+   ]
+  ],
+  "2": [
+   [
+    "Gulp, gulp... medicine goes both ways, it seems.♥"
+   ],
+   [
+    "Mmmh♥ (So much... it's flooding my mouth♥)"
+   ]
+  ],
+  "3": [
+   [
+    "Mmmh♥ Every drop... thank you for the meal♥"
+   ],
+   [
+    "Mmh♥ *gulp* *gulp*♥ (Every drop is mine♥)"
+   ]
+  ]
+ },
+ "cum_mouth@proud": [
+  [
+   "...gulp. If you tell anyone, you die."
+  ]
+ ],
+ "cum_pussy": {
+  "1": [
+   [
+    "Ahh! I-it's inside... he came inside...!"
+   ],
+   [
+    "N-no, inside...! It's spurting inside me...!"
+   ]
+  ],
+  "2": [
+   [
+    "It's flooding inside me...♥"
+   ],
+   [
+    "Ahh♥ It's pumping deep inside♥"
+   ]
+  ],
+  "3": [
+   [
+    "Ahh♥ Fill me up♥ All of it, inside the nurse♥"
+   ],
+   [
+    "Yes♥ Breed me♥ Fill me to the brim♥"
+   ]
+  ]
+ },
+ "cum_pussy@proud": [
+  [
+   "Inside?! You worthless... ngh..."
+  ]
+ ],
+ "cum_anal": {
+  "1": [
+   [
+    "Hot... it's so hot inside my ass..."
+   ]
+  ],
+  "2": [
+   [
+    "Ahh♥ It's pumping into my ass...♥"
+   ],
+   [
+    "Ahh♥ It's flooding my ass♥"
+   ]
+  ],
+  "3": [
+   [
+    "Mmh♥ Stuff my ass full, patient♥"
+   ],
+   [
+    "Ahh♥ Pump it in♥ Fill my ass up♥"
+   ]
+  ]
+ },
+ "cum_butt": {
+  "1": [
+   [
+    "Ah! All over my backside..."
+   ]
+  ],
+  "2": [
+   [
+    "Mm, it's running down my cheeks~"
+   ],
+   [
+    "Ahh♥ All over my ass♥"
+   ]
+  ],
+  "3": [
+   [
+    "Painting my ass white♥ Such a good boy♥"
+   ],
+   [
+    "Mmh♥ Spray my ass white♥"
+   ]
+  ]
+ },
+ "cum_sheet": {
+  "0": [
+   [
+    "...Did he just... under the sheet?"
+   ]
+  ],
+  "2": [
+   [
+    "Oh dear, someone made a mess under the sheet~"
+   ]
+  ]
+ },
+ "p_arrive": [
+  [
+   "Nurse... it hurts... the Warden got me good."
+  ],
+  [
+   "Ugh... where am I? ...The infirmary?"
+  ],
+  [
+   "You again?! ...Wait, you're the nurse now?"
+  ],
+  [
+   "Just... patch me up. Please."
+  ],
+  [
+   "My ribs... I think something's broken."
+  ],
+  [
+   "Where am I... oh. It's you."
+  ],
+  [
+   "Damn, I got wrecked out there."
+  ]
+ ],
+ "p_arrive@goblin": [
+  [
+   "Gyeh... the tall lady hit Gob very hard..."
+  ],
+  [
+   "Is soft bed! Gob likes soft bed."
+  ],
+  [
+   "Goblin fell down. Goblin need nurse kiss."
+  ]
+ ],
+ "p_arrive@orc": [
+  [
+   "Grr... small warden hits like an ogre."
+  ],
+  [
+   "Fix Orc fast. Orc is not patient."
+  ],
+  [
+   "Orc carried in on stretcher. Orc ashamed."
+  ]
+ ],
+ "p_arrive@nerd": [
+  [
+   "This is... statistically the best outcome of losing to you."
+  ],
+  [
+   "F-fascinating. The Warden, in a nurse costume. For research."
+  ]
+ ],
+ "p_arrive@lizardman": [
+  [
+   "Hsss... the warm-blood's blade cuts deep."
+  ],
+  [
+   "This bed is too cold for a lizardman..."
+  ]
+ ],
+ "p_arrive_fake": [
+  [
+   "Nurse, I have this... swelling. Very serious."
+  ],
+  [
+   "It hurts, uh... everywhere. You should check everywhere."
+  ],
+  [
+   "I heard the new nurse gives special treatments. I'm VERY sick."
+  ],
+  [
+   "Doc, my... thing is stiff. Can't sleep."
+  ],
+  [
+   "Nurse! I'm... uh... very sick. Very."
+  ],
+  [
+   "My chest hurts. Must be my heart. Must be you."
+  ]
+ ],
+ "p_greet": [
+  [
+   "Finally, it's my turn."
+  ],
+  [
+   "Be gentle with me, nurse..."
+  ],
+  [
+   "You smell nice for a warden."
+  ],
+  [
+   "Nurse... it hurts everywhere."
+  ],
+  [
+   "You again... I mean, thank god, you again."
+  ],
+  [
+   "Finally. I've been waiting forever."
+  ]
+ ],
+ "p_greet_fake": [
+  [
+   "Heh, hi nurse. I'm feeling SO sick."
+  ],
+  [
+   "The swelling got worse, nurse. Much worse."
+  ],
+  [
+   "Ohh... it hurts so much... right here... and here..."
+  ],
+  [
+   "I think I need a full body examination, nurse."
+  ]
+ ],
+ "p_talk": [
+  [
+   "Your hands are softer than I expected."
+  ],
+  [
+   "Never thought I'd thank you for anything."
+  ],
+  [
+   "Is that uniform regulation?"
+  ],
+  [
+   "The food's better in here than in the cells."
+  ],
+  [
+   "You hit hard for a woman, you know."
+  ],
+  [
+   "Can I stay here another day? I feel... worse."
+  ],
+  [
+   "The guys in my block talk about you a lot."
+  ]
+ ],
+ "p_ouch": [
+  [
+   "Ow! Damn it!"
+  ],
+  [
+   "Gah! That's a big needle!"
+  ],
+  [
+   "Hngh... okay... that stung."
+  ],
+  [
+   "Ow! Gentle!"
+  ],
+  [
+   "Ahh! That stings!"
+  ]
+ ],
+ "p_ouch@goblin": [
+  [
+   "GYAAH! Pointy!"
+  ]
+ ],
+ "p_ouch@orc": [
+  [
+   "Hmph. Orc felt nothing."
+  ]
+ ],
+ "p_lewd": [
+  [
+   "Haah... nurse... don't stop..."
+  ],
+  [
+   "Best... treatment... ever..."
+  ],
+  [
+   "Oh god, the Warden is doing this to me..."
+  ],
+  [
+   "Fuck... your hands are magic..."
+  ],
+  [
+   "Don't stop, don't stop, don't stop..."
+  ],
+  [
+   "I'm gonna remember this forever..."
+  ],
+  [
+   "The Warden... the actual Warden..."
+  ]
+ ],
+ "p_lewd@goblin": [
+  [
+   "Gyehehe! Gob is healing! Gob is healing so much!"
+  ],
+  [
+   "Hehehe! The tall lady is so good!"
+  ],
+  [
+   "Goblin is in heaven!"
+  ]
+ ],
+ "p_lewd@orc": [
+  [
+   "Grrh... more. Harder, little nurse."
+  ],
+  [
+   "GOOD. MORE. FASTER."
+  ],
+  [
+   "Orc likes this treatment!"
+  ]
+ ],
+ "p_lewd@nerd": [
+  [
+   "Th-this is beyond any simulation...!"
+  ],
+  [
+   "Th-this is better than I ever imagined!"
+  ],
+  [
+   "I-I'm not going to last...!"
+  ]
+ ],
+ "p_lewd@lizardman": [
+  [
+   "Hsss... so warm... so very warm..."
+  ],
+  [
+   "Hssss... yesss... ssso good..."
+  ],
+  [
+   "Your heat... is intoxicating..."
+  ]
+ ],
+ "p_hard": [
+  [
+   "Nurse... it won't go down by itself."
+  ],
+  [
+   "Can you, uh, help with this too?"
+  ],
+  [
+   "Looking at you in that uniform... I can't help it."
+  ],
+  [
+   "Nurse... it's really swollen down there. Is that bad?"
+  ],
+  [
+   "I think I need treatment... down there."
+  ],
+  [
+   "Look what you did to me."
+  ]
+ ],
+ "p_impatient": [
+  [
+   "Hey! Nurse! I'm bleeding over here!"
+  ],
+  [
+   "How long do I have to wait?!"
+  ],
+  [
+   "Forget it, I'm leaving soon."
+  ],
+  [
+   "How long do I have to wait?!"
+  ],
+  [
+   "Nurse! Over here! Hello?!"
+  ]
+ ],
+ "p_impatient@orc": [
+  [
+   "ORC WAITS NO MORE!"
+  ]
+ ],
+ "p_impatient@goblin": [
+  [
+   "Gob is bored! Bored bored bored!"
+  ]
+ ],
+ "p_horny": [
+  [
+   "Nurse... come over here when you're done with him..."
+  ],
+  [
+   "I can see under your skirt from here..."
+  ],
+  [
+   "When is it my turn for a sponge bath?"
+  ],
+  [
+   "When is it my turn...?"
+  ],
+  [
+   "Nurse... I can't wait much longer..."
+  ],
+  [
+   "Come back here, I need you..."
+  ]
+ ],
+ "p_cum": [
+  [
+   "Ngh...! Nurse...!"
+  ],
+  [
+   "Haaah... oh, that's the stuff..."
+  ],
+  [
+   "Gah... I'm cumming...!"
+  ],
+  [
+   "Here it... comes!"
+  ],
+  [
+   "Agh... nurse... take it...!"
+  ]
+ ],
+ "p_cum@goblin": [
+  [
+   "GYEEEH!"
+  ],
+  [
+   "GYAH! Goblin juice!"
+  ]
+ ],
+ "p_cum@orc": [
+  [
+   "GRAAAH!"
+  ],
+  [
+   "ORC CUMS!"
+  ],
+  [
+   "GRRRAAAH!!"
+  ]
+ ],
+ "p_thanks": [
+  [
+   "Thanks, nurse. I owe you one."
+  ],
+  [
+   "I feel brand new. Don't tell the guys you were nice to me."
+  ],
+  [
+   "Huh. Maybe the Warden isn't so bad."
+  ],
+  [
+   "Thanks, nurse. I mean it."
+  ],
+  [
+   "I feel brand new."
+  ]
+ ],
+ "p_thanks_relieved": [
+  [
+   "Best visit to the infirmary ever. I'll get hurt again tomorrow."
+  ],
+  [
+   "Thank you, nurse... for everything.♥"
+  ],
+  [
+   "I'm telling everyone about this place."
+  ],
+  [
+   "Best visit ever. I'll get hurt again tomorrow."
+  ],
+  [
+   "I'm telling everyone about this place."
+  ]
+ ],
+ "p_angry": [
+  [
+   "Forget it! I'll heal on my own!"
+  ],
+  [
+   "Worst infirmary in the world!"
+  ],
+  [
+   "You'll pay for ignoring me, Warden!"
+  ],
+  [
+   "To hell with this place!"
+  ],
+  [
+   "I'll heal on my own, thanks for nothing."
+  ]
+ ],
+ "p_angry@orc": [
+  [
+   "ORC LEAVES. ORC REMEMBERS."
+  ]
+ ],
+ "p_angry@goblin": [
+  [
+   "Gob goes home! Stupid nurse!"
+  ]
+ ],
+ "n_start": [
+  [
+   "The infirmary smells of antiseptic. Every bed is taken."
+  ]
+ ],
+ "n_arrive": [
+  [
+   "A new patient is carried in and laid on bed {bed}."
+  ],
+  [
+   "The guards drop {name} on the empty bed."
+  ],
+  [
+   "{name} is carried in and dropped onto bed {bed}."
+  ]
+ ],
+ "n_move": [
+  [
+   "Karryn walks over to bed {bed}."
+  ],
+  [
+   "Karryn moves to {name}'s bed."
+  ],
+  [
+   "Karryn walks over to {name}'s bed."
+  ],
+  [
+   "Karryn moves on to bed {bed}."
+  ]
+ ],
+ "n_blowjob": [
+  [
+   "Karryn lies down across the bed and leans over {name}'s hips."
+  ],
+  [
+   "Karryn lies down beside {name} and wraps her lips around his cock."
+  ]
+ ],
+ "n_straddle": [
+  [
+   "Karryn climbs onto the bed and sits on {name}, her back to his face."
+  ],
+  [
+   "Karryn swings a leg over {name} and settles on his hips."
+  ]
+ ],
+ "n_insert_pussy": [
+  [
+   "Karryn sinks down and {name}'s cock slides into her pussy."
+  ],
+  [
+   "{name}'s cock spreads Karryn's pussy as she sinks down."
+  ]
+ ],
+ "n_insert_anal": [
+  [
+   "Karryn lowers herself and {name}'s cock pushes into her ass."
+  ],
+  [
+   "Karryn lowers her ass onto {name}'s cock, inch by inch."
+  ]
+ ],
+ "n_aphro": [
+  [
+   "{name}'s face goes red. The sheet rises fast."
+  ]
+ ],
+ "n_p_tent": [
+  [
+   "{name} pushes his hips up against Karryn's hand."
+  ],
+  [
+   "{name} squirms under the sheet."
+  ],
+  [
+   "The tent under {name}'s sheet twitches."
+  ]
+ ],
+ "n_p_tip": [
+  [
+   "{name} trembles every time her finger circles the tip."
+  ],
+  [
+   "{name} gasps every time Karryn's finger circles the tip."
+  ]
+ ],
+ "n_p_handjob": [
+  [
+   "{name} groans and grips the bed rail."
+  ],
+  [
+   "{name}'s hips twitch with every stroke."
+  ],
+  [
+   "{name} grips the bed frame, panting."
+  ],
+  [
+   "Precum drips over Karryn's fingers."
+  ]
+ ],
+ "n_p_suck": [
+  [
+   "{name} grabs the sheets and moans."
+  ],
+  [
+   "{name} pushes his hips up into Karryn's mouth."
+  ],
+  [
+   "{name} runs his fingers through Karryn's hair."
+  ],
+  [
+   "Wet sucking sounds fill the infirmary."
+  ]
+ ],
+ "n_p_thrust": [
+  [
+   "{name} bucks his hips up into her."
+  ],
+  [
+   "The bed creaks loudly under them."
+  ],
+  [
+   "{name} grabs Karryn's hips and pulls her down."
+  ],
+  [
+   "Karryn's breasts bounce with every thrust."
+  ],
+  [
+   "Wet slapping echoes through the infirmary."
+  ]
+ ],
+ "n_p_grind": [
+  [
+   "{name} groans as she slides along his shaft."
+  ],
+  [
+   "{name} groans as Karryn slides along his shaft."
+  ],
+  [
+   "{name}'s cock leaves a wet trail on Karryn's skin."
+  ]
+ ],
+ "n_tent_rise": [
+  [
+   "A tent slowly rises under {name}'s sheet."
+  ],
+  [
+   "A tent slowly rises under {name}'s sheet."
+  ],
+  [
+   "Something pokes up the sheet over {name}'s hips."
+  ]
+ ],
+ "n_erect": [
+  [
+   "{name}'s cock stands up, fully hard."
+  ],
+  [
+   "{name}'s cock stands up, fully erect."
+  ],
+  [
+   "{name}'s cock twitches and hardens."
+  ]
+ ],
+ "n_cum_mouth": [
+  [
+   "{name} empties himself into Karryn's mouth."
+  ],
+  [
+   "{name} empties himself into Karryn's mouth."
+  ]
+ ],
+ "n_cum_face": [
+  [
+   "{name} pulls out and cums all over Karryn's face."
+  ],
+  [
+   "{name} pulls out and covers Karryn's face in cum."
+  ]
+ ],
+ "n_cum_boobs": [
+  [
+   "{name} cums all over Karryn's breasts."
+  ],
+  [
+   "Thick ropes of cum land on Karryn's breasts."
+  ]
+ ],
+ "n_cum_cock": [
+  [
+   "{name} cums all over himself."
+  ]
+ ],
+ "n_cum_sheet": [
+  [
+   "A wet stain spreads across {name}'s sheet."
+  ]
+ ],
+ "n_cum_butt": [
+  [
+   "{name} cums all over Karryn's ass."
+  ],
+  [
+   "{name}'s cum splashes over Karryn's ass."
+  ]
+ ],
+ "n_cum_pussy": [
+  [
+   "{name} cums deep inside Karryn's pussy."
+  ],
+  [
+   "{name} thrusts up and fills Karryn's pussy with cum."
+  ]
+ ],
+ "n_cum_anal": [
+  [
+   "{name} cums deep inside Karryn's ass."
+  ],
+  [
+   "{name} pumps his load deep into Karryn's ass."
+  ]
+ ],
+ "n_leave_healed": [
+  [
+   "{name} gets up, fully healed, and leaves the infirmary."
+  ],
+  [
+   "{name} gets up, stretches and leaves the infirmary."
+  ]
+ ],
+ "n_leave_relieved": [
+  [
+   "{name} leaves the infirmary with a huge, stupid smile."
+  ],
+  [
+   "{name} leaves with a dazed, happy grin."
+  ]
+ ],
+ "n_leave_angry": [
+  [
+   "{name} storms out of the infirmary, still hurt."
+  ],
+  [
+   "{name} storms out, cursing the nurse."
+  ]
+ ],
+ "n_empty_bed": [
+  [
+   "This bed is empty. Someone else needs the nurse."
+  ],
+  [
+   "The bed in front of Karryn is empty."
+  ]
+ ],
+ "clean": {
+  "0": [
+   [
+    "Alcohol on the cuts. Yes, it stings. Stop whining."
+   ],
+   [
+    "Hold still while I clean this scrape."
+   ],
+   [
+    "Dirt in the wound... honestly, what were you rolling around in?"
+   ]
+  ],
+  "1": [
+   [
+    "This will sting. Try not to squeal."
+   ]
+  ],
+  "2": [
+   [
+    "There, all clean~ Such a brave patient."
+   ],
+   [
+    "Let me clean you up nice and gently.♥"
+   ]
+  ],
+  "3": [
+   [
+    "I'll clean every little scratch on you... very carefully.♥"
+   ],
+   [
+    "Clean outside... then I'll make a mess of you again.♥"
+   ],
+   [
+    "Alcohol on the scrapes. Hold still, or I'll have to hold you down.♥"
+   ]
+  ]
+ },
+ "clean@proud": [
+  [
+   "You got these cuts fighting me. Remember that."
+  ]
+ ],
+ "ointment": {
+  "0": [
+   [
+    "Ointment for the bruises. Try to relax your muscles."
+   ],
+   [
+    "Rub it in slowly... it should ease the swelling."
+   ]
+  ],
+  "1": [
+   [
+    "Your skin is so warm... it's just the ointment working."
+   ]
+  ],
+  "2": [
+   [
+    "Mm, I'll massage it in nice and slow~"
+   ],
+   [
+    "Rub, rub... feel that warmth spreading?♥"
+   ],
+   [
+    "My hands are all slippery now... Careful where you put them.♥"
+   ]
+  ],
+  "3": [
+   [
+    "Slippery hands all over your body... does it feel good?♥"
+   ],
+   [
+    "Mmh, so much skin to rub... and I'm moving lower.♥"
+   ],
+   [
+    "This lotion makes everything so slick... everything.♥"
+   ]
+  ]
+ },
+ "ointment@proud": [
+  [
+   "I am rubbing medicine into an inmate. This is what my career has come to."
+  ],
+  [
+   "It's a massage for the bruises. Nothing else. Stop smiling."
+  ]
+ ],
+ "pills": {
+  "0": [
+   [
+    "Painkillers. Swallow them, then water. All of it."
+   ],
+   [
+    "Two pills. Don't chew them."
+   ]
+  ],
+  "1": [
+   [
+    "Two pills. Drink all of the water."
+   ]
+  ],
+  "2": [
+   [
+    "Open wide~ Good boy."
+   ],
+   [
+    "Open wide... good boy. Now swallow.♥"
+   ]
+  ],
+  "3": [
+   [
+    "Swallow it all for me, just like I would...♥"
+   ],
+   [
+    "Swallow it all down. I'll show you how later.♥"
+   ]
+  ]
+ },
+ "pills@proud": [
+  [
+   "Swallow. And stop looking at my chest."
+  ]
+ ],
+ "lean": {
+  "0": [
+   [
+    "I-I'm just checking your temperature from closer..."
+   ]
+  ],
+  "1": [
+   [
+    "Don't stare... the uniform is just a bit tight."
+   ]
+  ],
+  "2": [
+   [
+    "Like the view from down there, patient?"
+   ],
+   [
+    "Like the view? Look all you want.♥"
+   ]
+  ],
+  "3": [
+   [
+    "Look all you want~ Doctor's orders: eyes on the nurse.♥"
+   ],
+   [
+    "Like the view? You can touch... if you behave. ♥"
+   ],
+   [
+    "Oops, my button popped. Clumsy me. ♥"
+   ],
+   [
+    "Go on, look down my top. They're all yours to stare at.♥"
+   ]
+  ]
+ },
+ "lean@proud": [
+  [
+   "...I am leaning over to check your chart. That is all."
+  ]
+ ],
+ "hj_fast": {
+  "1": [
+   [
+    "Faster... just get it over with...!"
+   ],
+   [
+    "F-faster? Fine! Just finish already!"
+   ]
+  ],
+  "2": [
+   [
+    "Up and down, faster and faster~"
+   ],
+   [
+    "Faster, faster... I want to see you explode.♥"
+   ]
+  ],
+  "3": [
+   [
+    "Look how it twitches when I go fast♥ Cum for me♥"
+   ],
+   [
+    "Faster, faster... I want to see you spurt all over yourself! ♥"
+   ],
+   [
+    "Come on, empty those balls for me! ♥"
+   ],
+   [
+    "Cum for me cum for me cum for me♥"
+   ]
+  ]
+ },
+ "hj_fast@proud": [
+  [
+   "The faster this ends, the better."
+  ],
+  [
+   "Hurry up and finish, you animal!"
+  ]
+ ],
+ "hj_squeeze": {
+  "1": [
+   [
+    "I'll squeeze... like this? Does that hurt?"
+   ],
+   [
+    "Like this? Squeezing... and twisting?"
+   ]
+  ],
+  "2": [
+   [
+    "Squeeze and twist~ Right around the tip."
+   ],
+   [
+    "Squeeze... twist... squeeze...♥ Feel it all the way to the tip?♥"
+   ]
+  ],
+  "3": [
+   [
+    "I'm milking you dry, patient♥ Every last drop♥"
+   ],
+   [
+    "I'm going to milk every last drop out of this cock. ♥"
+   ],
+   [
+    "Squeeze... and twist... you like that, don't you, dirty boy? ♥"
+   ],
+   [
+    "I'm milking you like a cow, patient.♥"
+   ]
+  ]
+ },
+ "deepthroat": {
+  "1": [
+   [
+    "Mgh?! All the way... ghk...!"
+   ],
+   [
+    "Gghk...! (It's in my throat...!)"
+   ]
+  ],
+  "2": [
+   [
+    "Mmmgh♥ Down my throat...!"
+   ],
+   [
+    "Ghk♥ Gluk♥ (All the way down...)"
+   ]
+  ],
+  "3": [
+   [
+    "Ghk♥ Mmmh♥ Stuff my throat, patient♥"
+   ],
+   [
+    "Ghhk... balls deep... in my throat... ♥"
+   ],
+   [
+    "All of it... down to the root... ♥"
+   ]
+  ]
+ },
+ "deepthroat@proud": [
+  [
+   "...Gkh! ...!!"
+  ]
+ ],
+ "suck@nympho": [
+  [
+   "Mmh♥ I could suck on this all day♥"
+  ]
+ ],
+ "bounce_pussy": {
+  "1": [
+   [
+    "Ah! Ah! Too hard... I can't stop...!"
+   ],
+   [
+    "Hah! Hah! I'm going too fast...!"
+   ]
+  ],
+  "2": [
+   [
+    "Ahn♥ Slamming down on it♥"
+   ],
+   [
+    "Ahn♥ Ahn♥ Slamming down on your cock♥"
+   ]
+  ],
+  "3": [
+   [
+    "Harder♥ Harder♥ Break the bed♥"
+   ],
+   [
+    "Slam, slam, slam! Can you feel my womb kissing your cock?! ♥"
+   ],
+   [
+    "Ahh♥ Ahh♥ Wreck my pussy♥ Harder♥"
+   ]
+  ]
+ },
+ "bounce_anal": {
+  "1": [
+   [
+    "Nngh! My ass... ah!"
+   ]
+  ],
+  "2": [
+   [
+    "Ahh♥ Bouncing on it with my ass♥"
+   ],
+   [
+    "Ahh♥ Pounding my own ass on you♥"
+   ]
+  ],
+  "3": [
+   [
+    "Pound my ass♥ Faster♥"
+   ],
+   [
+    "My ass, my ass♥ Fuck it raw♥"
+   ]
+  ]
+ },
+ "hips_pussy": {
+  "1": [
+   [
+    "Round and round... it's rubbing everywhere inside..."
+   ]
+  ],
+  "2": [
+   [
+    "Mm♥ Grinding it deep inside♥"
+   ],
+   [
+    "Round and round... feel it grinding deep?♥"
+   ]
+  ],
+  "3": [
+   [
+    "Stirring me up inside♥ Don't you dare cum yet♥"
+   ],
+   [
+    "Mmh♥ Stirring my pussy with your cock♥"
+   ]
+  ]
+ },
+ "hips_anal": {
+  "1": [
+   [
+    "Ngh... rolling my hips with it in my ass..."
+   ]
+  ],
+  "2": [
+   [
+    "Mmh♥ It's so deep like this♥"
+   ],
+   [
+    "Mmh♥ It's rubbing in circles inside my ass♥"
+   ]
+  ],
+  "3": [
+   [
+    "Grinding my ass on you♥ Feel that?♥"
+   ],
+   [
+    "Grinding my ass in circles♥ So filthy♥"
+   ]
+  ]
+ },
+ "after_mouth": {
+  "1": [
+   [
+    "...gulp. Ugh, the taste... I swallowed it all."
+   ]
+  ],
+  "2": [
+   [
+    "Mmh... gulp♥ That was a big dose of medicine."
+   ],
+   [
+    "*gulp*... haah... your medicine was so thick.♥"
+   ]
+  ],
+  "3": [
+   [
+    "Haah... thank you for the meal♥ Not a single drop wasted♥"
+   ],
+   [
+    "Ahh~♥ All swallowed. You can check.♥"
+   ],
+   [
+    "Mmh... I can still taste you.♥"
+   ]
+  ]
+ },
+ "after_mouth@proud": [
+  [
+   "...Not. A. Word."
+  ]
+ ],
+ "after_face": {
+  "1": [
+   [
+    "It's dripping off my chin... and my hat..."
+   ]
+  ],
+  "2": [
+   [
+    "Look what you did to your nurse's face~"
+   ],
+   [
+    "My face is all sticky... you made such a mess.♥"
+   ]
+  ],
+  "3": [
+   [
+    "So much... it's all over me♥ I'll wear it for the rest of the shift♥"
+   ],
+   [
+    "Mmh♥ *licks lips* So much of it.♥"
+   ]
+  ]
+ },
+ "after_face@proud": [
+  [
+   "You filthy... I'll remember your face."
+  ]
+ ],
+ "after_inside": {
+  "1": [
+   [
+    "It's leaking out of me..."
+   ],
+   [
+    "Hah... it's dripping out of me..."
+   ]
+  ],
+  "2": [
+   [
+    "Mm, it's dripping down onto you~"
+   ],
+   [
+    "Ahh... I can feel it sloshing inside me.♥"
+   ]
+  ],
+  "3": [
+   [
+    "So warm inside♥ Stay hard for me, patient♥"
+   ],
+   [
+    "So much cum in me... it's leaking down my thighs.♥"
+   ]
+  ]
+ },
+ "p_spent": [
+  [
+   "Haah... I'm done... completely done..."
+  ],
+  [
+   "I can't... nothing left... thank you, nurse..."
+  ],
+  [
+   "Best... treatment... ever..."
+  ],
+  [
+   "I can't... feel... my legs..."
+  ],
+  [
+   "Nothing left... you took everything..."
+  ]
+ ],
+ "p_spent@goblin": [
+  [
+   "Gob is empty... Gob is happy..."
+  ]
+ ],
+ "p_spent@orc": [
+  [
+   "Orc... is satisfied."
+  ]
+ ],
+ "n_leave_spent": [
+  [
+   "{name} is completely drained. The guards carry him out."
+  ],
+  [
+   "{name} limps out of the infirmary, spent and grinning."
+  ]
+ ],
+ "n_leave_self": [
+  [
+   "{name} finishes himself off under the sheet and shuffles out, embarrassed."
+  ]
+ ],
+ "n_cum_self": [
+  [
+   "Under the sheet, {name} couldn't hold it and came all by himself."
+  ]
+ ],
+ "swirl": {
+  "1": [
+   [
+    "Mmh... my tongue keeps going round and round..."
+   ]
+  ],
+  "2": [
+   [
+    "Mmh♥ Swirling all around the tip♥"
+   ],
+   [
+    "Mmh♥ (Round and round the tip with my tongue...)"
+   ]
+  ],
+  "3": [
+   [
+    "Slurp♥ Mmh♥ I'll lick every inch inside my mouth♥"
+   ],
+   [
+    "Mmmh♥ (He's trembling... my tongue is driving him crazy♥)"
+   ],
+   [
+    "*Slurp*... (Licking up all his precum inside my mouth♥)"
+   ]
+  ]
+ },
+ "rub": {
+  "0": [
+   [
+    "I-I'm just sitting here. It's not like I'm moving on purpose."
+   ]
+  ],
+  "1": [
+   [
+    "Rubbing... through my panties... is it getting hard?"
+   ]
+  ],
+  "2": [
+   [
+    "Mm~ Feel that? Wake up for the nurse~"
+   ],
+   [
+    "Feel my ass grinding on you through the panties?♥"
+   ]
+  ],
+  "3": [
+   [
+    "Grinding my ass on you through these flimsy panties♥ Get hard for me♥"
+   ],
+   [
+    "My panties are getting soaked against you.♥"
+   ]
+  ]
+ },
+ "rub@proud": [
+  [
+   "Get. Hard. Quickly. I don't have all day."
+  ]
+ ],
+ "aside": {
+  "1": [
+   [
+    "I-I'll move them aside... don't stare."
+   ],
+   [
+    "Just... moving these aside. Don't look."
+   ]
+  ],
+  "2": [
+   [
+    "There~ Now you can see everything."
+   ],
+   [
+    "Panties aside... now there's nothing in the way.♥"
+   ]
+  ],
+  "3": [
+   [
+    "Panties to the side♥ All yours, patient♥"
+   ],
+   [
+    "Look at how wet you made me.♥"
+   ]
+  ]
+ },
+ "aside@proud": [
+  [
+   "...Look at the ceiling. I said the ceiling."
+  ]
+ ],
+ "n_limp": [
+  [
+   "{name}'s cock goes soft, still dripping with cum."
+  ],
+  [
+   "{name} sinks into the pillow. His cock flops down, slick and spent."
+  ],
+  [
+   "{name} is done. His softening cock leaks the last drops onto his belly."
+  ],
+  [
+   "{name}'s cock goes soft, dripping onto the sheets."
+  ]
+ ],
+ "n_still_hard": [
+  [
+   "{name} is still hard, his cock glistening with cum."
+  ],
+  [
+   "Even after cumming, {name} stays rock hard."
+  ],
+  [
+   "{name}'s cock twitches, smeared with cum but still standing."
+  ],
+  [
+   "{name} is still rock hard."
+  ]
+ ],
+ "limp": {
+  "0": [
+   [
+    "That's it? Good. You're done."
+   ],
+   [
+    "Finally. Now stay down and rest."
+   ]
+  ],
+  "1": [
+   [
+    "All empty now? Hmm... it looks so harmless like that."
+   ],
+   [
+    "There. Feeling better? You made quite a mess."
+   ]
+  ],
+  "2": [
+   [
+    "Aww, it's gone all soft... and so sticky."
+   ],
+   [
+    "Look at you, completely drained. Good boy."
+   ]
+  ],
+  "3": [
+   [
+    "Already soft? Shame... I was having fun."
+   ],
+   [
+    "Mmm, still dripping. What a waste... ♥"
+   ],
+   [
+    "Soft and dripping... you were a good boy. ♥"
+   ]
+  ]
+ },
+ "limp@proud": {
+  "0": [
+   [
+    "Disgusting. Clean yourself up."
+   ],
+   [
+    "Done already? Pathetic."
+   ]
+  ],
+  "2": [
+   [
+    "...Hmph. Don't expect that treatment again."
+   ]
+  ]
+ },
+ "limp@nympho": {
+  "1": [
+   [
+    "Soft already? Mmm, I'll take every drop next time... ♥"
+   ]
+  ],
+  "3": [
+   [
+    "Noo, don't go soft yet... ♥ I wasn't done with you."
+   ]
+  ]
+ },
+ "still_hard": {
+  "0": [
+   [
+    "You're still... how are you still hard?"
+   ]
+  ],
+  "1": [
+   [
+    "Still standing? You really were pent up."
+   ],
+   [
+    "Still hard? You can't be serious."
+   ]
+  ],
+  "2": [
+   [
+    "Still hard after all that? Mmm... ♥"
+   ],
+   [
+    "You want more, don't you? I can tell."
+   ],
+   [
+    "Still standing? Greedy boy.♥"
+   ]
+  ],
+  "3": [
+   [
+    "Still so hard... ♥ Let's keep going."
+   ],
+   [
+    "Still hard? Good. I'm not done with you, stud. ♥"
+   ],
+   [
+    "Still hard♥ Round two, then♥"
+   ]
+  ]
+ },
+ "still_hard@proud": {
+  "0": [
+   [
+    "Still? Your stamina is the only healthy thing about you."
+   ]
+  ]
+ },
+ "look_eyes": {
+  "0": [
+   [
+    "Eyes up here. Look at me while I work."
+   ],
+   [
+    "Focus on my face, not on... anything else."
+   ]
+  ],
+  "1": [
+   [
+    "You have nice eyes, for a criminal. Keep them on mine."
+   ],
+   [
+    "Look at me. Breathe. Good."
+   ]
+  ],
+  "2": [
+   [
+    "Keep looking at me like that... mmh, I like it."
+   ],
+   [
+    "Don't look away. I want to see your face when it gets good."
+   ]
+  ],
+  "3": [
+   [
+    "Look me in the eye while I play with you. ♥"
+   ],
+   [
+    "Watch my face. I want you to remember who's doing this to you. ♥"
+   ],
+   [
+    "Look at me while I work... don't look anywhere else.♥"
+   ],
+   [
+    "Your eyes are begging. Mine too.♥"
+   ]
+  ]
+ },
+ "look_eyes@proud": [
+  [
+   "Eyes on me, inmate. That's an order."
+  ],
+  [
+   "Look at my face. Not at my chest. My FACE."
+  ]
+ ],
+ "look_eyes@nympho": [
+  [
+   "Look at me... can you see how much I want it? ♥"
+  ]
+ ],
+ "look_cock": {
+  "0": [
+   [
+    "...I'm just checking the swelling. Purely medical."
+   ],
+   [
+    "Hm. That's... a symptom. Probably."
+   ]
+  ],
+  "1": [
+   [
+    "I can't stop looking at it... it's twitching."
+   ],
+   [
+    "It's so... prominent. Doctors have to check everything, right?"
+   ]
+  ],
+  "2": [
+   [
+    "Mmh... look at that fat thing. Is it all for me?"
+   ],
+   [
+    "Your cock is staring back at me. Rude. ♥"
+   ],
+   [
+    "I can't stop looking at it... it's so thick.♥"
+   ]
+  ],
+  "3": [
+   [
+    "God, look at that cock... my mouth is watering. ♥"
+   ],
+   [
+    "I could stare at your dick all day. Let it throb for me. ♥"
+   ],
+   [
+    "That cock is going to make a mess of me, isn't it? ♥"
+   ],
+   [
+    "Mmh... I could stare at it all day.♥"
+   ],
+   [
+    "It twitches every time I look at it. Cute.♥"
+   ]
+  ]
+ },
+ "look_cock@proud": [
+  [
+   "Don't flatter yourself. I'm assessing the damage."
+  ],
+  [
+   "Put that thing away... no, wait. I need to examine it. Hmph."
+  ]
+ ],
+ "look_cock@nympho": [
+  [
+   "Fuck, I want that inside me so badly... ♥"
+  ],
+  [
+   "Your cock is the best medicine in this whole prison. ♥"
+  ]
+ ],
+ "look_cock@orc": [
+  [
+   "That's... not a normal size. Orcs are unfair."
+  ],
+  [
+   "Green, thick and veiny... I should be scared. I'm not. ♥"
+  ]
+ ],
+ "look_cock@goblin": [
+  [
+   "Such a tiny body and such a greedy little cock."
+  ],
+  [
+   "It's almost as long as your arm, goblin."
+  ]
+ ],
+ "look_cock@lizardman": [
+  [
+   "Is it supposed to be that... ridged?"
+  ],
+  [
+   "Scaly... I wonder how that feels inside. ♥"
+  ]
+ ],
+ "look_cock@nerd": [
+  [
+   "For a skinny nerd you're surprisingly... gifted."
+  ],
+  [
+   "Glasses fogged up already? Mine too. ♥"
+  ]
+ ],
+ "look_tent": {
+  "0": [
+   [
+    "That sheet is... standing up. I'll pretend I didn't see it."
+   ],
+   [
+    "Something is very swollen under there."
+   ]
+  ],
+  "1": [
+   [
+    "(There's a... shape under that sheet.)"
+   ]
+  ],
+  "2": [
+   [
+    "Look at that tent. What are you hiding under there? ♥"
+   ]
+  ],
+  "3": [
+   [
+    "That tent is begging for me to pull the sheet down. ♥"
+   ],
+   [
+    "That tent is calling my name.♥"
+   ]
+  ]
+ },
+ "greet@orc": {
+  "0": [
+   [
+    "An orc. Of course. Try not to break the bed."
+   ],
+   [
+    "Lie still, big guy. You're heavier than the bed."
+   ]
+  ],
+  "2": [
+   [
+    "Mmh, an orc... I always end up taking care of the big ones. ♥"
+   ]
+  ]
+ },
+ "greet@goblin": {
+  "0": [
+   [
+    "Stop squirming, goblin. And keep your hands where I can see them."
+   ],
+   [
+    "You're the one who bit my ankle, aren't you?"
+   ]
+  ],
+  "2": [
+   [
+    "Aww, little goblin. Did the big bad Warden hurt you? ♥"
+   ]
+  ]
+ },
+ "greet@lizardman": {
+  "0": [
+   [
+    "Cold-blooded and still sweating. Interesting."
+   ],
+   [
+    "Keep your tail off my clipboard."
+   ]
+  ],
+  "2": [
+   [
+    "Your scales are so smooth... does it feel nice when I touch them? ♥"
+   ]
+  ]
+ },
+ "greet@nerd": {
+  "0": [
+   [
+    "Put your glasses back on. You'll need them to read the discharge papers."
+   ],
+   [
+    "You fainted from one hit. Pathetic, but fine."
+   ]
+  ],
+  "2": [
+   [
+    "Are you blushing? You're cute when you're scared of me. ♥"
+   ]
+  ]
+ },
+ "greet@human": {
+  "0": [
+   [
+    "Another thug. Lie down and don't talk."
+   ],
+   [
+    "I remember your face. And my halberd remembers your ribs."
+   ]
+  ],
+  "2": [
+   [
+    "You again? Did you get hurt on purpose just to see me? ♥"
+   ]
+  ]
+ },
+ "greet@hurt": {
+  "0": [
+   [
+    "You look terrible. Don't move."
+   ],
+   [
+    "That's a lot of blood. Stay with me."
+   ]
+  ],
+  "1": [
+   [
+    "I went a bit too hard on you, huh. Let me fix it."
+   ]
+  ],
+  "3": [
+   [
+    "So beaten up... don't worry, nurse Karryn will make it all feel better. ♥"
+   ]
+  ]
+ },
+ "greet@fake": [
+  [
+   "You again, perfectly healthy. Lie down, liar."
+  ],
+  [
+   "Nothing wrong with you, as usual. Except down there, apparently."
+  ]
+ ],
+ "chart@hurt": [
+  [
+   "Broken, bleeding, bruised... you really made me angry, didn't you?"
+  ],
+  [
+   "This chart reads like a list of my best hits."
+  ]
+ ],
+ "sheet_erect@orc": {
+  "0": [
+   [
+    "Th-that's... orc anatomy. I'm a professional. I'm a professional."
+   ]
+  ],
+  "2": [
+   [
+    "Holy... that orc cock could split me in half. ♥"
+   ]
+  ],
+  "3": [
+   [
+    "That orc cock is bigger than my forearm... ♥"
+   ]
+  ]
+ },
+ "sheet_erect@goblin": {
+  "0": [
+   [
+    "How is that thing attached to something so small?!"
+   ]
+  ],
+  "2": [
+   [
+    "Hehe, the goblin's whole body is pointing at me. ♥"
+   ]
+  ]
+ },
+ "sheet_erect@lizardman": {
+  "0": [
+   [
+    "Is that... two? No. One. Thank god. Ridged, though."
+   ]
+  ],
+  "2": [
+   [
+    "Look at those ridges... a girl could get addicted. ♥"
+   ]
+  ]
+ },
+ "sheet_erect@nerd": {
+  "0": [
+   [
+    "The quiet ones always hide the biggest problems."
+   ]
+  ],
+  "2": [
+   [
+    "Hard already? I barely touched you, virgin. ♥"
+   ]
+  ],
+  "3": [
+   [
+    "The shy ones always have the hardest cocks.♥"
+   ]
+  ]
+ },
+ "handjob@orc": {
+  "2": [
+   [
+    "My fingers don't even close around it... ♥"
+   ],
+   [
+    "So thick... I need both hands for this orc cock. ♥"
+   ]
+  ]
+ },
+ "handjob@goblin": {
+  "2": [
+   [
+    "Your little goblin cock fits so nicely in my hand. ♥"
+   ],
+   [
+    "Such a small cock for such a loud little thing.♥"
+   ]
+  ]
+ },
+ "handjob@lizardman": {
+  "2": [
+   [
+    "Every ridge... bump, bump, bump under my fingers. ♥"
+   ],
+   [
+    "Ridged... and cold. And getting warmer in my hand.♥"
+   ]
+  ]
+ },
+ "handjob@nerd": {
+  "2": [
+   [
+    "Shaking already? Breathe, nerd. You'll cum too fast. ♥"
+   ],
+   [
+    "You're shaking so much... is this your first time?♥"
+   ]
+  ]
+ },
+ "blowjob@orc": {
+  "2": [
+   [
+    "I'm going to dislocate my jaw on this orc cock... worth it. ♥"
+   ]
+  ]
+ },
+ "blowjob@goblin": {
+  "2": [
+   [
+    "Open wide... for a goblin. What has my life become. ♥"
+   ]
+  ]
+ },
+ "blowjob@lizardman": {
+  "2": [
+   [
+    "It tastes... wild. Mmh. ♥"
+   ]
+  ]
+ },
+ "bandage@hurt": [
+  [
+   "Hold still. This one's bad."
+  ],
+  [
+   "I'll wrap it tight. It's going to hurt. Grit your teeth."
+  ]
+ ],
+ "inject@hurt": [
+  [
+   "This will take the edge off. Breathe."
+  ],
+  [
+   "Strong dose. You need it."
+  ]
+ ],
+ "p_hurt": [
+  [
+   "Ugh... everything hurts..."
+  ],
+  [
+   "You hit like a truck, lady..."
+  ],
+  [
+   "I can't feel my legs... oh wait, there they are."
+  ],
+  [
+   "Is it bad? It feels bad."
+  ],
+  [
+   "Ugh... careful..."
+  ],
+  [
+   "My ribs... ow, ow..."
+  ]
+ ],
+ "p_hurt@orc": [
+  [
+   "Grrh... orc not cry. Orc just... leak a little."
+  ]
+ ],
+ "p_hurt@goblin": [
+  [
+   "Owie owie owie! The big lady broke me!"
+  ]
+ ],
+ "p_hurt@nerd": [
+  [
+   "I th-think I see a light... is that you, nurse?"
+  ]
+ ],
+ "p_hurt@lizardman": [
+  [
+   "Ssss... my tail... is it still attached?"
+  ]
+ ],
+ "p_eyes": [
+  [
+   "Y-yes, nurse..."
+  ],
+  [
+   "Your eyes are... wow."
+  ],
+  [
+   "I'll be good. I promise."
+  ],
+  [
+   "You've got pretty eyes for a warden."
+  ],
+  [
+   "Don't look at me like that... I'll get ideas."
+  ],
+  [
+   "Your eyes are... wow."
+  ]
+ ],
+ "p_eyes@orc": [
+  [
+   "Hrm. Orc looks. Orc likes."
+  ]
+ ],
+ "p_eyes@goblin": [
+  [
+   "Hehe... pretty eyes. Prettier tits, though."
+  ]
+ ],
+ "p_stared": [
+  [
+   "Like what you see, nurse?"
+  ],
+  [
+   "It's all yours if you want it."
+  ],
+  [
+   "You keep staring and it keeps growing."
+  ],
+  [
+   "Take a picture, it lasts longer. Or a sip."
+  ],
+  [
+   "Like what you see, nurse?"
+  ],
+  [
+   "Eyes up here, Warden. Heh, just kidding."
+  ],
+  [
+   "It's getting bigger the more you look."
+  ]
+ ],
+ "p_stared@orc": [
+  [
+   "Big orc cock. For tiny Warden. Hehehe."
+  ]
+ ],
+ "p_stared@goblin": [
+  [
+   "Bigger than you thought, huh? Goblin pride!"
+  ]
+ ],
+ "p_stared@nerd": [
+  [
+   "P-please don't look at it like that, I'll... I'll...!"
+  ]
+ ],
+ "p_stared@lizardman": [
+  [
+   "Ssso hungry eyes, nurse."
+  ]
+ ],
+ "p_strapped": [
+  [
+   "Untie me! I'll scream!"
+  ],
+  [
+   "These straps are cutting into me... and you're making it worse!"
+  ],
+  [
+   "At least come and scratch it for me..."
+  ],
+  [
+   "I swear when I get loose..."
+  ],
+  [
+   "Untie me! I'm going crazy here!"
+  ],
+  [
+   "These straps... at least touch me!"
+  ]
+ ],
+ "p_talk@orc": [
+  [
+   "Orc hungry. Orc bored. Orc horny."
+  ],
+  [
+   "When orc heal, orc smash again."
+  ],
+  [
+   "Orc like soft bed. Orc like soft nurse more."
+  ],
+  [
+   "Orc lose fight. Orc not lose next time."
+  ]
+ ],
+ "p_talk@goblin": [
+  [
+   "Do you have candy? Goblins heal faster with candy."
+  ],
+  [
+   "Your boobs are bigger up close."
+  ],
+  [
+   "Goblin steal bandage? No? Okay okay."
+  ],
+  [
+   "Hehe, nurse smells nice! Like flowers and sweat!"
+  ],
+  [
+   "Goblin not even hurt. Goblin just want look."
+  ]
+ ],
+ "p_talk@lizardman": [
+  [
+   "It isss cold in here. Warm me up?"
+  ],
+  [
+   "I can sssmell you, nurse."
+  ],
+  [
+   "Sssmooth skin... warm-blooded females are ssso soft."
+  ],
+  [
+   "My clan would ssscorn me for losing to you."
+  ]
+ ],
+ "p_talk@nerd": [
+  [
+   "Did you know the human body has 206 bones? You broke like nine of mine."
+  ],
+  [
+   "Is it true you used to be a noble?"
+  ],
+  [
+   "I-I read that this prison has a very low death rate. Is that you?"
+  ],
+  [
+   "S-sorry, my glasses got cracked in the fight..."
+  ]
+ ],
+ "p_hard@orc": [
+  [
+   "Orc cock awake now. Your fault."
+  ]
+ ],
+ "p_hard@goblin": [
+  [
+   "Look look look! It's standing up for you!"
+  ]
+ ],
+ "p_hard@nerd": [
+  [
+   "Sorry! Sorry! It just happens!"
+  ]
+ ],
+ "p_hard@lizardman": [
+  [
+   "My body reactsss to you, nurse."
+  ]
+ ],
+ "p_horny@orc": [
+  [
+   "Nurse! Orc needs... medicine. Down there."
+  ]
+ ],
+ "p_horny@goblin": [
+  [
+   "Nursieee! Come rub my thing too!"
+  ]
+ ],
+ "p_lewd@human": [
+  [
+   "Fuck, your hands are magic..."
+  ],
+  [
+   "Yeah... just like that, slut nurse..."
+  ],
+  [
+   "Hell yeah, nurse... just like that."
+  ],
+  [
+   "Shit, you're good at this..."
+  ]
+ ],
+ "p_cum@nerd": [
+  [
+   "I-I'm sorry! I'm cumming! Sorry!"
+  ],
+  [
+   "I-I'm sorry! I'm cumming!"
+  ]
+ ],
+ "p_cum@lizardman": [
+  [
+   "Hssss... taking it all, nurse!"
+  ],
+  [
+   "Hssssaaaah...!"
+  ]
+ ],
+ "p_cum@human": [
+  [
+   "Take it, nurse! Take all of it!"
+  ],
+  [
+   "Fuck! Here it comes!"
+  ],
+  [
+   "Fuck... fuck...! Take it all!"
+  ]
+ ],
+ "n_strapped": [
+  [
+   "{name} strains against the straps, his cock bobbing helplessly."
+  ]
+ ],
+ "reassure@cracked": [
+  [
+   "You'll be fine. ...Don't stare at my chest while I'm talking."
+  ],
+  [
+   "Calm down. I'm... I'm right here. That's all you need to know."
+  ]
+ ],
+ "reassure@nympho": [
+  [
+   "Aww, poor thing. Want the nurse to kiss it better?♥"
+  ],
+  [
+   "Don't worry, sweetie. I'll fix you up... and then I'll empty you out.♥"
+  ]
+ ],
+ "reassure@hurt": {
+  "0": [
+   [
+    "Look at me. Stay awake. You're going to make it."
+   ],
+   [
+    "I know it hurts. Squeeze my hand if you need to."
+   ]
+  ],
+  "2": [
+   [
+    "You're shaking... come here. I've got you.♥"
+   ]
+  ],
+  "3": [
+   [
+    "Shhh... let the nurse take all the pain away.♥"
+   ]
+  ]
+ },
+ "reassure@fake": [
+  [
+   "You're 'in pain', I'm sure. I'll get to your... condition... soon."
+  ],
+  [
+   "Keep pretending. I'll keep pretending I believe you."
+  ]
+ ],
+ "reassure@orc": [
+  [
+   "Easy, big guy. No smashing in my infirmary."
+  ],
+  [
+   "Stop growling. You'll heal faster if you lie still."
+  ]
+ ],
+ "reassure@goblin": [
+  [
+   "Stop wriggling, you little pest. You'll be fine."
+  ],
+  [
+   "Yes, yes, you're very brave. Now hold still."
+  ]
+ ],
+ "reassure@lizardman": [
+  [
+   "Your scales will grow back. Just lie still."
+  ],
+  [
+   "Stop hissing at me. I'm trying to help you."
+  ]
+ ],
+ "reassure@nerd": [
+  [
+   "It's just a scratch, I promise. You're not going to faint again, are you?"
+  ],
+  [
+   "Breathe, and stop apologizing. You'll be fine."
+  ]
+ ],
+ "greet@cracked": [
+  [
+   "So... where does it hurt? ...Don't you dare say 'down there'."
+  ],
+  [
+   "Next patient. ...Why is my face so hot?"
+  ]
+ ],
+ "chart@cracked": [
+  [
+   "It says... 'arousal: high'. Who wrote that? ...I did."
+  ]
+ ],
+ "chart@nympho": [
+  [
+   "Let me check... yep. Everything says you need to cum.♥"
+  ]
+ ],
+ "chart_fake@nympho": [
+  [
+   "Faking just to get into my bed? I love it. Stay.♥"
+  ]
+ ],
+ "sheet@proud": [
+  [
+   "Sheet off. Don't get any ideas."
+  ]
+ ],
+ "sheet_erect@cracked": [
+  [
+   "H-hmph. Put that away. ...No, don't actually."
+  ]
+ ],
+ "cover@proud": [
+  [
+   "Cover yourself. You're disgusting."
+  ]
+ ],
+ "clean@nympho": [
+  [
+   "Let's get you squeaky clean so I can get you dirty again.♥"
+  ]
+ ],
+ "bandage@cracked": [
+  [
+   "Hold still. ...Your breathing is making this very hard."
+  ]
+ ],
+ "ointment@nympho": [
+  [
+   "Oops, my hand slipped~ Right onto your thigh.♥"
+  ]
+ ],
+ "pills@nympho": [
+  [
+   "Take your pills. I'll take something of yours afterwards.♥"
+  ]
+ ],
+ "rest@proud": [
+  [
+   "A short break. Discipline also means knowing your limits."
+  ]
+ ],
+ "look_eyes@cracked": [
+  [
+   "Eyes up here. ...Mine keep going down. Damn it."
+  ]
+ ],
+ "look_cock@cracked": [
+  [
+   "(Don't look at it, Karryn... don't look... ...it's so big.)"
+  ]
+ ],
+ "lean@cracked": [
+  [
+   "I'm just... leaning. It's comfortable. Stop staring."
+  ]
+ ],
+ "lean@nympho": [
+  [
+   "Oops, a button popped open. Whatever will I do?♥"
+  ]
+ ],
+ "tent@cracked": [
+  [
+   "(Through the sheet... it doesn't count through the sheet.)"
+  ]
+ ],
+ "tip@cracked": [
+  [
+   "One finger. Just one. ...It's so hot."
+  ]
+ ],
+ "tip@nympho": [
+  [
+   "Teasing the tip until you beg. My favorite game.♥"
+  ]
+ ],
+ "handjob@cracked": [
+  [
+   "My hand is moving on its own... this is just medicine...",
+   "...right?"
+  ],
+  [
+   "(It's twitching in my grip... it wants to cum so badly.)"
+  ]
+ ],
+ "handjob@human": {
+  "2": [
+   [
+    "Thick and veiny... a real prisoner's cock.♥"
+   ]
+  ]
+ },
+ "hj_fast@nympho": [
+  [
+   "My wrist is a blur♥ Shoot it, shoot it all♥"
+  ]
+ ],
+ "hj_squeeze@proud": [
+  [
+   "Hmph. If I squeeze hard enough, maybe you'll learn some respect."
+  ]
+ ],
+ "blowjob@cracked": [
+  [
+   "(I'm going to put it in my mouth... the Warden, on her knees...)"
+  ]
+ ],
+ "blowjob@nympho": [
+  [
+   "Finally, something to suck on♥"
+  ]
+ ],
+ "lick@proud": [
+  [
+   "*lick*... ugh. Don't you dare say anything."
+  ]
+ ],
+ "lick@nympho": [
+  [
+   "*Lick*♥ From base to tip♥ Yummy♥"
+  ]
+ ],
+ "suck@cracked": [
+  [
+   "Mmgh... (why am I sucking so eagerly...?)"
+  ]
+ ],
+ "suck@orc": {
+  "2": [
+   [
+    "Mmgh! (It barely fits... my jaw...)♥"
+   ]
+  ]
+ },
+ "suck@goblin": {
+  "2": [
+   [
+    "Mmh♥ (Small enough to take it all at once...)"
+   ]
+  ]
+ },
+ "suck@lizardman": {
+  "2": [
+   [
+    "Mmh... (The ridges rub my tongue...)♥"
+   ]
+  ]
+ },
+ "suck_hard@proud": [
+  [
+   "Mmgh! Mmgh! (Get it over with...!)"
+  ]
+ ],
+ "suck_hard@nympho": [
+  [
+   "Mmmh♥♥ (Gimme gimme gimme your cum♥)"
+  ]
+ ],
+ "deepthroat@cracked": [
+  [
+   "Ghk...! (I'm letting him... use my throat...)"
+  ]
+ ],
+ "deepthroat@nympho": [
+  [
+   "Gluk gluk♥ (Balls deep in my throat♥ Heaven♥)"
+  ]
+ ],
+ "straddle@cracked": [
+  [
+   "(I'm on top of an inmate... in my nurse uniform...)"
+  ]
+ ],
+ "straddle@nympho": [
+  [
+   "Saddle up~ Your nurse wants a ride.♥"
+  ]
+ ],
+ "aside@cracked": [
+  [
+   "(I'm showing him everything... and I'm dripping...)"
+  ]
+ ],
+ "grind@proud": [
+  [
+   "Th-this is as far as it goes. Understood?"
+  ]
+ ],
+ "insert_pussy@cracked": [
+  [
+   "Nnngh...! (It went in... I let it go in...)"
+  ]
+ ],
+ "insert_pussy@nympho": [
+  [
+   "Aaah♥ That's the spot♥ Don't you dare go soft♥"
+  ]
+ ],
+ "insert_pussy@orc": {
+  "2": [
+   [
+    "It's too big...! Ahh... it's spreading me wide♥"
+   ]
+  ]
+ },
+ "insert_pussy@goblin": {
+  "2": [
+   [
+    "Hehe... it slipped right in. So cute♥"
+   ]
+  ]
+ },
+ "insert_pussy@lizardman": {
+  "2": [
+   [
+    "Ahh! The ridges... they catch on everything inside!♥"
+   ]
+  ]
+ },
+ "insert_anal@cracked": [
+  [
+   "Hgh...! (Not even my ass is off limits anymore...)"
+  ]
+ ],
+ "insert_anal@nympho": [
+  [
+   "Mmh♥ Butt sex in the infirmary♥ So naughty♥"
+  ]
+ ],
+ "ride_pussy@proud": [
+  [
+   "Nngh... I'm only moving to finish faster..."
+  ]
+ ],
+ "ride_pussy@cracked": [
+  [
+   "(My hips won't stop... it feels too good...)"
+  ]
+ ],
+ "ride_pussy@nympho": [
+  [
+   "Ride♥ Ride♥ Ride♥ I'll milk you dry♥"
+  ]
+ ],
+ "ride_anal@nympho": [
+  [
+   "My ass is your cock sleeve now♥"
+  ]
+ ],
+ "bounce_pussy@cracked": [
+  [
+   "Ahh...! (I'm slamming down like a whore... I can't stop...)"
+  ]
+ ],
+ "stop@proud": [
+  [
+   "Enough. This never happened."
+  ]
+ ],
+ "cum_mouth@cracked": [
+  [
+   "Mmgh...! *gulp* (I... swallowed... without thinking...)"
+  ]
+ ],
+ "cum_mouth@nympho": [
+  [
+   "*Gulp*♥ *Gulp*♥ Mmmh, delicious♥"
+  ]
+ ],
+ "cum_face@cracked": [
+  [
+   "Ah...! (On my face... and I didn't even turn away...)"
+  ]
+ ],
+ "cum_pussy@cracked": [
+  [
+   "Ahh...! (Inside... and my body is squeezing for more...)"
+  ]
+ ],
+ "cum_pussy@nympho": [
+  [
+   "Aaah♥ So hot♥ Every drop inside my womb♥"
+  ]
+ ],
+ "cum_anal@proud": [
+  [
+   "Hngh... inside my... disgusting..."
+  ]
+ ],
+ "after_mouth@cracked": [
+  [
+   "*cough*... I swallowed... the Warden swallowed an inmate's..."
+  ]
+ ],
+ "after_inside@proud": [
+  [
+   "...Get it out of me. Now."
+  ]
+ ],
+ "after_inside@cracked": [
+  [
+   "(It's still inside... and part of me doesn't want it out.)"
+  ]
+ ],
+ "still_hard@nympho": [
+  [
+   "Yay, still hard♥ I'm not letting you go yet♥"
+  ]
+ ],
+ "limp@cracked": [
+  [
+   "Done. ...Good. I'm... glad it's done."
+  ]
+ ],
+ "start@cracked": [
+  [
+   "Nurse shift. Just work. Only work. ...Probably."
+  ]
+ ],
+ "end_shift@proud": [
+  [
+   "Shift over. Get out of my infirmary."
+  ]
+ ],
+ "snd_tent": {
+  "1": [
+   [
+    "*rub, rub*..."
+   ]
+  ],
+  "2": [
+   [
+    "*rub rub*♥ Mmh..."
+   ],
+   [
+    "*pat pat*... it's so hard♥"
+   ]
+  ],
+  "3": [
+   [
+    "*rub rub rub*♥ Hehe♥"
+   ],
+   [
+    "*squeeze*♥ So hard under there♥"
+   ]
+  ]
+ },
+ "snd_tip": {
+  "1": [
+   [
+    "*circle, circle*..."
+   ]
+  ],
+  "2": [
+   [
+    "*squish*... so slippery♥"
+   ]
+  ],
+  "3": [
+   [
+    "*squish squish*♥ Precum everywhere♥"
+   ]
+  ]
+ },
+ "snd_handjob": {
+  "1": [
+   [
+    "*shlick... shlick*..."
+   ],
+   [
+    "Hah... hah..."
+   ]
+  ],
+  "2": [
+   [
+    "*shlick shlick*♥ Mmh..."
+   ],
+   [
+    "*squelch*... so sticky♥"
+   ]
+  ],
+  "3": [
+   [
+    "*shlick shlick shlick*♥ Ahh♥"
+   ],
+   [
+    "Hah♥ *squeeze*♥ *stroke*♥"
+   ],
+   [
+    "*schlup schlup*♥ Cum, cum♥"
+   ]
+  ]
+ },
+ "snd_handjob@proud": [
+  [
+   "*shlick... shlick*... Tch."
+  ],
+  [
+   "Hngh... (my hand is so sticky...)"
+  ]
+ ],
+ "snd_suck": {
+  "1": [
+   [
+    "Mmh... *slurp*..."
+   ],
+   [
+    "Mmgh... mmh..."
+   ]
+  ],
+  "2": [
+   [
+    "*Slurp* *slurp*♥ Mmh♥"
+   ],
+   [
+    "*Chu*♥ *Chuu*♥ Mmh♥"
+   ],
+   [
+    "Nnh♥ *gulp*... *slurp*♥"
+   ]
+  ],
+  "3": [
+   [
+    "*Jupo* *jupo*♥ Mmmh♥"
+   ],
+   [
+    "*Slurrrp*♥ Nnmh♥ *chu*♥"
+   ],
+   [
+    "Mmhh♥ *gluk* *gluk*♥"
+   ]
+  ]
+ },
+ "snd_suck@proud": [
+  [
+   "Mmgh... *slurp*... (disgusting...)"
+  ],
+  [
+   "Nngh... mmh..."
+  ]
+ ],
+ "snd_suck@nympho": [
+  [
+   "*Slurrrp*♥ Mmmh♥ *chu chu*♥"
+  ],
+  [
+   "Mmh♥ *jupo jupo jupo*♥"
+  ]
+ ],
+ "snd_grind": {
+  "1": [
+   [
+    "*rub*... hah..."
+   ]
+  ],
+  "2": [
+   [
+    "*squish*... ahh♥ So wet♥"
+   ]
+  ],
+  "3": [
+   [
+    "*nuchu nuchu*♥ Ahh♥"
+   ],
+   [
+    "Hah♥ *slide*... *slide*♥"
+   ]
+  ]
+ },
+ "snd_thrust": {
+  "1": [
+   [
+    "Hah! Ngh! Ah!"
+   ],
+   [
+    "*pan* *pan*... hngh..."
+   ]
+  ],
+  "2": [
+   [
+    "Ahh♥ *pan pan*♥ Ahn♥"
+   ],
+   [
+    "*Squelch*♥ Hah♥ Hah♥"
+   ],
+   [
+    "Nnh♥ Ah♥ So deep♥"
+   ]
+  ],
+  "3": [
+   [
+    "*Pan pan pan*♥ Ahh♥ Ahh♥"
+   ],
+   [
+    "Aaahn♥ *slap slap*♥ Yes♥"
+   ],
+   [
+    "Hah♥ Hah♥ *nuchu*♥ More♥"
+   ]
+  ]
+ },
+ "snd_thrust@proud": [
+  [
+   "Hngh! Ngh...! (Don't moan... don't moan...)"
+  ],
+  [
+   "*pan*... Nngh... ah..."
+  ]
+ ],
+ "snd_thrust@cracked": [
+  [
+   "Ahh...! Nngh♥ (A moan slipped out...)"
+  ]
+ ],
+ "snd_thrust@nympho": [
+  [
+   "Ahh♥ Ahh♥ Ahh♥ *pan pan pan*♥"
+  ],
+  [
+   "Yes♥ Yes♥ *slap slap*♥ Harder♥"
+  ]
+ ],
+ "snd_moan": {
+  "1": [
+   [
+    "Hah... hah... (my body's getting hot...)"
+   ]
+  ],
+  "2": [
+   [
+    "Haah♥ Haah♥ (I'm so wet...)"
+   ],
+   [
+    "Nnh... ahh♥"
+   ]
+  ],
+  "3": [
+   [
+    "Ahhh♥ I'm gonna cum soon♥"
+   ],
+   [
+    "Haah♥ My pussy's twitching♥"
+   ]
+  ]
+ },
+ "snd_moan@proud": [
+  [
+   "Hah... hah... (no... I can't lose control...)"
+  ]
+ ],
+ "p_talk@human": [
+  [
+   "You know, you're the only good thing in this hellhole."
+  ],
+  [
+   "Bet you never thought you'd be wiping our asses, huh, Warden?"
+  ]
+ ],
+ "p_greet@orc": [
+  [
+   "NURSE! ORC HURT! FIX ORC!"
+  ],
+  [
+   "Grrr... small nurse. Fix quick."
+  ]
+ ],
+ "p_greet@goblin": [
+  [
+   "Nurse lady! Goblin here! Hehe!"
+  ],
+  [
+   "Goblin hurt real bad. Very bad. Needs touching."
+  ]
+ ],
+ "p_greet@lizardman": [
+  [
+   "Nurssse... I await your touch."
+  ],
+  [
+   "Hsss... my wounds burn."
+  ]
+ ],
+ "p_greet@nerd": [
+  [
+   "H-hello, Warden... I mean, nurse... ma'am."
+  ],
+  [
+   "I think my nose is broken. Is that bad?"
+  ]
+ ],
+ "p_arrive@human": [
+  [
+   "They dragged me in here like a sack of potatoes."
+  ],
+  [
+   "Ugh... remind me never to fight the Warden again."
+  ]
+ ],
+ "p_eyes@lizardman": [
+  [
+   "Your eyesss... like a predator's. I like it."
+  ]
+ ],
+ "p_eyes@nerd": [
+  [
+   "I c-can't hold eye contact... sorry..."
+  ]
+ ],
+ "p_stared@human": [
+  [
+   "Go on, have a good look. It's all for you."
+  ]
+ ],
+ "p_hard@human": [
+  [
+   "Can you do something about this? It's killing me."
+  ]
+ ],
+ "p_horny@lizardman": [
+  [
+   "Come back... my body burns for you..."
+  ]
+ ],
+ "p_horny@nerd": [
+  [
+   "I-is it my turn yet? Please?"
+  ]
+ ],
+ "p_horny@human": [
+  [
+   "Hey! Over here! I'm hard as a rock!"
+  ]
+ ],
+ "p_hurt@human": [
+  [
+   "Christ, that hurts..."
+  ]
+ ],
+ "p_ouch@lizardman": [
+  [
+   "Hsss! Careful with my ssscales!"
+  ]
+ ],
+ "p_ouch@nerd": [
+  [
+   "Ow ow ow! Sorry, sorry!"
+  ]
+ ],
+ "p_impatient@lizardman": [
+  [
+   "My patience runs thin, nurssse..."
+  ]
+ ],
+ "p_impatient@nerd": [
+  [
+   "U-um... excuse me? Sorry to bother..."
+  ]
+ ],
+ "p_impatient@human": [
+  [
+   "Hey! I'm bleeding over here!"
+  ]
+ ],
+ "p_angry@lizardman": [
+  [
+   "You ssshall regret this neglect."
+  ]
+ ],
+ "p_angry@nerd": [
+  [
+   "I-I'm filing a complaint! ...Somewhere!"
+  ]
+ ],
+ "p_spent@lizardman": [
+  [
+   "Drained... completely drained..."
+  ]
+ ],
+ "p_spent@nerd": [
+  [
+   "I th-think I saw heaven..."
+  ]
+ ],
+ "p_thanks@orc": [
+  [
+   "Orc healed. Orc grateful. Orc still smash later."
+  ]
+ ],
+ "p_thanks@goblin": [
+  [
+   "Goblin all better! Goblin come back soon!"
+  ]
+ ],
+ "p_thanks@lizardman": [
+  [
+   "My clan thanks you, nurssse."
+  ]
+ ],
+ "p_thanks@nerd": [
+  [
+   "Th-thank you so much! I'll never forget this!"
+  ]
+ ],
+ "p_thanks_relieved@orc": [
+  [
+   "Orc empty. Orc happy. Orc come back."
+  ]
+ ],
+ "p_thanks_relieved@goblin": [
+  [
+   "Hehe! Goblin tell all goblins!"
+  ]
+ ],
+ "p_thanks_relieved@lizardman": [
+  [
+   "Ssssatisfied... deeply sssatisfied."
+  ]
+ ],
+ "p_thanks_relieved@nerd": [
+  [
+   "I-I don't deserve this... thank you!"
+  ]
+ ],
+ "p_bed": [
+  [
+   "Nurse... is it my turn yet?"
+  ],
+  [
+   "Everything hurts. Don't let the others go first."
+  ],
+  [
+   "I could hear them groaning all night. When do you start?"
+  ],
+  [
+   "Tell the Warden I'm sorry. Actually... don't."
+  ],
+  [
+   "The bed's hard, the blanket stinks, and my ribs are killing me."
+  ]
+ ],
+ "p_bed@orc": [
+  [
+   "Orc waits. Orc does not like waiting."
+  ],
+  [
+   "Small warden. Fix Orc first."
+  ]
+ ],
+ "p_bed@goblin": [
+  [
+   "Gob is sick! Very sick! Gob needs nurse NOW!"
+  ],
+  [
+   "Hehe... nurse lady come back soon?"
+  ]
+ ],
+ "p_bed@nerd": [
+  [
+   "I calculated my waiting time. It's... unacceptable."
+  ],
+  [
+   "C-could you read my chart first? I wrote notes."
+  ]
+ ],
+ "p_bed@lizardman": [
+  [
+   "Hsss... the bed is cold. The wound is colder."
+  ],
+  [
+   "Patience is a lizardman's virtue. Mostly."
+  ]
+ ],
+ "p_bed@goodrep": [
+  [
+   "They say you're the best nurse this prison ever had."
+  ],
+  [
+   "Glad it's you on duty today, nurse."
+  ],
+  [
+   "The guys say you fixed Big Joe's arm in five minutes. Can you do mine?"
+  ]
+ ],
+ "p_bed@badrep": [
+  [
+   "Great. It's you again. Try not to kill me this time."
+  ],
+  [
+   "Last time I waited all day and nobody came."
+  ]
+ ],
+ "p_bed_fake": [
+  [
+   "Nurse! I'm VERY sick. You should come and examine me. Closely."
+  ],
+  [
+   "It's swollen, nurse. Down there. It's an emergency."
+  ],
+  [
+   "I've got a fever. It goes up every time you walk by."
+  ],
+  [
+   "Heh... no, nothing's broken. But something's definitely hard."
+  ]
+ ],
+ "p_bed_fake@lewdrep": [
+  [
+   "The guys told me about your... special treatment. I want the full checkup."
+  ],
+  [
+   "I heard the nurse makes house calls. Under the blanket."
+  ]
+ ],
+ "p_arrive@goodrep": [
+  [
+   "Oh, it's you, nurse. Good. I'm in good hands."
+  ],
+  [
+   "Everyone in my block says you're the best. Don't prove them wrong."
+  ]
+ ],
+ "p_arrive@badrep": [
+  [
+   "Oh no. Not the butcher."
+  ],
+  [
+   "Can I get a different nurse? No? Damn."
+  ]
+ ],
+ "p_greet@goodrep": [
+  [
+   "Thanks for coming, nurse. Really."
+  ],
+  [
+   "There she is. The Angel of the infirmary."
+  ]
+ ],
+ "p_greet@badrep": [
+  [
+   "Just... be careful this time, okay?"
+  ]
+ ],
+ "p_talk@goodrep": [
+  [
+   "You know, nobody ever took care of me like this."
+  ],
+  [
+   "When I get out, I'm telling everyone about you."
+  ]
+ ],
+ "p_impatient@goodrep": [
+  [
+   "I know you're busy, nurse, but... please hurry."
+  ]
+ ],
+ "p_angry@goodrep": [
+  [
+   "Even the Angel forgets about us, huh?"
+  ]
+ ],
+ "p_thanks@goodrep": [
+  [
+   "You're a saint, nurse. I mean it."
+  ],
+  [
+   "I'll keep the guys in my block quiet for you. Promise."
+  ]
+ ],
+ "p_thanks@badrep": [
+  [
+   "Huh. That actually went fine for once."
+  ]
+ ],
+ "p_arrive_fake@lewdrep": [
+  [
+   "Heard this is where the nurse gives the good treatment."
+  ],
+  [
+   "My cellmate came back smiling. I want what he got."
+  ]
+ ],
+ "p_greet_fake@lewdrep": [
+  [
+   "Don't bother with the chart, nurse. We both know why I'm here."
+  ]
+ ],
+ "p_thanks_relieved@lewdrep": [
+  [
+   "Same time tomorrow, nurse? I'll be sick again."
+  ]
+ ],
+ "longrest": {
+  "0": [["I'm sitting down for a while. Everyone will just have to wait."], ["Twenty minutes. I need twenty minutes, or I'll drop."]],
+  "1": [["I need a real break... My legs are shaking.", "They can wait a little."]],
+  "2": [["Haah... let me just sit here and cool down for a bit...", "Stop staring at me, all of you."]],
+  "3": [["Mmh... a long break. My body needs it...", "...even if all of you are still hard and watching me.♥"]]
+ },
+ "longrest@proud": [
+  ["I am taking a break. Anyone who complains can bleed."],
+  ["Hmph. Even the Chief Warden needs to sit down sometimes.", "Wait quietly."]
+ ],
+ "longrest@nympho": [
+  ["I'll rest for a while... Save your energy for me, boys.♥"],
+  ["Haah... I need my strength back. I still have so many patients to take care of.♥"]
+ ],
+ "exhausted_warn": {
+  "0": [["(I'm... running on empty. I should take a long break.)"]],
+  "1": [["(My head is spinning... If I keep going like this, I'll collapse.)"]],
+  "2": [["(I'm so tired... If I fall over in here, with all of them watching...)"]],
+  "3": [["(I can barely stand... If I pass out in front of them, they'll...)", "(...I shouldn't think about that.)"]]
+ },
+ "exhausted_warn@proud": [
+  ["(Tch... my legs are giving out. I can't let these animals see me fall.)"]
+ ],
+ "exhausted_warn@nympho": [
+  ["(Haah... I'm so weak... If I collapse now, nobody would stop them...♥)"]
+ ],
+ "exhausted_collapse": [
+  ["I... can't... anymore..."],
+  ["Everything's... spinning..."]
+ ],
+ "exhausted_collapse@proud": [
+  ["No... not here... not in front of..."]
+ ],
+ "exhausted_collapse@nympho": [
+  ["Haah... my body... won't move..."]
+ ],
+ "n_grab_boobs": [["{name} reaches up and squeezes Karryn's breast."], ["{name}'s hand closes around one of Karryn's breasts."]],
+ "n_grab_nipples": [["{name} finds Karryn's nipple and pinches it."], ["{name} rolls Karryn's nipple between two fingers."]],
+ "n_grab_butt": [["{name} grabs a handful of Karryn's ass."], ["{name}'s hand slides down and squeezes Karryn's butt."]],
+ "n_grab_kiss": [["{name} pulls Karryn down and kisses her."]],
+ "n_grab_boobs_stand": [["As Karryn leans over the bed, {name} gropes her breast."], ["{name} reaches up and squeezes Karryn's chest."], ["{name} cups Karryn's breast while she checks his chart."]],
+ "n_grab_kiss_stand": [["{name} grabs Karryn's collar and pulls her into a kiss."], ["{name} catches Karryn's face and kisses her hard."]],
+ "n_grab_boobs_work": [["While Karryn strokes him, {name} grabs her breast."], ["{name} gropes Karryn's chest as she works on him."]],
+ "n_grab_boobs_ride": [["{name} reaches up and grabs Karryn's bouncing breasts."], ["{name} squeezes Karryn's chest as she rides him."]],
+ "n_grab_butt_ride": [["{name} grabs Karryn's ass with both hands."], ["{name} squeezes Karryn's butt and pulls her down on him."]],
+ "n_grab_boobs_suck": [["{name} reaches down and gropes Karryn's hanging breasts."], ["{name} fondles Karryn's breasts while she sucks him."]],
+ "n_grab_nipples_suck": [["{name} pinches Karryn's nipple, making her gasp around his cock."], ["{name} reaches down and twists Karryn's nipple."]],
+ "n_jerk": [["{name} can't hold back and starts stroking himself."], ["{name} grabs his own cock and jerks it, eyes on Karryn."], ["{name} touches himself, staring at Karryn's body."]],
+ "n_jerk_sheet": [["Something moves fast under {name}'s sheet."], ["{name}'s hand pumps away under the sheet."]],
+ "n_jerk_far": [["In bed {bed}, {name} is stroking himself while he waits."], ["{name} jerks off in bed {bed}, watching the nurse."], ["Bed {bed} creaks. {name} is touching himself."]],
+ "n_cum_passive_face": [["{name} aims while she watches. It hits Karryn's face."], ["{name} cums hard and it splashes across Karryn's face."]],
+ "n_cum_passive_boobs": [["{name} cums while she stares. It lands on her chest."], ["{name}'s load shoots up and splatters Karryn's breasts."]],
+ "grab_top_stand": {"0": [["Hands OFF! I'm your nurse, not your toy!"], ["Touch me again and I'll break that hand."]], "1": [["H-hey! Keep your hands to yourself!"], ["Ah...! Don't just grab me like that!"]], "2": [["Mmh... you're not even trying to hide it, huh?"], ["Ah♥ Careful... I bruise easily."]], "3": [["Mmh♥ Go on, squeeze harder."], ["Ahh♥ You like them that much? Then don't stop."]]},
+ "grab_top_stand@proud": [["Do that again and you'll need a new arm."], ["You will REGRET touching me."]],
+ "grab_top_stand@cracked": [["S-stop that... ah... I said stop..."], ["Don't... my body's not... ngh..."]],
+ "grab_top_stand@nympho": [["Ahh♥ Yes, play with them♥"], ["Mmh♥ Both hands, please♥"]],
+ "grab_kiss_stand": {"0": [["Mmph?! —Pah! How DARE you!"], ["Ugh! Don't you dare kiss me!"]], "1": [["Mmph...! Wh-what was that for?!"], ["Mmh?! ...You stole a kiss from your nurse?"]], "2": [["Mmh... chu... you taste like medicine..."], ["Ah... that was... not bad..."]], "3": [["Mmh♥ chu♥ Again♥"], ["Ahh♥ Kiss me more♥ Use your tongue♥"]]},
+ "grab_kiss_stand@proud": [["Pah! Disgusting! Wipe that smile off!"], ["You'll pay for that kiss."]],
+ "grab_kiss_stand@cracked": [["Mmh... chu... no... why am I kissing back..."]],
+ "grab_kiss_stand@nympho": [["Mmh♥ chu♥ Mmmh♥ Don't stop♥"]],
+ "grab_top_ride": {"0": [["Don't grab them while I'm— ngh!"], ["Hands off my chest!"]], "1": [["Ah! Don't squeeze them while I move!"], ["Hey... ngh... let go of them..."]], "2": [["Ahh... squeeze them... while I ride you..."], ["Mmh... they're bouncing so much..."]], "3": [["Ahh♥ Grab them♥ Squeeze them hard♥"], ["Yes♥ Play with them while I ride♥"]]},
+ "grab_top_ride@proud": [["Let go! I'm only doing this for your treatment!"]],
+ "grab_top_ride@cracked": [["Ngh... don't... ah... it feels...!"]],
+ "grab_top_ride@nympho": [["Ahh♥ Pinch them♥ Make me cum♥"]],
+ "grab_bottom_ride": {"0": [["Stop pulling me down!"], ["Let go of my ass!"]], "1": [["Ah! You're pulling me down too hard!"], ["Hey! Don't grab— ngh!"]], "2": [["Ahh... deeper... when you pull me like that..."], ["Mmh... spread me open more..."]], "3": [["Ahh♥ Yes, pull me down♥ All the way♥"], ["Squeeze my ass♥ Harder♥"]]},
+ "grab_bottom_ride@proud": [["Don't you DARE try to control me!"]],
+ "grab_bottom_ride@cracked": [["Ngh... don't... pull... ahh...!"]],
+ "grab_bottom_ride@nympho": [["Ahh♥ Slam me down on it♥"]],
+ "grab_top_suck": {"0": [["Mmph! (Get your hands off me!)"], ["Mmgh?! (Don't touch my chest!)"]], "1": [["Mmph...! (H-hey... my breasts...)"], ["Nngh! (Don't pinch them!)"]], "2": [["Mmh... mmh... (He's playing with them...)"], ["Mmph♥ (That feels... too good...)"]], "3": [["Mmh♥ Mmmh♥ (Yes... squeeze them...♥)"], ["Mmph♥ (Pinch them... harder...♥)"]]},
+ "grab_top_suck@proud": [["Mmph! (I'll bite this thing off if you keep that up!)"]],
+ "grab_top_suck@cracked": [["Mmh...! (Why am I... sucking harder...?)"]],
+ "grab_top_suck@nympho": [["Mmmh♥ Mmh♥ (More... play with them more...♥)"]],
+ "jerk_watch": {"0": [["Ugh! Are you seriously doing that in front of me?"], ["Put that away! This is a hospital ward!"]], "1": [["Wh-what are you doing?! S-stop that...!"], ["Hey... don't do that while I'm looking..."]], "2": [["Can't wait for me, huh...?"], ["Mmh... you're really going at it..."]], "3": [["Ahh♥ Look at you... that's for me, isn't it?"], ["Keep going♥ I want to watch you cum♥"]]},
+ "jerk_watch@proud": [["Pathetic. Do that somewhere I can't see."], ["Disgusting. Is this all men can think of?"]],
+ "jerk_watch@cracked": [["I-I'm not looking... I'm not looking at it..."], ["(Why can't I look away...?)"]],
+ "jerk_watch@nympho": [["Ahh♥ Don't waste it♥ Let me help♥"], ["Mmh♥ Aim it at me♥"]],
+ "cum_passive_face": {"0": [["Ugh! You came on my FACE?! I was just standing here!"]], "1": [["Kyah! It's... all over my face..."], ["Wh-what?! I didn't even touch you...!"]], "2": [["Ahh... I just watched... and now it's on my face..."]], "3": [["Ahh♥ It's so warm... right on my face♥"], ["Mmh♥ You aimed for me, didn't you♥"]]},
+ "cum_passive_face@proud": [["You disgusting animal! Wipe it off. NOW."]],
+ "cum_passive_face@cracked": [["It's dripping... I just stood there... and let it..."]],
+ "cum_passive_face@nympho": [["Ahh♥ Right on my face♥ Thank you♥"]],
+ "cum_passive_boobs": {"0": [["Ugh! My uniform! Watch where you're aiming!"]], "1": [["Ah! It's... all over my chest..."], ["Hey! I-it got on my breasts...!"]], "2": [["Haah... so much... all over my breasts..."]], "3": [["Ahh♥ All over my tits♥ So warm♥"], ["Mmh♥ I was watching... and you painted me♥"]]},
+ "cum_passive_boobs@proud": [["You stained my uniform, you pig."]],
+ "cum_passive_boobs@cracked": [["It's sticky... on my chest... why didn't I move...?"]],
+ "cum_passive_boobs@nympho": [["Ahh♥ What a mess♥ I love it♥"]],
+ "p_grab_top": [["Heh, these are bigger than they look."], ["Sorry nurse, my hand slipped."], ["Just checking your heartbeat."], ["So soft..."]],
+ "p_grab_top@orc": [["Big tits. Good for orc."], ["Grab. Squeeze. Orc likes."]],
+ "p_grab_top@goblin": [["Hehe! Squishy! Goblin loves squishy!"]],
+ "p_grab_top@lizardman": [["Ssso warm... and ssso soft..."]],
+ "p_grab_top@nerd": [["I-I've read about these... they're real...!"]],
+ "p_grab_top@human": [["Been wanting to do that since I got here."]],
+ "p_grab_bottom": [["What a nice ass you've got, nurse."], ["Couldn't resist."], ["Hehe, firm."]],
+ "p_grab_bottom@orc": [["Good breeding hips."]],
+ "p_grab_bottom@goblin": [["Hehehe! Big butt! Goblin grabs it!"]],
+ "p_grab_bottom@lizardman": [["Thossse hipsss... perfect..."]],
+ "p_grab_bottom@nerd": [["S-sorry! It was right there!"]],
+ "p_grab_kiss": [["Mmh... sweeter than any medicine."], ["Had to do it, nurse."]],
+ "p_grab_kiss@orc": [["Orc kiss. Warden likes."]],
+ "p_grab_kiss@goblin": [["Hehehe! Goblin kissed the warden!"]],
+ "p_grab_kiss@lizardman": [["Your tongue isss ssso small..."]],
+ "p_grab_kiss@nerd": [["M-my first kiss... with the warden...!"]],
+ "p_jerk": [["Can't... wait anymore..."], ["Just stand there... let me look..."], ["Ngh... nurse..."]],
+ "p_jerk@orc": [["Orc can't wait. Watch."]],
+ "p_jerk@goblin": [["Hehe... look, warden! Look!"]],
+ "p_jerk@lizardman": [["Ssstay there... jussst like that..."]],
+ "p_jerk@nerd": [["D-don't look...! No, wait, look...!"]],
+ "p_jerk@human": [["Nurse... you're too damn hot..."]],
+ "n_grab_spank": [["{name} slaps Karryn's ass with a loud smack."]],
+ "n_grab_spank_ride": [["{name} spanks Karryn's ass as she rides him."], ["SMACK! {name} slaps Karryn's bouncing ass."], ["{name} gives Karryn's butt a hard slap mid-ride."]],
+ "grab_spank_ride": {"0": [["Kyah!? Don't you DARE hit me!"], ["Ow! I'm the one in charge here!"]], "1": [["Hyah! D-don't spank me while I'm...!"], ["Ow...! That stings, you idiot...!"]], "2": [["Ahn! ...Why does that feel good...?"], ["Hah... it's tingling... ngh..."]], "3": [["Ahh♥ Again♥ Spank me again♥"], ["Hyaan♥ Harder♥ Make it red♥"]]},
+ "grab_spank_ride@proud": [["You'll regret that hand. Every finger of it."], ["Spank me again and this treatment is over!"]],
+ "grab_spank_ride@cracked": [["Ngh...! Don't... my body jumped... ahh..."]],
+ "grab_spank_ride@nympho": [["Hyaan♥ Yes♥ Spank this naughty nurse♥"]],
+ "p_grab_spank": [["Ride faster, nurse!"], ["Heh, what a sound."], ["Look at it jiggle."]],
+ "p_grab_spank@orc": [["Orc slaps. Ride harder."]],
+ "p_grab_spank@goblin": [["Hehe! Slap slap! Jiggly butt!"]],
+ "p_grab_spank@lizardman": [["Ssso red already..."]],
+ "p_grab_spank@nerd": [["I-I always wanted to do that...!"]],
+ "p_grab_spank@human": [["That's for making me wait, nurse."]]
+}

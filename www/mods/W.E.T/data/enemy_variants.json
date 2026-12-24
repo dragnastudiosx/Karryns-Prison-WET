@@ -1,0 +1,81 @@
+{
+"dwarf": {
+"w16": "normal",
+"w15": "normal",
+"w14": "normal",
+"w13": "normal",
+"w12": "black",
+"w11": "normal",
+"w10": "normal",
+"w09": "normal",
+"w08": "black",
+"w07": "normal",
+"w06": "normal",
+"w05": "black",
+"w04": "normal",
+"w03": "normal",
+"w02": "normal",
+"w01": "black",
+"w19": "normal",
+"w17": "normal"
+},
+"elf": {
+"w12": "black",
+"w11": "normal",
+"w10": "normal",
+"w08": "black",
+"w07": "normal",
+"w06": "normal",
+"w05": "normal",
+"w04": "normal",
+"w03": "normal",
+"w02": "normal",
+"w01": "normal"
+},
+"goblin": {
+"w09": "black",
+"w05": "black",
+"w04": "black",
+"w02": "normal",
+"w01": "black",
+"w14": "black"
+},
+"homeless": {
+"w10": "normal",
+"v2w05": "normal",
+"v2w03": "black",
+"w12": "normal",
+"w11": "black"
+},
+"rogue": {
+"humanw06": "black",
+"humanw05": "black",
+"w03": "black",
+"w01": "black",
+"w04": "black"
+},
+"nerd": {
+"w04": "pale",
+"w03": "normal",
+"w02": "normal",
+"w01": "pale",
+"humanw04": "pale",
+"humanw03": "normal"
+},
+"thug": {
+"w03": "normal",
+"w02": "pale",
+"w01": "normal",
+"humanw02": "black",
+"humanw01": "normal",
+"w07": "pale",
+"w06": "normal",
+"w05": "normal"
+},
+"prisoner": {
+"w10": "pale",
+"w09": "normal",
+"w08": "normal",
+"w07": "pale"
+}
+}

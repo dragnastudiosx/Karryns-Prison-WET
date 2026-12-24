@@ -1,0 +1,38 @@
+[
+ {
+  "id": 900,
+  "name": "900: Barn \u2605",
+  "parentId": 67,
+  "order": 69
+ },
+ {
+  "id": 901,
+  "name": "901: Barn Interior \u2605",
+  "parentId": 900,
+  "order": 70
+ },
+ {
+  "id": 902,
+  "name": "902: Nami's Office \u2605",
+  "parentId": 18,
+  "order": 15
+ },
+ {
+  "id": 903,
+  "name": "903: Hidden cave \u2605",
+  "parentId": 905,
+  "order": 81
+ },
+ {
+  "id": 904,
+  "name": "904: No Man's Hollow \u2605",
+  "parentId": 905,
+  "order": 82
+ },
+ {
+  "id": 905,
+  "name": "\u2605Level 6",
+  "parentId": 0,
+  "order": 80
+ }
+]

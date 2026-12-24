@@ -1,0 +1,6 @@
+[
+ { "id": 410, "name": "2 Werewolves + Goblin", "members": [221, 221, 84] },
+ { "id": 411, "name": "Yeti + Slime + Goblin", "members": [231, 133, 84] },
+ { "id": 412, "name": "Riot 1: 2 Orcs + Goblin + Rogue", "members": [182, 183, 84, 142] },
+ { "id": 413, "name": "Riot 2: Werewolf + Goblin + Rogue + Lizardman", "members": [221, 85, 144, 193] }
+]

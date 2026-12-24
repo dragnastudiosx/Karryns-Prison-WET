@@ -1,0 +1,821 @@
+{
+  "_info": "Frases del sistema de naturaleza (Orgullosa / Normal / Ninfómana) y del orgullo. Cada frase es una lista de renglones. Las claves de 'spank' van por modo y por nivel de reacción (0 rechazo ... 3 entregada). El mod (50_nature.js) pone el nombre y el retrato.",
+  "select": {
+    "title": "Who is Karryn, really?",
+    "subtitle": "This choice shapes the whole run. It can't be changed later. Cancel to go back.",
+    "confirm": "Is this who Karryn is?",
+    "yes": "Yes, this is her.",
+    "no": "Let me think again.",
+    "modes": {
+      "proud": {
+        "name": "Proud",
+        "colors": "#d9ecff,#7fa8ff,#2c4fbf",
+        "desc": [
+          "The Chief Warden of Fort Ganon bows to no one.",
+          "Karryn resists: her Pride must be broken before she gives in.",
+          "\\C[1]+\\C[0] Anger and disgust, also in her story event dialogue.",
+          "\\C[1]+\\C[0] Desire grows slower and new passives come little by little.",
+          "\\C[2]-\\C[0] Every defeat, orgasm and humiliation cracks her Pride.",
+          "\\C[27]If it shatters she turns Insatiable: sex records count x3.\\C[0]"
+        ]
+      },
+      "normal": {
+        "name": "Normal",
+        "colors": "#eaffef,#8fe3a8,#2f9e6a",
+        "desc": [
+          "Karryn as the game intends her to be.",
+          "Nothing changes: corruption, passives, reactions",
+          "and dialogue all work exactly like the original game.",
+          "Recommended for a first playthrough."
+        ]
+      },
+      "nympho": {
+        "name": "Nymphomaniac",
+        "colors": "#ffe0f4,#ff6fc8,#c4006b",
+        "desc": [
+          "Karryn has always been hungry. She just hid it well.",
+          "\\C[27]+\\C[0] Starts lewd (+200 Slut Level), desire grows faster.",
+          "\\C[27]+\\C[0] Sex records count x3: passives unlock 3x faster.",
+          "\\C[27]+\\C[0] Her own lewd lines in story events, easier night walks.",
+          "\\C[2]-\\C[0] The prison notices her urges: Order -1 every day."
+        ]
+      }
+    }
+  },
+  "status": {
+    "proud": "Pride",
+    "broken": "Insatiable",
+    "normal": "Nature: Normal",
+    "nympho": "Insatiable",
+    "stages": [
+      "Unbroken",
+      "Cracked",
+      "Crumbling",
+      "Shattering",
+      "Pride Shattered"
+    ]
+  },
+  "milestone_25": [
+    [
+      "...Get a grip, Karryn. One bad day doesn't change who you are."
+    ],
+    [
+      "My body is just tired. That's all this is. Tired."
+    ],
+    [
+      "I won't let them see me shaken. Not even once."
+    ]
+  ],
+  "milestone_50": [
+    [
+      "Why do I keep thinking about it...?",
+      "No. I'm the Chief Warden. I decide what I think about."
+    ],
+    [
+      "My hands are shaking... Pull yourself together.",
+      "They haven't won. Not yet."
+    ],
+    [
+      "Half of this prison already whispers about me.",
+      "I'll make them regret every word."
+    ]
+  ],
+  "milestone_75": [
+    [
+      "I can't... I can't keep pretending it doesn't feel...",
+      "No! Stop it!"
+    ],
+    [
+      "Every time I close my eyes, I see their faces.",
+      "How much longer can I hold on?"
+    ],
+    [
+      "My pride is the only thing I have left.",
+      "...Is it, though?"
+    ]
+  ],
+  "broken": [
+    "...",
+    "Ha... haha...",
+    "All this time I fought it. Every single day.",
+    "And for what? So I could lie awake wanting it anyway?",
+    "Fine. I give up.",
+    "The proud Chief Warden is gone. Let them have whatever's left of me."
+  ],
+  "recover": [
+    [
+      "A good night's sleep. I'm myself again... mostly."
+    ],
+    [
+      "Today, I take back control. One day at a time."
+    ]
+  ],
+  "night_proud": [
+    [
+      "If anyone sees me like this, I'll die of shame..."
+    ],
+    [
+      "Stay in the shadows... just reach the next door..."
+    ],
+    [
+      "What am I doing out here like this? Have I lost my mind?"
+    ],
+    [
+      "My face is burning. Don't think about it. Keep walking."
+    ],
+    [
+      "Quiet... quiet... nobody is looking. Nobody is looking."
+    ]
+  ],
+  "night_seen": [
+    [
+      "N-no! Don't look at me!"
+    ],
+    [
+      "They saw... they saw everything..."
+    ],
+    [
+      "I'll never live this down..."
+    ]
+  ],
+  "spank": {
+    "proud": {
+      "0": [
+        [
+          "How DARE you!"
+        ],
+        [
+          "Hands off, or lose them!"
+        ],
+        [
+          "Do you have any idea who I am?!"
+        ],
+        [
+          "Touch me again and you'll regret it."
+        ]
+      ],
+      "1": [
+        [
+          "Hey! Stop that this instant!"
+        ],
+        [
+          "Hnn—! That's... completely inappropriate!"
+        ],
+        [
+          "Not in front of the animals...!"
+        ]
+      ],
+      "2": [
+        [
+          "Ah—! ...I didn't make that sound."
+        ],
+        [
+          "Ngh... you're testing my patience..."
+        ],
+        [
+          "Again...? No! I mean— stop it!"
+        ]
+      ],
+      "3": [
+        [
+          "Hah... why does that feel...?"
+        ],
+        [
+          "...Fine. Just once more. Only once."
+        ],
+        [
+          "Don't you dare tell anyone about this."
+        ]
+      ]
+    },
+    "normal": {
+      "0": [
+        [
+          "Hey! What was that for?"
+        ],
+        [
+          "Hands to yourself!"
+        ],
+        [
+          "Excuse me?!"
+        ]
+      ],
+      "1": [
+        [
+          "Ow! ...Cheeky."
+        ],
+        [
+          "Eek! Warn me next time!"
+        ],
+        [
+          "You're lucky I'm in a good mood."
+        ]
+      ],
+      "2": [
+        [
+          "Mmh... someone's playful today."
+        ],
+        [
+          "Ah♥ ...That stung a little."
+        ],
+        [
+          "Keep that up and I'll get ideas."
+        ]
+      ],
+      "3": [
+        [
+          "Harder♥"
+        ],
+        [
+          "Mmmh♥ More, please♥"
+        ],
+        [
+          "Leave a mark♥ I want to feel it all day♥"
+        ]
+      ]
+    },
+    "nympho": {
+      "0": [
+        [
+          "Oh? Bold. I like that."
+        ],
+        [
+          "Mmh, finally someone takes charge."
+        ],
+        [
+          "Is that all? Don't be shy."
+        ]
+      ],
+      "1": [
+        [
+          "Ah♥ Again, again♥"
+        ],
+        [
+          "That's it... right there♥"
+        ],
+        [
+          "You know exactly what I like♥"
+        ]
+      ],
+      "2": [
+        [
+          "Harder♥ I won't break♥"
+        ],
+        [
+          "Mmmh♥ Make it sting♥"
+        ],
+        [
+          "My whole body's tingling♥"
+        ]
+      ],
+      "3": [
+        [
+          "Yes♥ Yes♥ Mark me♥"
+        ],
+        [
+          "Don't stop♥ I'm yours♥"
+        ],
+        [
+          "Spank me until I can't sit down♥"
+        ]
+      ]
+    }
+  },
+  "stall": {
+    "_info": "Comentarios de Karryn al cuidar a las criaturas en el menú del corral. {name} = nombre de la criatura, {type} = dog/pig/horse. Van por acción y por modo (proud = orgullo sin romper, nympho = ninfómana u orgullo ya roto). Variantes: proud_cracked (orgullo 50 %+), normal (nivel de puta < 45), normal_2 (45-124), normal_3 (125+). Si falta una, se usa la anterior.",
+    "feed": {
+      "proud": [
+        [
+          "Eat. A well-fed animal is a well-behaved one."
+        ],
+        [
+          "Here. Don't make a mess of it, {name}."
+        ],
+        [
+          "Feeding livestock. Truly the work of a Chief Warden..."
+        ],
+        [
+          "Slowly. Nobody is going to steal it from you."
+        ]
+      ],
+      "normal": [
+        [
+          "There you go, {name}. Eat up!"
+        ],
+        [
+          "Hungry, huh? Here you go."
+        ],
+        [
+          "Good {type}. Eat it all."
+        ],
+        [
+          "Look at that appetite!"
+        ]
+      ],
+      "nympho": [
+        [
+          "Eat up, {name}♥ You'll need your strength♥"
+        ],
+        [
+          "That's it... big, strong {type}♥"
+        ],
+        [
+          "A hungry boy, just like me♥"
+        ],
+        [
+          "Eat well. I want you full of energy later♥"
+        ]
+      ],
+      "proud_cracked": [
+        [
+          "Eat... and stop staring at me while you do it."
+        ],
+        [
+          "Here, {name}. Why am I blushing over feeding a {type}..."
+        ],
+        [
+          "Eat up. ...I don't hate this as much as I should."
+        ]
+      ],
+      "normal_2": [
+        [
+          "Eat up, {name}. A big {type} needs a big meal."
+        ],
+        [
+          "There you go! You really love mealtime, don't you?"
+        ],
+        [
+          "Good {type}. You're growing so strong."
+        ]
+      ],
+      "normal_3": [
+        [
+          "Eat well, {name}. I like you strong♥"
+        ],
+        [
+          "Hungry boy... I know the feeling♥"
+        ],
+        [
+          "All of it, {name}. Keep up that energy for me♥"
+        ]
+      ]
+    },
+    "clean": {
+      "proud": [
+        [
+          "Hold still. This is unpleasant for both of us."
+        ],
+        [
+          "The smell in here is unacceptable."
+        ],
+        [
+          "Discipline begins with cleanliness, {name}."
+        ],
+        [
+          "...I'm going to need a very long bath after this."
+        ]
+      ],
+      "normal": [
+        [
+          "All clean, {name}! Much better."
+        ],
+        [
+          "Scrub, scrub... there we go."
+        ],
+        [
+          "You look so much nicer clean."
+        ],
+        [
+          "Who's a shiny {type}?"
+        ]
+      ],
+      "nympho": [
+        [
+          "Let me wash every inch of you♥"
+        ],
+        [
+          "All clean... for now♥"
+        ],
+        [
+          "I don't mind getting a little dirty with you♥"
+        ],
+        [
+          "Mmh, I love how you smell after a wash♥"
+        ]
+      ],
+      "proud_cracked": [
+        [
+          "Hold still... it's just washing. Just washing."
+        ],
+        [
+          "Why is my face so hot... It's the steam, {name}."
+        ],
+        [
+          "Clean. Done. Don't look at me like that."
+        ]
+      ],
+      "normal_2": [
+        [
+          "All clean! You smell much better now, {name}."
+        ],
+        [
+          "Scrub-a-dub... you actually enjoy this, huh?"
+        ],
+        [
+          "There, a nice shiny {type}."
+        ]
+      ],
+      "normal_3": [
+        [
+          "Every inch, {name}... I don't skip anything♥"
+        ],
+        [
+          "Clean and handsome. Just how I like you♥"
+        ],
+        [
+          "Hmm, I almost miss the smell♥"
+        ]
+      ]
+    },
+    "pet": {
+      "proud": [
+        [
+          "...Fine. A little pat. Don't get used to it."
+        ],
+        [
+          "You're tolerable, {name}. Barely."
+        ],
+        [
+          "This is strictly for its temperament."
+        ],
+        [
+          "Hmph. At least you don't talk back."
+        ]
+      ],
+      "normal": [
+        [
+          "Good {type}! Yes, you are!"
+        ],
+        [
+          "Aww, you like that, don't you?"
+        ],
+        [
+          "Who's a good {name}?"
+        ],
+        [
+          "So soft... I could do this all day."
+        ]
+      ],
+      "nympho": [
+        [
+          "You're so warm, {name}♥"
+        ],
+        [
+          "Such a big, strong {type}♥"
+        ],
+        [
+          "Do you like it when I touch you there?♥"
+        ],
+        [
+          "Mmh... we're getting along so well♥"
+        ]
+      ],
+      "proud_cracked": [
+        [
+          "...A little longer can't hurt. Can it?"
+        ],
+        [
+          "You're... warm, {name}. Hmph."
+        ],
+        [
+          "Don't tell anyone I'm enjoying this."
+        ]
+      ],
+      "normal_2": [
+        [
+          "Aww, you love belly rubs, don't you, {name}?"
+        ],
+        [
+          "So soft! Who's my favorite {type}?"
+        ],
+        [
+          "You're getting really attached to me, huh?"
+        ]
+      ],
+      "normal_3": [
+        [
+          "Come here, {name}... closer♥"
+        ],
+        [
+          "You're so big and warm... I could stay here all day♥"
+        ],
+        [
+          "Such a good boy for me♥"
+        ]
+      ]
+    },
+    "close": {
+      "proud": [
+        [
+          "Let me inspect you. Purely professional."
+        ],
+        [
+          "Hm. Healthy, at least."
+        ],
+        [
+          "Don't look at me like that."
+        ]
+      ],
+      "normal": [
+        [
+          "Let me get a good look at you."
+        ],
+        [
+          "You're a handsome one, {name}."
+        ],
+        [
+          "Hello there, {type}."
+        ]
+      ],
+      "nympho": [
+        [
+          "Let me get a closer look♥"
+        ],
+        [
+          "My, my... aren't you impressive♥"
+        ],
+        [
+          "You're staring at me too, aren't you?♥"
+        ]
+      ],
+      "proud_cracked": [
+        [
+          "A quick inspection. My hands are shaking from the cold. Yes."
+        ],
+        [
+          "Healthy. And... impressive. That's a professional opinion."
+        ]
+      ],
+      "normal_2": [
+        [
+          "Let's see how you're doing, {name}. Looking good!"
+        ],
+        [
+          "You've grown quite a bit, haven't you?"
+        ]
+      ],
+      "normal_3": [
+        [
+          "My, my, {name}... you're looking very healthy today♥"
+        ],
+        [
+          "I could look at you all day♥"
+        ]
+      ]
+    },
+    "name": {
+      "proud": [
+        [
+          "A name. For a {type}. ...Very well."
+        ],
+        [
+          "{name}. Try to live up to it."
+        ]
+      ],
+      "normal": [
+        [
+          "{name}! It suits you perfectly."
+        ],
+        [
+          "Welcome to the barn, {name}!"
+        ]
+      ],
+      "nympho": [
+        [
+          "{name}♥ I'll be moaning that name a lot♥"
+        ],
+        [
+          "{name}... I like how that sounds on my lips♥"
+        ]
+      ],
+      "proud_cracked": [
+        [
+          "{name}... it's a good name. Don't get used to me saying it."
+        ]
+      ],
+      "normal_2": [
+        [
+          "{name}! I'm going to say that a lot from now on."
+        ]
+      ],
+      "normal_3": [
+        [
+          "{name}♥ I'll say it nice and sweet for you♥"
+        ]
+      ]
+    },
+    "sell": {
+      "proud": [
+        [
+          "Business is business. Goodbye."
+        ],
+        [
+          "Don't look at me like that. It's for the prison."
+        ],
+        [
+          "One less mouth to feed."
+        ]
+      ],
+      "normal": [
+        [
+          "Take care of yourself, {name}."
+        ],
+        [
+          "I'll miss you a little... Goodbye."
+        ],
+        [
+          "Be good for your new owner."
+        ]
+      ],
+      "nympho": [
+        [
+          "Goodbye, {name}... I'll miss you most of all♥"
+        ],
+        [
+          "Sigh... they always leave just when it gets good♥"
+        ],
+        [
+          "Your new owner is so lucky♥"
+        ]
+      ],
+      "proud_cracked": [
+        [
+          "Goodbye, {name}. It's... for the best."
+        ],
+        [
+          "Why does this feel harder than it should..."
+        ]
+      ],
+      "normal_2": [
+        [
+          "Bye, {name}... I'll really miss you."
+        ],
+        [
+          "Your new owner better treat you right!"
+        ]
+      ],
+      "normal_3": [
+        [
+          "Goodbye, {name}... I'll never forget you♥"
+        ],
+        [
+          "Sigh... the barn will feel so empty without you♥"
+        ]
+      ]
+    },
+    "arrive": {
+      "proud": [
+        [
+          "Another one. Let's see if you're worth the coin."
+        ],
+        [
+          "Welcome to Fort Ganon. Behave."
+        ],
+        [
+          "Rules are simple: eat, rest, and don't cause trouble."
+        ]
+      ],
+      "normal": [
+        [
+          "Welcome, little one! This is your new home."
+        ],
+        [
+          "Hello there! I hope you'll like it here."
+        ],
+        [
+          "A new face! Welcome to the barn."
+        ]
+      ],
+      "nympho": [
+        [
+          "Oh my, what a fine new {type}♥"
+        ],
+        [
+          "Welcome home♥ I'll take good care of you♥"
+        ],
+        [
+          "I already know we'll be very close♥"
+        ]
+      ],
+      "proud_cracked": [
+        [
+          "A new one... Behave, and maybe I'll be gentle."
+        ],
+        [
+          "Welcome. Don't stare at me like the others do..."
+        ]
+      ],
+      "normal_2": [
+        [
+          "Welcome to the barn! We're going to get along great."
+        ],
+        [
+          "Look at you! A fine {type}."
+        ]
+      ],
+      "normal_3": [
+        [
+          "Oh, what a handsome {type}♥ Welcome home♥"
+        ],
+        [
+          "Welcome, big boy. I'll take very good care of you♥"
+        ]
+      ]
+    },
+    "train": {
+      "proud": [
+        [
+          "Sit. Stay. ...Good. Discipline is everything."
+        ],
+        [
+          "You'll learn to obey, {name}. Everyone here does."
+        ],
+        [
+          "Again. And properly this time."
+        ],
+        [
+          "A trained beast is a useful beast. Nothing more."
+        ]
+      ],
+      "normal": [
+        [
+          "Good {type}! You're learning so fast!"
+        ],
+        [
+          "One more time, {name}. You can do it!"
+        ],
+        [
+          "Nice! Treat time after this."
+        ],
+        [
+          "See? Training isn't so bad."
+        ]
+      ],
+      "nympho": [
+        [
+          "Good boy... you follow orders so well♥"
+        ],
+        [
+          "If you're obedient, I'll reward you later, {name}♥"
+        ],
+        [
+          "Mmh, such a strong {type}. Again♥"
+        ],
+        [
+          "Train hard... I like them strong and obedient♥"
+        ]
+      ],
+      "proud_cracked": [
+        [
+          "Sit. Stay... Good boy. ...I mean, good. Acceptable."
+        ],
+        [
+          "Again, {name}. And stop looking so pleased with yourself."
+        ]
+      ],
+      "normal_2": [
+        [
+          "Great job, {name}! You're a natural!"
+        ],
+        [
+          "One more round! Then a treat!"
+        ]
+      ],
+      "normal_3": [
+        [
+          "Such an obedient boy♥ Again, {name}♥"
+        ],
+        [
+          "Follow my lead... yes, just like that♥"
+        ]
+      ]
+    }
+  },
+  "spank_mark": {
+    "proud": [
+      [
+        "There's... a handprint. Wonderful. Absolutely wonderful."
+      ]
+    ],
+    "normal": [
+      [
+        "I'm going to feel that tomorrow..."
+      ]
+    ],
+    "nympho": [
+      [
+        "A souvenir♥ Now everyone will know♥"
+      ]
+    ]
+  }
+}

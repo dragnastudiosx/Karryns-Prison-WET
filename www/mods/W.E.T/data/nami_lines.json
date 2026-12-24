@@ -1,0 +1,259 @@
+{
+  "_help": "t = texto (\\n separa las dos lineas), f = cara de Nami (eyes, eyebrows, mouth, glasses, blush, sweat) y, si quieres fijarlos, brazos (left, right). Cada saludo: 4 versiones segun el Slut Level de Karryn: menos de 50, 50+, 100+, 150+.",
+  "greetings": [
+    [
+      {"t": "Good morning, Chief Warden. Today's reports are ready\nfor your review.", "f": "mouth default"},
+      {"t": "Good morning, Chief Warden. You look a little flushed.\nDid you get any sleep?", "f": "eyebrows thinking mouth talk"},
+      {"t": "Good morning, Chief Warden. The inmates were talking\nabout you again. Shall I take notes?", "f": "eyebrows relax mouth smile"},
+      {"t": "Good morning, Chief Warden. The whole block has been\nin such a good mood since your last visit~", "f": "eyes closed_happy mouth smile blush on"}
+    ],
+    [
+      {"t": "Welcome, Chief Warden. Please, have a seat.\nThe chair is new.", "f": "mouth smile"},
+      {"t": "Welcome, Chief Warden. You can sit down, you know.\nI don't bite on office hours.", "f": "eyebrows relax mouth smile left hip right peace"},
+      {"t": "Welcome, Chief Warden. Sit wherever you like.\nThe desk is also very sturdy, I checked.", "f": "eyes default_look_right eyebrows relax mouth smile"},
+      {"t": "Welcome back, Chief Warden. I left the desk clear for\nyou. I know how you like your meetings now.", "f": "eyes closed_one_closed_one_open eyebrows wink mouth kawaii blush on"}
+    ],
+    [
+      {"t": "Chief Warden. You're right on time.\nI appreciate punctuality.", "f": "eyebrows default mouth serious"},
+      {"t": "Chief Warden. Right on time, as always.\nYour collar is crooked. Allow me.", "f": "eyebrows relax mouth talk"},
+      {"t": "Chief Warden. Right on time. Your uniform is missing\na button again. I keep a supply just for you.", "f": "eyes concentrated eyebrows thinking mouth smile"},
+      {"t": "Chief Warden. Right on time, and barely dressed.\nI'll tell the tailor not to rush.", "f": "eyes default_look_right eyebrows wink mouth smile blush on left hip right peace"}
+    ],
+    [
+      {"t": "I've finished sorting the files. The prison was\nin worse shape than the reports suggested.", "f": "glasses white mouth serious"},
+      {"t": "I've finished sorting the files. Some of the incident\nreports are quite... detailed.", "f": "eyes default_look_right eyebrows thinking mouth default"},
+      {"t": "I've finished sorting the files. I made a separate\nfolder for the incidents involving you. It's thick.", "f": "glasses white mouth smile"},
+      {"t": "I've finished sorting the files. Yours needed its own\ncabinet. I read every page. Twice.", "f": "glasses white mouth kawaii blush on"}
+    ],
+    [
+      {"t": "Is something wrong, Chief Warden? You seem tense.\nThis job does that to people.", "f": "eyebrows surprise mouth talk"},
+      {"t": "You seem tense, Chief Warden. I know several ways\nto help with that. All of them are legal here.", "f": "eyebrows relax mouth smile"},
+      {"t": "You seem tense, Chief Warden. Or is that not tension?\nYour face is giving me mixed signals.", "f": "eyes concentrated eyebrows thinking mouth smile"},
+      {"t": "You don't seem tense at all, Chief Warden.\nSomeone must have taken very good care of you.", "f": "eyes closed_happy eyebrows relax mouth kawaii"}
+    ],
+    [
+      {"t": "Coffee, Chief Warden? I brought the beans with me.\nYou won't find them around here.", "f": "mouth smile"},
+      {"t": "Coffee, Chief Warden? Black and strong, I assume.\nYou look like you had a long night.", "f": "eyebrows relax mouth talk"},
+      {"t": "Coffee, Chief Warden? I'd offer cream, but I hear\nyou've had plenty of that lately.", "f": "eyes closed_one_closed_one_open eyebrows wink mouth smile left hip right peace"},
+      {"t": "Coffee, Chief Warden? Oh, you have a little something\nright there. No, leave it. It suits you.", "f": "eyes default_look_right eyebrows wink mouth kawaii blush on"}
+    ],
+    [
+      {"t": "Control is what keeps this place standing, Chief Warden.\nI intend to help you keep it.", "f": "eyebrows angry mouth serious"},
+      {"t": "The guards salute you much more eagerly these days,\nChief Warden. I wonder why.", "f": "eyebrows thinking mouth smile"},
+      {"t": "The guards fight over the shift outside your door now,\nChief Warden. I had to make a schedule.", "f": "eyes closed_happy mouth talk left hip right peace"},
+      {"t": "The guards have stopped pretending they're not looking,\nChief Warden. And so have you. I approve.", "f": "eyes concentrated eyebrows relax mouth smile blush on"}
+    ],
+    [
+      {"t": "I hope you're not overworking yourself, Chief Warden.\nA tired warden makes mistakes.", "f": "eyebrows thinking mouth default"},
+      {"t": "I hope you're resting, Chief Warden. That bed in my\nback room is very comfortable, if you ever need it.", "f": "eyebrows relax mouth smile"},
+      {"t": "You really should rest, Chief Warden. Although I\nsuspect that isn't what you do in bed anymore.", "f": "eyes default_look_right eyebrows relax mouth smile"},
+      {"t": "Rest? No, I won't suggest it, Chief Warden. You come\nback happier every time you don't.", "f": "eyes closed_happy eyebrows wink mouth kawaii"}
+    ],
+    [
+      {"t": "Ah, Chief Warden. I was just reviewing the budget.\nThere's room for improvement.", "f": "eyes concentrated glasses white mouth talk"},
+      {"t": "Ah, Chief Warden. I was just reviewing the budget.\nYou spend very little on uniforms. They don't last.", "f": "eyes concentrated eyebrows thinking mouth talk"},
+      {"t": "Ah, Chief Warden. The budget is doing well. The inmates\nare paying to see you now, did you know?", "f": "glasses white mouth smile"},
+      {"t": "Ah, Chief Warden. You've become our best source of\nincome. I've added you to the budget as an asset.", "f": "glasses white eyebrows wink mouth kawaii blush on left hip right peace"}
+    ],
+    [
+      {"t": "Please excuse the boxes, Chief Warden. Some of my\nthings arrived from home last night.", "f": "eyes default_look_right mouth talk sweat on"},
+      {"t": "Don't open that crate, Chief Warden. It's from home.\nIt isn't dangerous, it's only... enthusiastic.", "f": "eyebrows surprise mouth open sweat on"},
+      {"t": "You can open that crate if you like, Chief Warden.\nI think you're ready for what's inside.", "f": "eyes default_look_right eyebrows relax mouth smile"},
+      {"t": "That crate? I ordered it for you, Chief Warden.\nWhere I come from it's considered a basic tool.", "f": "eyes closed_one_closed_one_open eyebrows wink mouth kawaii"}
+    ],
+    [
+      {"t": "You're early, Chief Warden. I was about to come\nand find you.", "f": "eyebrows surprise mouth talk"},
+      {"t": "You're early, Chief Warden. Were you that eager\nto see me? I'm flattered.", "f": "eyebrows relax mouth smile"},
+      {"t": "You came by yourself again, Chief Warden. No escort,\nno excuses. I like this new habit of yours.", "f": "eyes concentrated eyebrows relax mouth smile"},
+      {"t": "I heard you coming from down the hall, Chief Warden.\nSo did everyone else. You're not very quiet anymore.", "f": "eyes closed_happy eyebrows wink mouth smile blush on left hip right peace"}
+    ],
+    [
+      {"t": "I took the liberty of tidying your schedule.\nYou had far too many gaps in it.", "f": "glasses white mouth default"},
+      {"t": "I tidied your schedule, Chief Warden. There's a gap\nevery evening now. I'm sure you'll fill it.", "f": "eyes default_look_right eyebrows relax mouth smile"},
+      {"t": "I tidied your schedule, Chief Warden. You've been\nspending a long time on your inspections.", "f": "glasses white eyebrows thinking mouth smile"},
+      {"t": "I gave up on your schedule, Chief Warden. Nothing\nyou do fits under 'inspection' anymore.", "f": "eyes closed_happy eyebrows relax mouth kawaii"}
+    ],
+    [
+      {"t": "There you are, Chief Warden. Is the prison treating\nyou well today?", "f": "mouth smile"},
+      {"t": "There you are, Chief Warden. You've got a nice glow\ntoday. It's not the lighting, I checked.", "f": "eyes concentrated eyebrows relax mouth smile left hip right peace"},
+      {"t": "There you are, Chief Warden. You walk differently\nthese days. It's very distracting.", "f": "eyes default_look_right eyebrows wink mouth smile"},
+      {"t": "There you are, Chief Warden. Can you still walk\nstraight? I'm impressed, and a little jealous.", "f": "eyes closed_one_closed_one_open eyebrows wink mouth kawaii blush on"}
+    ],
+    [
+      {"t": "May I speak frankly, Chief Warden? You've inherited\nquite a mess. I admire that you stayed.", "f": "eyebrows default mouth talk"},
+      {"t": "May I speak frankly, Chief Warden? You're not what\nI expected. That's a compliment.", "f": "eyebrows relax mouth talk"},
+      {"t": "May I speak frankly, Chief Warden? You're enjoying\nthis job much more than you admit.", "f": "eyes concentrated eyebrows thinking mouth smile"},
+      {"t": "May I speak frankly, Chief Warden? You've stopped\nasking me to speak frankly. You already know.", "f": "eyes closed_happy eyebrows relax mouth smile blush on"}
+    ],
+    [
+      {"t": "I hope you don't mind the plants, Chief Warden.\nThey're a little different from the ones here.", "f": "eyes default_look_right mouth talk"},
+      {"t": "Don't get too close to the plants, Chief Warden.\nThey react to body heat. You'd be surprised.", "f": "eyebrows surprise mouth talk"},
+      {"t": "The plants like you, Chief Warden. They lean toward\nyou every time you walk in. So does everyone.", "f": "eyes closed_happy mouth smile"},
+      {"t": "The plants are blooming again, Chief Warden. They\nonly do that around you. It's your scent, I think.", "f": "eyes concentrated eyebrows wink mouth smile blush on"}
+    ],
+    [
+      {"t": "A word of advice, Chief Warden. Never let the inmates\nsee you hesitate.", "f": "eyebrows angry glasses white mouth serious"},
+      {"t": "A word of advice, Chief Warden. When the inmates stare,\nstare back. They hate that.", "f": "eyebrows angry mouth smile"},
+      {"t": "A word of advice, Chief Warden. If they're going to\nstare anyway, you could at least charge for it.", "f": "eyes default_look_right eyebrows relax mouth smile left hip right peace"},
+      {"t": "I have no advice for you today, Chief Warden.\nI've started taking notes on your technique instead.", "f": "glasses white eyebrows wink mouth kawaii"}
+    ],
+    [
+      {"t": "Hm? Oh, Chief Warden. Forgive me, I was thinking\nabout home. How can I help?", "f": "eyes closed mouth default"},
+      {"t": "Hm? Oh, Chief Warden. Forgive me, I was daydreaming.\nNo, you don't want to know about what.", "f": "eyes default_look_right eyebrows surprise mouth open blush on"},
+      {"t": "Hm? Oh, Chief Warden. I was just thinking about you.\nDon't look at me like that, it was professional.", "f": "eyes closed_happy mouth smile blush on"},
+      {"t": "Hm? Oh, Chief Warden. I was just thinking about you.\nIt was not professional at all.", "f": "eyes closed_one_closed_one_open eyebrows wink mouth kawaii blush on sweat on"}
+    ],
+    [
+      {"t": "Everything is in order, Chief Warden. Well, as much\nas it can be in a place like this.", "f": "mouth default"},
+      {"t": "Everything is in order, Chief Warden. Except your hair.\nAnd your tie. Were you in a hurry?", "f": "eyebrows thinking mouth smile"},
+      {"t": "Everything is in order, Chief Warden. The same can't\nbe said of your clothes, but I won't file a report.", "f": "eyes default_look_right eyebrows relax mouth smile left hip right peace"},
+      {"t": "Everything is in order, Chief Warden. Your clothes are\noptional now, right? I updated the dress code.", "f": "glasses white eyebrows wink mouth kawaii left hip right peace"}
+    ],
+    [
+      {"t": "I'm glad you stopped by, Chief Warden. It's quiet\nin this office.", "f": "eyebrows relax mouth smile"},
+      {"t": "I'm glad you stopped by, Chief Warden. It gets lonely\nin here, and the nights are so long.", "f": "eyes default_look_right eyebrows relax mouth default"},
+      {"t": "I'm glad you stopped by, Chief Warden. You're the only\none here who understands me. Almost.", "f": "eyes concentrated eyebrows relax mouth smile blush on"},
+      {"t": "I knew you'd stop by, Chief Warden. You always come\nback. They all do, but you most of all.", "f": "eyes closed_happy eyebrows wink mouth kawaii blush on"}
+    ],
+    [
+      {"t": "Ready when you are, Chief Warden. Fort Ganon\nwon't fix itself.", "f": "eyebrows angry mouth smile"},
+      {"t": "Ready when you are, Chief Warden. I'm at your service.\nFor anything. I mean that.", "f": "eyes closed_one_closed_one_open eyebrows wink mouth smile"},
+      {"t": "Ready when you are, Chief Warden. I've been ready\nsince you walked in, if I'm being honest.", "f": "eyes concentrated eyebrows relax mouth smile blush on"},
+      {"t": "Ready when you are, Chief Warden. Fort Ganon has\nnever been so... well managed. Thanks to you~", "f": "eyes closed_happy eyebrows wink mouth kawaii blush on"}
+    ],
+    [
+      {"t": "Your inspection report came out well, Chief Warden.\nThe cell blocks are holding up.", "f": "mouth default"},
+      {"t": "You spend a long time inspecting the cell blocks,\nChief Warden. Very thorough of you.", "f": "eyebrows relax mouth smile"},
+      {"t": "The inmates ask when your next inspection is, Chief Warden.\nThey say you always go deep into the details.", "f": "eyes default_look_right eyebrows relax mouth smile"},
+      {"t": "Another inspection, Chief Warden? Hands-on as always.\nThe inmates can't stop talking about your hands.", "f": "eyes closed_one_closed_one_open eyebrows wink mouth kawaii blush on"}
+    ],
+    [
+      {"t": "I have today's duty roster here, Chief Warden.\nThe guards are short-staffed, as usual.", "f": "eyes concentrated mouth talk"},
+      {"t": "The guards are short-staffed, Chief Warden. Some of them\ncan't seem to stand up straight around you.", "f": "eyebrows thinking mouth smile"},
+      {"t": "The guards keep asking for night duty near your room,\nChief Warden. All of them. Very hard workers.", "f": "glasses white mouth smile"},
+      {"t": "The guards are hard at work thanks to you, Chief Warden.\nVery hard. You could give them a hand again.", "f": "eyes closed_happy eyebrows wink mouth kawaii blush on"}
+    ],
+    [
+      {"t": "Would you like some tea, Chief Warden?\nIt's a blend from my homeland.", "f": "eyes closed_happy mouth smile"},
+      {"t": "Some tea, Chief Warden? It's good for the nerves.\nAlthough it may make you a little warm.", "f": "eyebrows relax mouth smile"},
+      {"t": "Some tea, Chief Warden? You look thirsty today.\nYou've looked thirsty a lot lately.", "f": "eyes default_look_right eyebrows relax mouth smile"},
+      {"t": "You must be thirsty, Chief Warden. Tea won't do it\nfor you anymore, will it? Open wide, I'm joking~", "f": "eyes closed_one_closed_one_open eyebrows wink mouth kawaii left hip right peace"}
+    ],
+    [
+      {"t": "The laundry sent up your spare uniforms, Chief Warden.\nI've put them in your office.", "f": "mouth talk"},
+      {"t": "The laundry has a question, Chief Warden. They'd like to\nknow how your uniforms keep getting so damaged.", "f": "eyebrows thinking mouth talk"},
+      {"t": "The laundry has given up on your uniforms, Chief Warden.\nThey say some of those stains won't ever come out.", "f": "eyes concentrated eyebrows relax mouth smile"},
+      {"t": "The laundry now charges extra for you, Chief Warden.\nI told them to expect a much bigger load.", "f": "glasses white eyebrows wink mouth kawaii blush on left hip right peace"}
+    ],
+    [
+      {"t": "I'll need your signature on a few documents.\nIt shouldn't take long.", "f": "glasses white mouth default"},
+      {"t": "I'll need your signature, Chief Warden. Take your time.\nI enjoy watching you hold a pen so firmly.", "f": "eyebrows relax mouth smile"},
+      {"t": "I'll need your signature, Chief Warden. You've got such\na good grip these days. Practice, I suppose.", "f": "eyes default_look_right eyebrows wink mouth smile"},
+      {"t": "Sign here, Chief Warden. And grip it with both hands,\nthe way you've gotten used to. Don't be shy.", "f": "eyes closed_happy eyebrows wink mouth kawaii blush on"}
+    ],
+    [
+      {"t": "You've done well on the prison budget this week,\nChief Warden. I wanted you to know.", "f": "mouth smile"},
+      {"t": "You're making quite an impression around here,\nChief Warden. Especially from behind the desk.", "f": "eyes default_look_right eyebrows relax mouth smile"},
+      {"t": "You're very popular now, Chief Warden. There's a waiting\nlist of men who'd like a private word with you.", "f": "glasses white mouth smile"},
+      {"t": "There's a line outside your door again, Chief Warden.\nI could send them in one by one. Or all at once?", "f": "eyes closed_one_closed_one_open eyebrows wink mouth kawaii blush on"}
+    ],
+    [
+      {"t": "It's a long way down to the lower floors. Please be\ncareful down there, Chief Warden.", "f": "eyebrows thinking mouth talk"},
+      {"t": "Be careful on the lower floors, Chief Warden. Everything\nis bigger down there, or so I've read.", "f": "eyes default_look_right eyebrows thinking mouth smile"},
+      {"t": "You go down to the lower floors a lot, Chief Warden.\nYou must really like how big everything is.", "f": "eyes concentrated eyebrows relax mouth smile"},
+      {"t": "You always come back from the lower floors smiling,\nChief Warden. And walking funny. Was it that big?", "f": "eyes closed_happy eyebrows wink mouth kawaii blush on"}
+    ],
+    [
+      {"t": "Did you read the memo I left you, Chief Warden?\nIt's about the night shift.", "f": "eyes concentrated mouth talk"},
+      {"t": "Did you read my memo, Chief Warden? I can explain it\nin person. After hours, if you prefer.", "f": "eyebrows relax mouth smile"},
+      {"t": "I left a memo under your door, Chief Warden. Nothing\nimportant, I just like imagining you bending over for it.", "f": "eyes default_look_right eyebrows wink mouth smile blush on left hip right peace"},
+      {"t": "Forget the memo, Chief Warden. Bend over the desk and\nI'll read it to you. You seem to listen better that way.", "f": "glasses white eyebrows wink mouth kawaii blush on"}
+    ],
+    [
+      {"t": "The gym equipment arrived today, Chief Warden.\nExercise should keep the inmates calm.", "f": "mouth talk"},
+      {"t": "You've been working out, Chief Warden. It shows.\nI'm not the only one who has noticed.", "f": "eyes concentrated eyebrows relax mouth smile"},
+      {"t": "I heard you helped at the gym, Chief Warden.\nI hear you can really take a heavy load now.", "f": "eyes default_look_right eyebrows relax mouth smile"},
+      {"t": "The men at the gym say you've got great stamina, Chief\nWarden. Several rounds in a row, without a break~", "f": "eyes closed_one_closed_one_open eyebrows wink mouth kawaii blush on"}
+    ],
+    [
+      {"t": "The doctor sent over your medical file, Chief Warden.\nYou're in excellent health.", "f": "eyes concentrated glasses white mouth default"},
+      {"t": "The doctor says your heart rate is a little high,\nChief Warden. Something exciting going on?", "f": "eyebrows thinking mouth smile"},
+      {"t": "The doctor says you're in excellent condition, Chief Warden.\nHe also asked for a more... thorough exam.", "f": "glasses white mouth smile"},
+      {"t": "The doctor recommends daily injections, Chief Warden.\nI told him you've already been getting plenty.", "f": "eyes closed_happy eyebrows wink mouth kawaii blush on left hip right peace"}
+    ],
+    [
+      {"t": "A letter came for you this morning, Chief Warden.\nI've left it on the tray.", "f": "mouth default"},
+      {"t": "You got a letter, Chief Warden. An admirer, I think.\nHe has very bold handwriting.", "f": "eyes default_look_right eyebrows relax mouth talk"},
+      {"t": "You got more letters, Chief Warden. Your admirers are\nvery descriptive. I had to read them twice.", "f": "glasses white eyebrows relax mouth smile"},
+      {"t": "More fan mail, Chief Warden. Some of it came with\ndrawings. They got your best angles, I must say.", "f": "eyes closed_one_closed_one_open eyebrows wink mouth kawaii blush on left hip right peace"}
+    ],
+    [
+      {"t": "Karryn... may I call you that? No, forgive me.\nChief Warden is more proper.", "f": "eyes default_look_right eyebrows surprise mouth talk sweat on"},
+      {"t": "You can call me by my name, Chief Warden. And if you\never want me to call you something else, just say so.", "f": "eyebrows relax mouth smile"},
+      {"t": "I've heard what the inmates call you, Chief Warden.\nShould I add it to your official title?", "f": "eyes concentrated eyebrows wink mouth smile left hip right peace"},
+      {"t": "The inmates have some very rude names for you, Chief\nWarden. And you answer to all of them now, don't you?", "f": "eyes closed_happy eyebrows wink mouth kawaii blush on"}
+    ],
+    [
+      {"t": "Please keep the door closed when you come in, Chief Warden.\nThe draft ruins my paperwork.", "f": "eyebrows thinking mouth talk"},
+      {"t": "Close the door behind you, Chief Warden.\nI'd rather keep our meetings private.", "f": "eyes default_look_right eyebrows relax mouth smile"},
+      {"t": "You can leave the door open if you want, Chief Warden.\nI've heard you like it when people watch.", "f": "eyes concentrated eyebrows relax mouth smile blush on"},
+      {"t": "Leave the door open, Chief Warden. Let them look.\nYou've stopped caring who sees you, and I love it.", "f": "eyes closed_one_closed_one_open eyebrows wink mouth kawaii blush on"}
+    ],
+    [
+      {"t": "We should go over the security for tonight, Chief Warden.\nI've found a few weak points.", "f": "eyebrows angry glasses white mouth serious"},
+      {"t": "I've found a few weak points in your security,\nChief Warden. And some of your own, I think.", "f": "eyes concentrated eyebrows relax mouth smile"},
+      {"t": "I know all your weak points by now, Chief Warden.\nSo do half the inmates, from what I hear.", "f": "glasses white eyebrows wink mouth smile"},
+      {"t": "Every man in this prison knows your weak spots now,\nChief Warden. They've mapped them. I've seen the map.", "f": "glasses white eyebrows wink mouth kawaii blush on left hip right peace"}
+    ],
+    [
+      {"t": "Before I forget, you have a free evening tomorrow,\nChief Warden. You should use it to rest.", "f": "eyes closed mouth smile"},
+      {"t": "You have a free evening tomorrow, Chief Warden.\nI could keep you company, if you'd like.", "f": "eyes default_look_right eyebrows relax mouth smile"},
+      {"t": "You have a free evening tomorrow, Chief Warden.\nI won't ask who's filling it. I'll just ask how many.", "f": "eyes concentrated eyebrows wink mouth smile"},
+      {"t": "You have a free evening tomorrow, Chief Warden.\nGo on, tell me how many holes... I mean, hours, you need~", "f": "eyes closed_happy eyebrows wink mouth kawaii blush on sweat on left hip right peace"}
+    ]
+  ],
+  "again": [
+    [
+      {"t": "Is there anything else, Chief Warden?", "f": "mouth default"},
+      {"t": "How else can I assist you?", "f": "mouth smile"}
+    ],
+    [
+      {"t": "Anything else I can do for you, Chief Warden?", "f": "eyebrows relax mouth smile"},
+      {"t": "Is there something else on your mind?", "f": "eyebrows thinking mouth talk"}
+    ],
+    [
+      {"t": "Anything else, Chief Warden? You don't have to leave yet.", "f": "eyes default_look_right eyebrows relax mouth smile"},
+      {"t": "What else can I do for you? Be specific.", "f": "eyes concentrated eyebrows relax mouth smile"}
+    ],
+    [
+      {"t": "Anything else, Chief Warden? I'm in no hurry~", "f": "eyes closed_happy eyebrows wink mouth kawaii"},
+      {"t": "Tell me what else you need. I already have some ideas.", "f": "eyes closed_one_closed_one_open eyebrows wink mouth smile blush on"}
+    ]
+  ],
+  "greetings_proud": [
+    {"t": "Good morning, Chief Warden. Back straight, chin up...\nYou look as unbreakable as ever.", "f": "eyebrows relax mouth smile"},
+    {"t": "The inmates have started calling you 'the Iron Warden'.\nI think it suits you.", "f": "eyes default_look_right eyebrows relax mouth smile"},
+    {"t": "You never let them see you shaken. I admire that.\nTruly.", "f": "eyebrows default mouth serious"},
+    {"t": "Another day, another riot of rumors about you.\nShall I have them all disciplined?", "f": "glasses white mouth serious"},
+    {"t": "You look tired, Chief Warden. Pride is heavy\nto carry all day. Sit for a moment.", "f": "eyes concentrated eyebrows thinking mouth smile"},
+    {"t": "If anyone ever tries to break you, they'll have\nto get through me first.", "f": "eyebrows angry mouth serious"}
+  ],
+  "greetings_cracked": [
+    {"t": "Chief Warden... you've been distracted lately.\nIs everything alright?", "f": "eyebrows thinking mouth talk"},
+    {"t": "Your hands are trembling. Here, tea.\nNo questions. I promise.", "f": "eyes concentrated eyebrows relax mouth smile blush on"},
+    {"t": "You don't have to be strong every second,\nyou know. Not in here, with me.", "f": "eyes default_look_right eyebrows relax mouth smile"}
+  ],
+  "greetings_broken": [
+    {"t": "Good morning~ You seem... lighter these days.\nI like this side of you.", "f": "eyes closed_happy mouth smile blush on"},
+    {"t": "No more fighting it, hm? Good.\nIt was painful to watch.", "f": "eyebrows relax mouth kawaii"},
+    {"t": "The Chief Warden I knew would have scolded me\nfor that outfit. I think I prefer the new one~", "f": "eyes closed_one_closed_one_open eyebrows wink mouth kawaii blush on"},
+    {"t": "Whatever you did last night, the whole prison\nis still talking about it~", "f": "eyes default_look_right eyebrows wink mouth smile blush on left hip right peace"}
+  ],
+  "greetings_nympho": [
+    {"t": "Good morning, Chief Warden~ Sleep well?\nOr... not much sleeping at all?", "f": "eyes closed_happy mouth kawaii blush on"},
+    {"t": "You're glowing again today.\nI won't ask. ...I want to, though.", "f": "eyes default_look_right eyebrows wink mouth smile blush on"},
+    {"t": "The guards keep 'volunteering' for office duty.\nI wonder why~", "f": "eyebrows relax mouth kawaii"},
+    {"t": "Your reports are done. Your schedule is clear.\nI left you a few free hours. For... reasons~", "f": "eyes closed_one_closed_one_open eyebrows wink mouth kawaii blush on"},
+    {"t": "Try to keep your mind on the edicts today,\nChief Warden. At least until lunch~", "f": "eyes concentrated eyebrows thinking mouth smile"}
+  ]
+}

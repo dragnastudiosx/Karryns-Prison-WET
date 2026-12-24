@@ -1,0 +1,716 @@
+{
+    "_info": "Companion creature lines. The creatures are animals: they never talk, they make sounds and gestures. {name} = creature name (or 'the dog/pig/horse' if it has none), {type} = dog/pig/horse, {target} = enemy name, {stall} = stall number. Species sounds: {sound} (Woof!/Oink!/Neigh!), {growl}, {whine}, {happy}. follow/take/return use tiers: low (Bond 0-4), mid (5-8), high (9-10), heat (Heat 2+, used first). battle_help and battle_bark use the creature's lust in that battle: calm (0-34), eager (35-69), needy (70+). Personalities: dominant, shy, jealous, pervert, serious; 'any' is the fallback. No line repeats until every line of its list has been used. battle_behavior = what the creature does in the battle log when it is not attacking (personality + lust). battle_lewd and karryn_lewd are written by DragnaStudios.",
+    "follow": {
+        "dominant": {
+            "any": [
+                "{sound}",
+                "*walks proudly beside Karryn*",
+                "*keeps an eye on everyone nearby*"
+            ],
+            "low": [
+                "*keeps its distance*",
+                "{growl}"
+            ],
+            "mid": [
+                "*trots ahead, then waits for Karryn*"
+            ],
+            "high": [
+                "*presses close to Karryn*",
+                "{happy}"
+            ],
+            "heat": [
+                "*paces restlessly*",
+                "{growl}"
+            ]
+        },
+        "shy": {
+            "any": [
+                "...",
+                "*hides behind Karryn*",
+                "{whine}"
+            ],
+            "low": [
+                "*flinches at every noise*"
+            ],
+            "mid": [
+                "*peeks out from behind Karryn*"
+            ],
+            "high": [
+                "*leans against Karryn's leg*",
+                "{happy}"
+            ],
+            "heat": [
+                "*fidgets nervously*",
+                "{whine}"
+            ]
+        },
+        "jealous": {
+            "any": [
+                "*nudges Karryn for attention*",
+                "{whine}"
+            ],
+            "low": [
+                "*stares at Karryn, sulking*"
+            ],
+            "mid": [
+                "*glares at anyone Karryn looks at*"
+            ],
+            "high": [
+                "*won't leave Karryn's side*",
+                "{happy}"
+            ],
+            "heat": [
+                "*nudges Karryn insistently*",
+                "{growl}"
+            ]
+        },
+        "pervert": {
+            "any": [
+                "*sniffs around curiously*",
+                "{sound}"
+            ],
+            "low": [
+                "*wanders off, then comes back*"
+            ],
+            "mid": [
+                "*sniffs at Karryn's hand*"
+            ],
+            "high": [
+                "{happy}",
+                "*bounces around Karryn*"
+            ],
+            "heat": [
+                "*pants and paces around*",
+                "{whine}"
+            ]
+        },
+        "serious": {
+            "any": [
+                "...",
+                "*watches the surroundings*"
+            ],
+            "low": [
+                "*follows in silence*"
+            ],
+            "mid": [
+                "*ears up, alert*"
+            ],
+            "high": [
+                "*stays right beside Karryn*"
+            ],
+            "heat": [
+                "*breathes heavily but stays alert*"
+            ]
+        },
+        "any": {
+            "any": [
+                "..."
+            ]
+        }
+    },
+    "battle_help": {
+        "dogman": {
+            "watch": {
+                "any": {
+                    "any": [
+                        "{name} plants itself in front of Karryn, growling at anyone who gets close."
+                    ]
+                },
+                "serious": [
+                    "{name} stands guard without a sound, eyes on every enemy."
+                ],
+                "dominant": [
+                    "{name} plants itself in front of Karryn and growls a warning at everyone."
+                ],
+                "shy": [
+                    "{name} stays pressed against Karryn's leg, trembling but ready."
+                ],
+                "jealous": [
+                    "{name} glares at anyone who gets close to Karryn."
+                ],
+                "pervert": [
+                    "{name} circles Karryn, keeping the inmates at a distance."
+                ]
+            },
+            "bite": {
+                "any": {
+                    "any": [
+                        "{name} lunges at {target} and bites down!"
+                    ],
+                    "eager": [
+                        "{name} lunges at {target}, too worked up to hold back!"
+                    ],
+                    "needy": [
+                        "{name} bites {target} wildly, panting hard!"
+                    ]
+                },
+                "serious": [
+                    "{name} strikes {target} with one clean bite!"
+                ],
+                "dominant": [
+                    "{name} tears into {target} without hesitation!"
+                ],
+                "shy": [
+                    "{name} nips {target} and darts back behind Karryn!"
+                ],
+                "jealous": [
+                    "{name} bites {target} for getting too close to Karryn!"
+                ],
+                "pervert": [
+                    "{name} lunges playfully and sinks its teeth into {target}!"
+                ]
+            },
+            "charging": {
+                "any": {
+                    "any": [
+                        "{name} lowers its head and bares its fangs, getting ready to pounce..."
+                    ]
+                },
+                "serious": [
+                    "{name} lowers itself silently, ready to spring..."
+                ],
+                "shy": [
+                    "{name} gathers all its courage, crouching low..."
+                ],
+                "jealous": [
+                    "{name} fixes its eyes on the enemy and crouches, growling..."
+                ]
+            },
+            "charged": {
+                "any": {
+                    "any": [
+                        "{name} pounces on {target} with all its strength!"
+                    ]
+                },
+                "serious": [
+                    "{name} springs at {target} with a single, precise pounce!"
+                ],
+                "dominant": [
+                    "{name} crashes into {target} with all its weight!"
+                ]
+            },
+            "angry": {
+                "any": {
+                    "any": [
+                        "{name} snarls and savages {target}!"
+                    ]
+                },
+                "serious": [],
+                "jealous": [
+                    "{name} goes for {target} in a jealous fury!"
+                ],
+                "shy": [
+                    "{name} snaps and savages {target} out of nowhere!"
+                ]
+            },
+            "enraged": {
+                "any": {
+                    "any": [
+                        "{name} sees Karryn get hurt and starts growling furiously!"
+                    ]
+                },
+                "serious": [],
+                "jealous": [
+                    "{name} sees Karryn get hurt and goes completely wild!"
+                ],
+                "shy": [
+                    "Even timid {name} bares its fangs when Karryn gets hurt!"
+                ]
+            }
+        },
+        "pigman": {
+            "guard": {
+                "any": {
+                    "any": [
+                        "{name} presses its thick hide against Karryn, ready to take the hits."
+                    ]
+                },
+                "serious": [
+                    "{name} braces its thick hide in front of Karryn."
+                ],
+                "dominant": [
+                    "{name} shoves itself between Karryn and the inmates."
+                ],
+                "shy": [
+                    "{name} huddles close to Karryn, a living wall of hide."
+                ],
+                "jealous": [
+                    "{name} won't let anyone near Karryn, blocking every path."
+                ],
+                "pervert": [
+                    "{name} leans against Karryn, soaking up the hits for her."
+                ]
+            },
+            "charge": {
+                "any": {
+                    "any": [
+                        "{name} barrels into {target}!"
+                    ],
+                    "needy": [
+                        "{name} charges {target}, snorting and restless!"
+                    ]
+                },
+                "serious": [
+                    "{name} drives its shoulder into {target}!"
+                ],
+                "dominant": [
+                    "{name} bulldozes into {target}!"
+                ],
+                "shy": [
+                    "{name} bumps {target} and backs off quickly!"
+                ],
+                "jealous": [
+                    "{name} rams {target} for daring to touch Karryn!"
+                ],
+                "pervert": [
+                    "{name} barrels into {target}, squealing happily!"
+                ]
+            },
+            "charging": {
+                "any": {
+                    "any": [
+                        "{name} paws at the ground, building up speed..."
+                    ]
+                },
+                "serious": [
+                    "{name} lowers its head, slowly building speed..."
+                ],
+                "shy": [
+                    "{name} snorts nervously and paws at the floor..."
+                ]
+            },
+            "charged": {
+                "any": {
+                    "any": [
+                        "{name} slams into {target} at full speed!"
+                    ]
+                },
+                "serious": [],
+                "dominant": [
+                    "{name} flattens {target} at full speed!"
+                ]
+            },
+            "angry": {
+                "any": {
+                    "any": [
+                        "{name} squeals in rage and rams {target}!"
+                    ]
+                },
+                "serious": [],
+                "jealous": [
+                    "{name} squeals with jealousy and slams {target}!"
+                ]
+            },
+            "enraged": {
+                "any": {
+                    "any": [
+                        "{name} sees Karryn get hurt and starts squealing angrily!"
+                    ]
+                },
+                "serious": [],
+                "jealous": [
+                    "{name} squeals furiously when Karryn gets hurt!"
+                ]
+            }
+        },
+        "horseman": {
+            "weak": {
+                "any": {
+                    "any": [
+                        "{name} rears up and stampedes into {target}!"
+                    ]
+                },
+                "serious": [
+                    "{name} kicks {target} with practiced timing!"
+                ],
+                "dominant": [
+                    "{name} rears up and kicks {target} aside!"
+                ],
+                "shy": [
+                    "{name} startles and kicks out at {target}!"
+                ],
+                "jealous": [
+                    "{name} kicks {target} away from Karryn!"
+                ],
+                "pervert": [
+                    "{name} prances around and clips {target} with a hoof!"
+                ]
+            },
+            "strong": {
+                "any": {
+                    "any": [
+                        "{name} tramples {target} with all its weight!"
+                    ],
+                    "needy": [
+                        "{name} stampedes into {target}, wild-eyed and restless!"
+                    ]
+                },
+                "serious": [
+                    "{name} charges {target} with crushing force!"
+                ],
+                "dominant": [
+                    "{name} tramples straight over {target}!"
+                ],
+                "shy": [
+                    "{name} panics and stampedes right through {target}!"
+                ],
+                "jealous": [
+                    "{name} rams {target} with everything it has, for Karryn!"
+                ],
+                "pervert": [
+                    "{name} gallops into {target}, tossing its mane!"
+                ]
+            },
+            "charging": {
+                "any": {
+                    "any": [
+                        "{name} rears up and stamps the ground, ready to charge..."
+                    ]
+                },
+                "serious": [
+                    "{name} paws the ground once and fixes its eyes on the enemy..."
+                ]
+            },
+            "charged": {
+                "any": {
+                    "any": [
+                        "{name} thunders into {target} at full gallop!"
+                    ]
+                },
+                "serious": [],
+                "dominant": [
+                    "{name} thunders through {target} like a battering ram!"
+                ]
+            },
+            "angry": {
+                "any": {
+                    "any": [
+                        "{name} kicks {target} in a blind rage!"
+                    ]
+                },
+                "serious": [],
+                "jealous": [
+                    "{name} kicks {target} again and again in a jealous rage!"
+                ]
+            },
+            "enraged": {
+                "any": {
+                    "any": [
+                        "{name} sees Karryn get hurt and neighs furiously!"
+                    ]
+                },
+                "serious": [],
+                "jealous": [
+                    "{name} screams and rears up when Karryn gets hurt!"
+                ]
+            }
+        }
+    },
+    "battle_lewd": {
+        "dogman": {
+            "any": {
+                "any": [
+                    "{name} moves in and licks between Karryn's legs. \"Mmm... you taste good...\""
+                ],
+                "heat": []
+            },
+            "pervert": {
+                "any": [],
+                "low": [],
+                "mid": [],
+                "high": [],
+                "heat": []
+            },
+            "dominant": {
+                "any": [],
+                "heat": []
+            },
+            "jealous": {
+                "any": [],
+                "heat": []
+            },
+            "shy": {
+                "any": [],
+                "heat": []
+            },
+            "serious": {
+                "any": [],
+                "heat": []
+            }
+        },
+        "pigman": {
+            "any": {
+                "any": [
+                    "{name} rubs its snout against Karryn and tugs at her clothes. \"Take that off...\""
+                ],
+                "heat": []
+            },
+            "pervert": {
+                "any": [],
+                "low": [],
+                "mid": [],
+                "high": [],
+                "heat": []
+            },
+            "dominant": {
+                "any": [],
+                "heat": []
+            },
+            "jealous": {
+                "any": [],
+                "heat": []
+            },
+            "shy": {
+                "any": [],
+                "heat": []
+            },
+            "serious": {
+                "any": [],
+                "heat": []
+            }
+        },
+        "horseman": {
+            "any": {
+                "any": [
+                    "{name} gets hard and presses up against Karryn. \"Let me...\""
+                ],
+                "heat": []
+            },
+            "pervert": {
+                "any": [],
+                "low": [],
+                "mid": [],
+                "high": [],
+                "heat": []
+            },
+            "dominant": {
+                "any": [],
+                "heat": []
+            },
+            "jealous": {
+                "any": [],
+                "heat": []
+            },
+            "shy": {
+                "any": [],
+                "heat": []
+            },
+            "serious": {
+                "any": [],
+                "heat": []
+            }
+        }
+    },
+    "karryn_lewd": {
+        "proud": [],
+        "proud_cracked": [],
+        "normal": [],
+        "nympho": []
+    },
+    "take": {
+        "any": {
+            "any": [
+                "{name} perks up and trots to Karryn's side."
+            ]
+        },
+        "dominant": {
+            "any": [
+                "{name} steps out proudly, ready to go. {sound}"
+            ]
+        },
+        "shy": {
+            "any": [
+                "{name} hesitates, then slowly follows Karryn."
+            ]
+        },
+        "jealous": {
+            "any": [
+                "{name} rushes to Karryn's side and glances smugly at the other stalls."
+            ]
+        },
+        "pervert": {
+            "any": [
+                "{name} bounces happily around Karryn. {sound}"
+            ]
+        },
+        "serious": {
+            "any": [
+                "{name} silently falls in beside Karryn."
+            ]
+        }
+    },
+    "return": {
+        "any": {
+            "any": [
+                "{name} walks back into its stall. {whine}"
+            ]
+        },
+        "dominant": {
+            "any": [
+                "{name} snorts and goes back to its stall, clearly annoyed."
+            ]
+        },
+        "shy": {
+            "any": [
+                "{name} lowers its head and goes back to its stall."
+            ]
+        },
+        "jealous": {
+            "any": [
+                "{name} looks back at Karryn the whole way to its stall. {whine}"
+            ]
+        },
+        "pervert": {
+            "any": [
+                "{name} trots back to its stall, looking back hopefully."
+            ]
+        },
+        "serious": {
+            "any": [
+                "{name} returns to its stall without a sound."
+            ]
+        }
+    },
+    "betray": {
+        "any": {
+            "any": [
+                "{name} turns away from Karryn and joins the other creatures."
+            ]
+        }
+    },
+    "rejoin": {
+        "any": {
+            "any": [
+                "{name} shakes itself off and falls back in at Karryn's side.",
+                "{name} comes back to Karryn's side as if nothing happened."
+            ]
+        }
+    },
+    "dawn": {
+        "fight_won": [
+            "During the night {a} picked a fight with {b} and won. Both stalls are a mess.",
+            "{a} attacked {b} in the middle of the night and came out on top. Both stalls are a mess."
+        ],
+        "fight_lost": [
+            "During the night {a} picked a fight with {b} and lost. Both stalls are a mess.",
+            "{a} went after {b} during the night and got put in its place. Both stalls are a mess."
+        ],
+        "escapade": [
+            "{who} slipped out during the night and came back at dawn covered in mud."
+        ],
+        "escapade_fed": [
+            "{who} slipped out during the night and came back at dawn covered in mud, but well fed."
+        ],
+        "nami": [
+            "Nami stopped by the barn before dawn and tended to {who}."
+        ],
+        "nami_mist": [
+            "Nami stopped by the barn before dawn, tended to {who} and refilled her misters. It's restless again."
+        ],
+        "quiet": [
+            "The barn was quiet all night. Even {who} finally settled down."
+        ],
+        "musk": [
+            "The thick musk hanging in the barn kept {who} restless all night."
+        ],
+        "intruders": [
+            "Some inmates snuck into the barn during the night and left the gate of stall {stall} open."
+        ],
+        "trainer": [
+            "The hired trainer came by early and worked with {who}."
+        ],
+        "jealous": [
+            "{name} (stall {stall}) watched Karryn calm the others and is restless with jealousy."
+        ],
+        "lost": [
+            "{name} is no longer at Karryn's side. It went back to its stall."
+        ]
+    },
+    "battle_behavior": {
+        "dominant": {
+            "calm": [
+                "{name} stands tall in front of Karryn, daring anyone to come closer.",
+                "{name} snorts at the inmates. {sound}",
+                "{name} keeps itself between Karryn and the closest inmate."
+            ],
+            "eager": [
+                "{name} paces back and forth, eager for the next fight.",
+                "{name} bares its teeth at the closest inmate. {growl}",
+                "{name} stamps the floor, itching to charge."
+            ],
+            "needy": [
+                "{name} is panting hard, pacing restlessly around Karryn.",
+                "{name} paws at the ground, too worked up to stand still. {growl}",
+                "{name} shoves an inmate away from Karryn with its head."
+            ]
+        },
+        "shy": {
+            "calm": [
+                "{name} hides behind Karryn's legs. {whine}",
+                "{name} peeks out at the inmates, ears flat.",
+                "{name} stays so close to Karryn that it keeps bumping into her."
+            ],
+            "eager": [
+                "{name} steps out beside Karryn, trembling. {sound}",
+                "{name} works up the nerve to face the inmates.",
+                "{name} jumps at a sudden noise, then holds its ground."
+            ],
+            "needy": [
+                "{name} trembles and presses its head against Karryn's hand.",
+                "{name} whimpers, unable to keep still. {whine}",
+                "{name} won't stop circling Karryn's feet."
+            ]
+        },
+        "jealous": {
+            "calm": [
+                "{name} glares at every inmate who looks at Karryn.",
+                "{name} nudges Karryn's hand, wanting her attention.",
+                "{name} watches Karryn closely to see who she's looking at."
+            ],
+            "eager": [
+                "{name} pushes between Karryn and the inmates. {growl}",
+                "{name} keeps glancing at Karryn to make sure she's watching.",
+                "{name} shows off in front of Karryn. {sound}"
+            ],
+            "needy": [
+                "{name} rubs its head against Karryn's leg, demanding attention. {whine}",
+                "{name} circles Karryn, nudging her again and again.",
+                "{name} growls at anyone who even gets close to Karryn. {growl}"
+            ]
+        },
+        "pervert": {
+            "calm": [
+                "{name} sniffs around the floor curiously.",
+                "{name} wanders off, then trots back to Karryn. {happy}",
+                "{name} sniffs at a passing inmate, then loses interest."
+            ],
+            "eager": [
+                "{name} sniffs at Karryn's hand, getting excited.",
+                "{name} bounces around Karryn excitedly. {sound}",
+                "{name} keeps sniffing the air around Karryn."
+            ],
+            "needy": [
+                "{name} pants heavily, following Karryn's every step.",
+                "{name} nuzzles Karryn's hand and won't let go. {whine}",
+                "{name} keeps rubbing against Karryn's side, restless."
+            ]
+        },
+        "serious": {
+            "calm": [
+                "{name} watches the inmates without a sound.",
+                "{name} keeps its eyes on the nearest enemy.",
+                "{name} stays perfectly still at Karryn's side."
+            ],
+            "eager": [
+                "{name} shifts its stance, ready to move. {growl}",
+                "{name} tracks every inmate's movement.",
+                "{name} moves to cover Karryn's back."
+            ],
+            "needy": [
+                "{name} breathes hard but holds its position.",
+                "{name} stays by Karryn, muscles tense.",
+                "{name} shakes its head, trying to stay focused."
+            ]
+        }
+    }
+}

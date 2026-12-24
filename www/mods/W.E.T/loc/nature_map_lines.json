@@ -1,0 +1,604 @@
+{
+  "map17_ev13_p1_karryn_1": {
+    "proud": { "text": ["Yes, Your Imperial Majesty. Please stay close to me.", "This is the infamous prison its former inmates call their 'paradise'...", "\\C[4]Fort Ganon\\C[0]. Even the air here reeks of filthy men."], "face": 10 },
+    "nympho": { "extra": [ { "text": ["(Hundreds of men locked up for years without a single woman......", "Just imagining it makes my thighs tingle♥)"], "face": 17, "hoppe": 1 } ] }
+  },
+  "map17_ev13_p1_karryn_2": {
+    "proud": { "text": ["According to my sources, the inmates treat this place like a five-star hotel,", "and some citizens commit petty crimes just to be thrown in here.", "It is ranked the worst place in the empire for rehabilitation.", "In short, this sty is an insult to Your Majesty's laws."], "face": 10 },
+    "nympho": { "extra": [ { "text": ["(A five-star hotel full of pent-up men......", "I wonder what the room service is like♥)"], "face": 18 } ] }
+  },
+  "map17_ev13_p1_karryn_3": {
+    "proud": ["This is a textbook case of defrauding the imperial treasury.", "Your Majesty's gold, wasted on feeding vermin. It disgusts me."]
+  },
+  "map17_ev13_p1_karryn_4": {
+    "proud": { "text": ["Your Imperial Majesty! Please, this is no laughing matter!", "Every coin stolen here is stolen from YOU, and I will not allow it!", "I will root out every source of corruption, stem and all!!"], "face": 5 }
+  },
+  "map17_ev13_p1_karryn_5": {
+    "proud": { "text": ["Y-Your Imperial Majesty, you must never apologize to me!", "Your will is my will. Serving you is the only honor I need."], "face": 22 },
+    "nympho": { "extra": [ { "text": ["(Such a perfect gentleman......", "I bet he's this polite in bed too. How boring♥)"], "face": 18 } ] }
+  },
+  "map17_ev13_p1_karryn_7": {
+    "proud": { "text": ["Your Imperial Majesty, this is the one.", "The man who dared to summon you all the way here with a single letter..."], "face": 10 }
+  },
+  "map17_ev13_p1_karryn_8": {
+    "proud": { "text": ["WHA?! ...You filthy, leering dog!!", "How dare you speak like that in front of His Imperial Majesty...!!", "Everything I've achieved, I've achieved for HIM. Know your place, commoner!"], "face": 2 },
+    "nympho": { "extra": [ { "text": ["(......Though he's not entirely wrong.", "A few of my promotions did come after some very... thorough", "late-night meetings with the ministers. Fufu♥)"], "face": 18, "hoppe": 1 } ] }
+  },
+  "map17_ev13_p1_karryn_9": {
+    "proud": { "text": ["(Your Imperial Majesty... praised me... in front of this dog......!)"], "face": 33 },
+    "nympho": { "text": ["(Your Imperial Majesty... so sweet, and so oblivious♥)"], "face": 18 }
+  },
+  "map17_ev13_p1_karryn_11": {
+    "proud": ["There are more pressing matters! Yasu!", "Tell His Imperial Majesty why you summoned him, and be brief!", "Every second he spends breathing this filthy air is your fault!!"]
+  },
+  "map17_ev13_p1_karryn_12": {
+    "proud": { "text": ["You dragged His Imperial Majesty to this dump to confess your own failure...?", "Shameless. In the capital, a man like you would be scrubbing latrines."], "face": 10 },
+    "nympho": { "extra": [ { "text": ["(Inmates scheming together in the dark......", "Some of them must be in desperate need of a firm hand. Or two♥)"], "face": 18 } ] }
+  },
+  "map17_ev13_p3_karryn_1": {
+    "proud": ["Is every single one of you in uniform completely incompetent?!", "His Imperial Majesty stands right here and you let the vermin loose?!", "An imperial prison fortress? HAH! More like a pigsty run by pigs!!"],
+    "nympho": { "extra": [ { "text": ["(A full-blown riot... hundreds of angry, sweaty men breaking loose......", "Why is my heart racing like this......♥)"], "face": 21, "hoppe": 1 } ] }
+  },
+  "map17_ev13_p3_karryn_5": {
+    "proud": { "text": ["You raised your filthy hand against His Imperial Majesty...?", "You'll regret being born, you dumb lil piggie......"], "face": 31 },
+    "nympho": { "text": ["You don't recognize me? What a dumb lil piggie......", "Charging in so hard and so fast... save that energy for later, big boy♥"], "face": 18 }
+  },
+  "map17_ev13_p4_karryn_1": {
+    "proud": { "text": ["Vulgar, inbred trash like you makes me sick to my stomach......"], "face": 31 },
+    "nympho": { "text": ["Side chick? Fufu... I'll take that as a compliment."], "face": 18 }
+  },
+  "map17_ev13_p4_karryn_2": {
+    "proud": ["Whether you know my name or not changes nothing!", "You tried to lay a hand on His Imperial Majesty the Emperor!!", "For that alone, I'll beat you until you can't even squeal!!!"]
+  },
+  "map17_ev13_p4_karryn_3": {
+    "nympho": { "text": ["Done already? How pathetic...", "Men like you always finish way too fast."], "face": 11 }
+  },
+  "map17_ev13_p4_karryn_4": {
+    "proud": { "text": ["Clinging like a slut...? I am His Majesty's shield, you swine.", "Still breathing? I'll fix that if you open your filthy mouth again."], "face": 10 },
+    "nympho": { "text": ["Clinging onto the emperor like a slut? Fufu... you only heard half of it.", "Oh, and you're still conscious? Aren't you a tough lil piggie♥"], "face": 25 }
+  },
+  "map17_ev13_p4_karryn_5": {
+    "nympho": { "text": ["He ran back into the prison even though he could've escaped......", "Do they really love this place that much? ...Now I'm curious."], "face": 17 }
+  },
+  "map17_ev13_p4_karryn_7": {
+    "proud": ["Your Imperial Majesty! Are you hurt?!", "Forgive me, I let that beast get far too close to you!"]
+  },
+  "map17_ev13_p4_karryn_8": {
+    "proud": { "text": ["Please don't thank me, Your Imperial Majesty.", "Protecting you is the reason I exist."], "face": 33 },
+    "nympho": { "extra": [ { "text": ["(......That orc was huge, though. And so rough......", "I wonder what else about him is that big♥)"], "face": 17, "hoppe": 1 } ] }
+  },
+  "map17_ev13_p5_karryn_1": {
+    "proud": { "text": ["Your Imperial Majesty, don't waste your concern on that man.", "It was only a light body blow. Unlike you, he is easily replaced."], "face": 10 }
+  },
+  "map17_ev13_p5_karryn_2": {
+    "proud": { "text": ["Of course it is! Your negligence almost cost the empire its Emperor!", "If it were up to me, you'd be in a cell with those animals."], "face": 31 }
+  },
+  "map17_ev13_p5_karryn_3_2": {
+    "proud": { "text": ["Your stupidity has no bounds.", "Live among those filthy beasts, far away from His Imperial Majesty...?", "My place is at his side. Nowhere else. Ever."], "face": 2 },
+    "nympho": { "text": ["L-Live here... surrounded by hundreds of pent-up criminals, day and night...?", "...Ahem! Your stupidity has no bounds, Yasu.", "I am His Imperial Majesty's secretary, not the warden of some backwater prison."], "face": 22, "hoppe": 1 }
+  },
+  "map17_ev13_p5_karryn_4": {
+    "nympho": { "extra": [ { "text": ["(......He's serious. Me, alone, in charge of a fort full of men......", "N-No! Keep a straight face, Karryn!)"], "face": 30, "hoppe": 1 } ] }
+  },
+  "map17_ev13_p5_karryn_5": {
+    "proud": ["Please reconsider, Your Imperial Majesty!!!", "If I stay here, who will protect you?! Who will serve you?!", "And to succeed THIS man...?! ME, OF ALL PEOPLE?!", "I would rather die than leave your side for a pigsty!!!"],
+    "nympho": { "text": ["W-Wait, please reconsider, Your Imperial Majesty!!", "If I become the warden here, who will protect you?!", "And who knows what those inmates would do to a woman like me...", "...Th-That's a serious concern! Not a fantasy! Not at all!!"], "face": 22, "hoppe": 1 }
+  },
+  "map17_ev13_p5_karryn_6_2": {
+    "proud": ["No way no way no way......... I-I...... refuse!!", "Living in this filth, among degenerates undressing me with their eyes...!", "Far away from YOU...! This is not proper work for an elite like me!!!"],
+    "nympho": { "text": ["No way no way no way......... it's too... too......", "Too dangerous! A whole fort of men staring at me all day long...", "That's not proper work for an elite like me...... probably!!!"], "face": 22, "hoppe": 1 }
+  },
+  "map17_ev13_p6_karryn_5": {
+    "proud": { "text": ["Your Imperial Majesty...... you would truly send me away from you......"], "face": 14 }
+  },
+  "map17_ev13_p6_karryn_7": {
+    "proud": ["(Sent away from His Majesty's side... to babysit animals......", "This was supposed to be a normal site inspection......", "Today is the worst day of my life......)"],
+    "nympho": { "text": ["(I can't believe things have turned out like this......", "A whole prison full of men... and I'm the one holding the keys......", "Today might be the best day of my life......♥)"], "face": 17, "hoppe": 1 }
+  },
+  "map17_ev13_p6_karryn_9": {
+    "proud": { "text": ["(I'll crush this crappy job as fast as humanly possible", "and return to His Imperial Majesty's side. He needs me.)"], "face": 2 },
+    "nympho": { "text": ["(Hmph...... no need to rush. I'll take my time with this job......", "His Imperial Majesty can wait a little. Fufu♥)"], "face": 18 }
+  },
+  "map17_ev13_p6_karryn_10": {
+    "proud": ["Please leave it to me, Your Imperial Majesty!!", "I will return to your side the very moment this fort kneels!!", "Please take the utmost care on your trip... I won't be there to guard you."],
+    "nympho": { "text": ["Please leave it to me, Your Imperial Majesty!!", "I, Karryn... will take very good care of every last inmate here.", "Please take the utmost care during your return trip."], "extra": [ { "text": ["(And please don't hurry back to check on me. Fufu♥)"], "face": 18 } ] }
+  },
+  "map17_ev13_p6_karryn_12": {
+    "proud": ["(Every day I spend here is a day away from him......", "I'll endure it. For him. It's tough being a perfect woman.........)"],
+    "nympho": { "text": ["(He's a sweet man, my Emperor... but sweet isn't always enough......", "What he doesn't know won't hurt him. It's tough being a perfect woman♥)"], "face": 18 }
+  },
+  "map17_ev13_p6_text_1": {
+    "proud": ["\\#And thus begins the life of Karryn,", "\\#the Emperor's proudest and most loyal servant,", "\\#in her new role as the new Chief Warden of Fort Ganon......"],
+    "nympho": ["\\#And thus begins the life of Karryn,", "\\#the Imperial Secretary with a hunger nobody suspected,", "\\#in her new role as the new Chief Warden of Fort Ganon......"]
+  },
+
+  "map21_ev39_p1_karryn_1": {
+    "proud": ["Hngghh...... this uniform is far too small! It's indecent!!", "I refuse to be paraded around like some harlot!"],
+    "nympho": { "text": ["Hngghh...... hey......, this uniform is a little bit too small......", "...Not that I mind. It shows off everything nicely♥"], "face": 18 }
+  },
+  "map21_ev39_p1_karryn_2": {
+    "proud": { "text": ["...Fine. I'll endure this humiliation for now.", "His Imperial Majesty's wishes come before my dignity."], "face": 31 },
+    "nympho": { "text": ["Really? Then I guess it'll have to do......", "If the inmates stare, well... it's all for His Imperial Majesty's sake♥"], "face": 1 }
+  },
+  "map21_ev39_p1_karryn_5": {
+    "nympho": { "text": ["However the second you screw something up again, you're fired.", "So work your ass off for me, Yasu. ...And maybe I'll reward you♥"], "face": 18 }
+  },
+  "map21_ev39_p1_karryn_7": {
+    "nympho": { "text": ["I wear them only to match my public image.", "Men love a strict secretary in glasses... especially when she takes them off♥"], "face": 18 }
+  },
+  "map21_ev39_p1_karryn_8": {
+    "proud": { "text": ["Your ragged breathing is disgusting, Yasu......", "My glasses fogged up from your filthy panting......", "Stop being a mouthbreather this instant, or I'll gag you myself."], "face": 31 },
+    "nympho": { "text": ["Your ragged breathing is... kind of cute, Yasu.", "Even my glasses fogged up. Excited, aren't we?♥", "...But do try to keep it down. I'm your boss now."], "face": 17, "hoppe": 1 }
+  },
+  "map21_ev39_p1_karryn_9": {
+    "proud": { "text": ["WHAT?! You degenerate!! Don't you dare come near me!!", "My body belongs to my duty to His Imperial Majesty!!"], "face": 2 },
+    "nympho": { "text": ["Oh my... so you were just waiting to be alone with me?", "Bold, Yasu. But you'll have to earn it first!!"], "face": 18 }
+  },
+  "map21_ev39_p2_karryn_1": {
+    "nympho": { "text": ["Oh? Still breathing? At least you can take a beating......", "Shame. You came at me with so much passion, too."], "face": 18 }
+  },
+  "map21_ev39_p2_karryn_2": {
+    "proud": ["So what was that about?! You insulted His Imperial Majesty's chosen secretary!", "Insulting me is insulting HIM. Explain yourself, worm."]
+  },
+  "map21_ev39_p2_karryn_5": {
+    "nympho": { "text": ["...So it was all a test? Hmph...... how disappointing.", "And here I thought you actually had some guts."], "face": 6 }
+  },
+  "map21_ev39_p2_karryn_7": {
+    "nympho": { "text": ["Don't forget, okay?! I'll let this slide because it's an emergency.", "Next time, at least ask nicely first♥"], "face": 18 }
+  },
+  "map21_ev39_p2_karryn_10": {
+    "proud": { "text": ["G-Good. If it had been real, you'd be at the bottom of the moat by now.", "From now on, refrain from acting out unless absolutely necessary."], "face": 10 },
+    "nympho": { "text": ["...Oh. I-Is that so.", "......Hmph. Pity."], "face": 6 }
+  },
+  "map21_ev39_p2_karryn_11": {
+    "proud": { "text": ["Those sheets are properly laundered, right?", "I refuse to sleep in some inmate's filth."], "face": 6 }
+  },
+  "map21_ev39_p2_karryn_14": {
+    "proud": { "text": ["...So I can shape this place as I see fit, in His Imperial Majesty's name.", "Good. These animals will learn discipline."], "face": 1 },
+    "nympho": { "text": ["...I see, so I can do as I please with this place... and its men.", "This is getting very interesting♥"], "face": 25 }
+  },
+  "map21_ev39_p2_karryn_20": {
+    "nympho": { "text": ["(.........Fufu. What a day......", "My body is already so hot......)"], "face": 17, "hoppe": 1 }
+  },
+  "map21_ev39_p2_karryn_21": {
+    "proud": { "text": ["(If I restore order to history's worst prison,", "no one in the empire will be worthier to stand beside him......)", "(Maybe then... His Imperial Majesty will finally see me as a woman......)"], "face": 33, "hoppe": 1 },
+    "nympho": { "text": ["(If I restore order to history's worst prison,", "His Imperial Majesty might even marry me......)", "(An Empress who keeps a dirty little secret or two... sounds fun♥)"], "face": 18 }
+  },
+  "map21_ev39_p2_karryn_22": {
+    "nympho": { "text": ["(Fufufufu...... Her Imperial Majesty the Empress Karryn......", "With every man in Fort Ganon as her loyal subject♥)"], "face": 25 }
+  },
+
+  "map13_ev32_p1_karryn_1": {
+    "proud": { "text": ["So you're the culprit behind this mess? Of course it's you......", "Even your stench is offensive, you filthy lil pig."], "face": 10 },
+    "nympho": { "text": ["So you're the culprit behind this mess? Hehe... naughty lil pig.", "Making such a mess all by yourself... you must be so pent up♥"], "face": 18 }
+  },
+  "map13_ev32_p1_karryn_3": {
+    "nympho": { "text": ["The only dumbass here is you, lil pig......", "I'm the boss of this place now. Which means you do what I say.", "So tell me what you're up to... and maybe I'll be nice to you♥"], "face": 25 }
+  },
+  "map13_ev32_p1_karryn_5": {
+    "nympho": { "text": ["Oh boy...... I don't care what got you locked up in here.", "But blaming everyone else for it? That's not very manly.", "A real man takes what he wants... and takes responsibility for it♥"], "face": 11 }
+  },
+  "map13_ev32_p1_karryn_7": {
+    "proud": { "text": ["Listen up! I won't waste a single brain cell on the delusions", "of an imbecile who raised his hand against His Imperial Majesty!", "Crawl back to your cell, you green swine, and pray I forget your face!!"], "face": 5 },
+    "nympho": { "text": ["Listen up! I don't care about your silly 'new world'.", "If you want to work off all that frustration, there are better ways...", "But first, get your green butt back to your cell!!"], "face": 18 }
+  },
+  "map13_ev32_p4_karryn_1": {
+    "nympho": { "text": ["Phew. So you're finally willing to cooperate?", "Good boy. You fought so hard... you're dripping with sweat♥"], "face": 25, "hoppe": 1 }
+  },
+  "map13_ev32_p4_karryn_3": {
+    "nympho": { "text": ["......Fufu. Okay. I'll take that love confession, piggie♥"], "face": 18 }
+  },
+  "map13_ev32_p4_karryn_4": {
+    "proud": { "text": ["(A pig in love with me... I think I'm going to be sick.........)"], "face": 31 },
+    "nympho": { "text": ["(Aww... a big green puppy. He's kind of cute.........)"], "face": 17 }
+  },
+  "map13_ev32_p4_karryn_5": {
+    "nympho": { "text": ["Fufu, love already? You fall hard, don't you......", "Well... as long as you've reflected on your actions."], "face": 25 }
+  },
+  "map13_ev32_p4_karryn_6": {
+    "nympho": { "text": ["Now then, I will command you once again!", "Clear out everything that is an obstacle to movement,", "then go back to your cell like a good boy.", "If you behave, I might visit you there some night♥"], "face": 1 }
+  },
+  "map13_ev32_p4_karryn_7": {
+    "proud": { "text": ["(Disgusting......! The affection of a pig is an insult to my person.......)", "(The only man whose gaze I want is His Imperial Majesty's.", "One day he'll look at me the way that pig does. One day.)"], "face": 14 },
+    "cracked": { "text": ["(Stop it... why is my heart racing because of a pig.......?)", "(I belong to His Imperial Majesty. Only to him.", "...I have to keep telling myself that.)"], "face": 30, "hoppe": 1 },
+    "nympho": { "text": ["(A big, strong orc head over heels for me... I can't say I hate it.)", "(If only His Imperial Majesty looked at me that hungrily...", "...Then again, maybe it's more fun when he doesn't♥)"], "face": 18, "hoppe": 1 }
+  },
+  "map13_ev32_p4_karryn_13": {
+    "nympho": ["(So that's one chapter done......", "Things are going smoothly. Maybe too smoothly......", "I wouldn't mind if this job took a little longer.)"]
+  },
+  "map13_ev32_p4_karryn_14": {
+    "nympho": ["(Still, I can't stop thinking about that 'Captain'......", "A charismatic criminal who has every man here wrapped around his finger...", "I'd love to find out what makes him so special♥)"]
+  },
+  "map13_ev32_p4_karryn_15": {
+    "proud": ["Well anyway, I'm done for today......", "I need a bath. This whole floor reeks of men."],
+    "cracked": ["Well anyway, I'm done for today......", "A cold bath. A very cold bath. Right now."],
+    "nympho": ["Well anyway, I'm done for today......", "A long, hot bath... or maybe a long, hot something else♥"]
+  },
+
+
+  "map36_ev7_p2_karryn_1": {
+    "nympho": { "text": ["You again, Tonkin? Did you miss me already?", "What is it? Come to escort me through the dark corridors?♥"], "face": 25 }
+  },
+  "map36_ev7_p2_karryn_4": {
+    "nympho": { "text": ["The leader of all lizardmen...... the alpha male, then.", "Fufu... I've always had a weakness for alphas♥"], "face": 17 }
+  },
+  "map36_ev7_p2_karryn_6": {
+    "proud": { "text": ["Don't you DARE compare me to some criminal lizard!", "I am special because His Imperial Majesty chose me!"], "face": 2 },
+    "nympho": { "text": ["Special, huh? Fufu... I'll take it.", "But don't group me up with some lizard."], "face": 18 }
+  },
+  "map36_ev7_p2_karryn_9": {
+    "nympho": { "text": ["......I've grasped the situation.", "Thanks for the warning, piggie. Come here, you've earned a pat♥"], "face": 26 }
+  },
+  "map36_ev7_p2_karryn_10": {
+    "nympho": { "text": ["Fufu, such a loyal piggie♥", "Now run along upstairs before I decide to keep you down here."], "face": 25 }
+  },
+  "map36_ev7_p2_karryn_12": {
+    "proud": { "text": ["(Sigh...... So this is the underground......", "The air is stagnant, and the stench of men clings to everything.)", "(Every breath of this air is an insult......", "Your Imperial Majesty, please wait for me just a little longer......)"], "face": 14 },
+    "cracked": { "text": ["(So this is the underground......", "The stench of men is so much stronger here......)", "(Why is my heart beating faster......?", "No... I'm His Imperial Majesty's... I'm better than this......)"], "face": 30, "hoppe": 1 },
+    "nympho": { "text": ["(So this is the underground......", "The air is thick... the smell of men is so much stronger here......)", "(It's absurd... it's making my head spin.", "...And not in a bad way♥)"], "face": 21, "hoppe": 1 }
+  },
+  "map36_ev7_p2_karryn_13": {
+    "proud": { "text": ["(Let's finish this quickly and return to His Imperial Majesty's side!)"], "face": 2 },
+    "cracked": { "text": ["(Focus, Karryn! Finish this and go home to him...", "...before you forget why you came here!)"], "face": 28 },
+    "nympho": { "text": ["(Let's go... I want to see what's waiting for me down there♥)"], "face": 17 }
+  },
+
+  "map39_ev12_p1_karryn_2": {
+    "proud": { "text": ["(This isn't water...... it's thick, sticky... filth.", "Disgusting. Everything in this prison is disgusting.)"], "face": 31 },
+    "nympho": { "text": ["(No, hold on...... this isn't regular water......", "It's thick... and sticky... and it smells like...", "......Ahem. Whatever it is, I've touched worse♥)"], "face": 17 }
+  },
+  "map39_ev12_p1_karryn_5": {
+    "nympho": { "text": ["You really are an oversized pig with tiny balls, aren't you?", "...Or are they? Fufu, maybe I should check sometime♥"], "face": 18 }
+  },
+  "map39_ev12_p1_karryn_6": {
+    "nympho": { "text": ["Wha......!! You want me to wade through all that goo?!", "...Well, I'm no stranger to being sticky♥", "But not today! Not in these boots!!"], "face": 22 }
+  },
+
+  "map31_ev11_p2_karryn_1": {
+    "proud": { "text": ["(Wha...?! A bar inside the prison?!", "It reeks of sweat and piss... a cesspit for low IQ men......)", "(\\C[31]I don't think even I can handle everyone in here all by myself.", "\\C[0]I'll tear this place down later. The rest of this floor comes first.)"], "pose": "eyebrows kiri1 eyes jito1 mouth mu1" },
+    "nympho": { "text": ["(Wha...?! A bar inside the prison?! And it reeks of sweat and men......", "Fufu... this might be my favorite room in the whole fort.)", "(\\C[31]I don't think even I can handle everyone in here all at once.", "\\C[0]...Yet. I should explore the rest of this floor first♥)"], "pose": "eyebrows nico1 eyes yoko1 mouth nico1 hoppe 1" }
+  },
+  "map22_ev30_p1_karryn_2": {
+    "nympho": { "text": ["Mmmmm! That was delicious!", "My compliments to the chef♥ ...Got anything hot and thick for dessert?"], "pose": "eyebrows nico1 eyes yoko1 mouth nico1 hoppe 1" }
+  },
+
+  "map51_ev9_p1_karryn_8": {
+    "nympho": ["You're not exactly wrong, but...", "I prefer 'Chief Warden' now. This job has... perks I never expected♥"]
+  },
+  "map51_ev9_p1_karryn_9": {
+    "nympho": ["Wha.....?! I just rescued you and this is how you thank me......?!", "Most men here thank me with a lot more enthusiasm, old man."]
+  },
+  "map51_ev9_p1_karryn_11": {
+    "nympho": ["Hm? What now?", "If you're going to flash me something, at least make it worth my while♥"]
+  },
+  "map51_ev9_p1_karryn_13": {
+    "nympho": ["Y-You......! You just pricked me with something......!", "What did you inject into me...?! If it's an aphrodisiac,", "you're wasting it on me, old man...!"]
+  },
+  "map51_ev9_p1_karryn_14": {
+    "nympho": { "text": ["Nrgh...... my body... is heating up......... Haa haa......", "Even more than usual......♥"], "face": 21, "hoppe": 1 }
+  },
+  "map51_ev9_p1_karryn_16": {
+    "nympho": { "text": ["Damn old geezer...... You could've just asked nicely......", "Haa... haa... drugging a woman is for men who can't get one.", "Have you no shame...... as a doctor......?"], "face": 21 }
+  },
+  "map51_ev9_p1_karryn_18": {
+    "nympho": { "text": ["T-... haa...... Test... subject...?", "What kind of tests...... exactly......?♥"], "face": 21, "hoppe": 1 }
+  },
+  "map51_ev9_p1_karryn_24": {
+    "proud": { "text": ["WHA-?! You want to watch me... with the trash of this prison...?!", "My body belongs to my duty to His Imperial Majesty!!", "I'd sooner die than let one of these animals touch me!!"], "face": 12 },
+    "nympho": { "text": ["WHA-?! So your whole plan...... is to watch me have sex", "with the trash in this prison...?!", "......Th-That's it? That's your evil master plan?!"], "face": 22, "hoppe": 1, "extra": [ { "text": ["(Wait... is that supposed to be a punishment......?)"], "face": 17, "hoppe": 1 } ] }
+  },
+  "map51_ev9_p1_karryn_25": {
+    "nympho": { "text": ["No...... I think I understand you perfectly......", "Dr. Cargill...... You're a senile, perverted old geezer......", "......who has excellent ideas. Hmph."], "face": 18 }
+  },
+  "map51_ev9_p1_karryn_26": {
+    "proud": { "text": ["(A pig, and now a degenerate old geezer......", "Your Imperial Majesty... what kind of hell have you sent me to......)"], "face": 14 },
+    "nympho": { "text": ["(A big dumb pig, and now a dirty old geezer......", "Is there anyone remotely normal inside this prison?!", "......And why do I like that so much?)"], "face": 17 }
+  },
+  "map51_ev12_p3_karryn_9": {
+    "nympho": { "text": ["Nice! Well done, Tonkin!", "Look at you, all strong and useful. That's kind of hot♥"], "face": 25 }
+  },
+  "map51_ev12_p3_karryn_11": {
+    "nympho": { "text": ["A reward, huh...... A dog treat doesn't sound right......", "How about this: I'll overlook the fact you're still not behind bars.", "...And if you keep being this useful, I might think of something better♥"], "face": 18 }
+  },
+  "map51_ev12_p3_karryn_26": {
+    "nympho": { "text": ["Sigh...... You three really are cut from the same cloth.", "Perverts, all of you. ...At least this place is never boring."], "face": 11 }
+  },
+  "map51_ev12_p3_karryn_29": {
+    "nympho": { "text": ["......Act your age, you two, stop crying......", "Come here. Mommy Warden will pat your heads later♥", "Anyway, Yasu, have you been listening? Over."], "face": 25 }
+  },
+
+  "map59_ev3_p1_karryn_2": {
+    "nympho": { "text": ["Interview...? I pass?", "Fufu... flattering. What exactly is the job?"], "face": 18 }
+  },
+  "map59_ev3_p1_karryn_9": {
+    "proud": { "text": ["Wait... so if I connect the dots...", "you want ME to work here as a STRIPPER?!", "I am His Imperial Majesty's secretary, you degenerate reptile!!"], "face": 2 },
+    "nympho": { "text": ["Wait a second... so if I connect the dots...", "you want me to work here as a stripper?!", "......How much does it pay?"], "face": 22, "hoppe": 1 }
+  },
+  "map59_ev3_p1_karryn_10": {
+    "nympho": { "text": ["Keep dreaming, lizard......", "...Well. Maybe if you ask me nicely after I beat you♥"], "face": 18 }
+  },
+  "map59_ev3_p1_karryn_11": {
+    "proud": { "text": ["Spank......?! H-How DARE you!!", "His Imperial Majesty is a man of virtue, unlike you filth!", "Don't you dare soil his name with your vulgar tongue!!"], "face": 2 },
+    "nympho": { "text": ["Spank......?!", "H-His Imperial Majesty doesn't look at me that way!", "......Sadly. Somebody should, though♥"], "face": 22, "hoppe": 1 }
+  },
+  "map59_ev3_p1_karryn_12": {
+    "nympho": { "text": ["An alpha who takes whatever he wants, huh......", "Mm... I've heard worse pickup lines.", "Let's see if your tail is as impressive as your mouth♥"], "face": 25 }
+  },
+  "map59_ev3_p4_karryn_7": {
+    "nympho": { "text": ["Huh...... umm, yeah......", "I know how it is. Everyone wants a piece of you,", "but nobody really gets you... Fufu, I'm a bit of an alpha myself♥"], "face": 18 }
+  },
+  "map59_ev3_p4_karryn_25": {
+    "nympho": ["I'll be the stripper......♥"]
+  },
+  "map59_ev3_p4_karryn_26": {
+    "proud": ["......Is what I'll tell them. A lie, nothing more.", "I will NEVER degrade myself on a stage for these animals.", "Lip service is all that lizard will ever get from me. Over."],
+    "cracked": ["......Is what I'll tell them. Just lip service... right?", "Why am I picturing the stage lights...... No. Stop it, Karryn. Over."],
+    "nympho": ["......Is what I'll tell them. For the plan, of course.", "He only hears what he wants to hear, so a little lip service will do.", "...And if I end up enjoying the stage, that's just a bonus. Over♥"]
+  },
+  "map59_ev3_p4_karryn_27": {
+    "nympho": ["Letting the inmates do as they please in the meantime......", "If His Imperial Majesty found out about this......", "......he'd probably want a front-row seat. Fufu. Over."]
+  },
+  "map59_ev3_p4_karryn_31": {
+    "proud": { "text": ["Yes. You can have your strip club.", "Thank the Deputy Warden, not me.", "And don't you DARE expect me on that stage."], "face": 10 },
+    "nympho": { "text": ["Yes, that's right. You can have your strip club.", "Thank the all-generous Deputy Warden......", "...and save me a spot on the stage, Aron♥"], "face": 25 }
+  },
+  "map59_ev3_p4_karryn_32": {
+    "nympho": { "text": ["Seeing them so happy like that......", "It's kind of cute. All those tails wagging just for me♥"], "face": 26 }
+  },
+  "map59_ev3_p4_karryn_33": {
+    "nympho": { "text": ["......Sigh. My head is spinning.", "Let's go to bed... though I doubt I'll get much sleep tonight♥"], "face": 17, "hoppe": 1 }
+  },
+
+  "map64_ev10_p2_karryn_7": {
+    "nympho": { "text": ["Why are you two here?", "Don't tell me you came all this way just to see me?♥"], "face": 25 }
+  },
+  "map64_ev10_p2_karryn_10": {
+    "nympho": { "text": ["It's fine, I never expected anything from either of you.", "But this memo is sweet. Thank you, boys♥"], "face": 26 }
+  },
+  "map64_ev10_p2_karryn_15": {
+    "cracked": { "text": ["How is this damp, muggy place 'comfy'?! I just don't... get it......", "...And what makes you think listening to your requests", "is in any way part of my duties?!"], "face": 30 },
+    "nympho": { "text": ["Comfy, huh... I'm starting to understand what you mean.", "...But what makes you think listening to your requests", "is in any way part of my duties?!"], "face": 17 }
+  },
+  "map64_ev10_p2_karryn_17": {
+    "nympho": { "text": ["Fine. In return for this memo, I'll subjugate Level 4 for your sakes.", "So go back upstairs, behave, and wait for news of my victory.", "Maybe I'll celebrate with you two afterwards♥"], "face": 1 }
+  },
+
+  "map72_ev2_p3_karryn_1": {
+    "nympho": { "text": ["(I have a feeling the final battle is waiting down there......", "Have I done everything I wanted to do first? ...Everyone I wanted to do?)"], "face": 18 }
+  },
+  "map72_ev3_p1_karryn_2": {
+    "nympho": { "text": ["Me? Be vanquished by you?", "Fufu... big words from a big man. Let's see if the rest of you is as big!"], "face": 18 }
+  },
+  "map72_ev3_p1_karryn_5": {
+    "nympho": { "text": ["Nnrgh......!! What a powerful aura......!", "...Just being near him makes my knees weak......♥"], "face": 21, "hoppe": 1 }
+  },
+  "map72_ev3_p1_karryn_8": {
+    "nympho": { "text": ["Saying all that, knowing who I am......", "Hmph! I'll show you who's going to be on their knees here!"], "face": 5 }
+  },
+  "map72_ev3_p4_karryn_2": {
+    "nympho": { "text": ["This overgrown gorilla with muscles for brains......", "Stop groaning and answer me! ...Though I don't mind the groaning♥"], "face": 18 }
+  },
+  "map72_ev3_p4_karryn_6": {
+    "nympho": { "text": ["(That really was a tough fight......", "My whole body is aching... and throbbing...... Haa......♥)"], "face": 21, "hoppe": 1 }
+  },
+
+  "map74_ev8_p2_karryn_3": {
+    "proud": { "text": ["(Wait a second...... This is it......?! These filthy scraps of fabric?!)", "(I would rather die than wear this...", "But I gave my word. For His Imperial Majesty's sake...... I'll endure it.)"], "face": 12 },
+    "nympho": { "text": ["(Wait a second...... This is it......?! These tiny pieces of fabric?!)", "(......Fufu. Aron, you pervert.", "I love it♥)"], "face": 25, "hoppe": 1 }
+  },
+  "map74_ev8_p2_karryn_4": {
+    "nympho": { "text": ["(I can't wait to see their faces when I walk out in this......", "Every eye in the room, all on me♥)"], "face": 17 }
+  },
+  "map74_ev8_p2_karryn_5": {
+    "nympho": { "text": ["(That's right, the word incapable does not exist in my records......", "...and neither does the word shy♥)"], "face": 1 }
+  },
+  "map74_ev8_p2_karryn_7": {
+    "nympho": ["(Phew, I managed to put it on...............", "It barely covers anything......", "Perfect. Let's give them a show they'll never forget♥)"]
+  },
+
+  "map76_ev57_p1_karryn_1": {
+    "nympho": { "text": ["So this is the lowest floor, Level 5?", "Dark, damp and secluded... perfect for naughty things♥"], "face": 18 }
+  },
+  "map76_ev57_p1_if_c_karryn_1": {
+    "nympho": { "text": ["(This goblin...... How does he know?!", "He talks as if he's seen every dirty secret I've got......♥)"], "face": 21, "hoppe": 1 }
+  },
+  "map76_ev57_p1_if_a_karryn_1": {
+    "proud": { "text": ["There will never be a day where I understand an insurgent like you!", "I will arrest you, and return to His Imperial Majesty's side,", "where I belong!"], "face": 2 }
+  },
+  "map76_ev57_p1_if_b_karryn_1": {
+    "proud": { "text": ["What an unfunny joke!", "I belong to His Imperial Majesty and the empire. Never to you!", "I'd rather be a mutt's pet than a goblin's!"], "face": 10 },
+    "nympho": { "text": ["What an unfunny joke!", "I follow whoever I want, little goblin......", "...and right now, you're not big enough♥"], "face": 11 }
+  },
+  "map76_ev57_p4_karryn_9": {
+    "nympho": { "text": ["Tonkin......", "All of you...... in love with me......♥ That's so sweet. And so hot."], "face": 26, "hoppe": 1 }
+  },
+  "map76_ev57_p4_karryn_14": {
+    "nympho": { "text": ["Whaa?!", "...Fufu. Now THAT'S the kind of Captain I can work with♥"], "face": 25 }
+  },
+  "map76_ev57_p4_karryn_15": {
+    "nympho": { "text": ["...Wow.", "He's honestly cuter this way. I might even let him have a lick♥"], "face": 18 }
+  },
+
+  "map19_ev2_p1_karryn_21": {
+    "proud": { "text": ["I won't allow you to do that......", "Shame His Imperial Majesty with your filth...?", "I'd die before I let you hurt him!!"], "face": 2 },
+    "cracked": { "text": ["I won't allow you to do that......", "Whatever I've become here... His Imperial Majesty must never see it!!", "I won't let you use me and all those people for your revenge!!"], "face": 24 },
+    "nympho": { "text": ["Send it to the whole empire...? You......", "...No. His Imperial Majesty can't find out like that.", "Some secrets are mine to keep. I won't allow it!!"], "face": 31 }
+  },
+  "map19_ev2_p3_karryn_1": {
+    "nympho": { "text": ["Haah...... haah......!! I won......?!", "That was intense...... my whole body is trembling......♥"], "face": 21, "hoppe": 1 }
+  },
+
+  "map18_ev58_p3_karryn_7": {
+    "nympho": { "text": ["That... is actually good news for me.", "...You don't remember what I did to wake you up either, right?♥"], "face": 18 }
+  },
+  "map18_ev58_p3_karryn_8": {
+    "nympho": { "text": ["Aaargh, things got annoying now that you're alive......", "And no, Tonkin. Not this time. ...Probably."], "face": 11 }
+  },
+  "map18_ev58_p3_karryn_12": {
+    "nympho": { "text": ["To be perfectly honest, I'm not mad at all.", "In fact, I'm grateful. This prison gave me... so much♥"], "face": 18, "hoppe": 1 }
+  },
+  "map18_ev58_p3_karryn_18": {
+    "proud": { "text": ["Anyway, that's what's going on.", "Now that Level 5 is subjugated, I will return to His Imperial Majesty's side,", "where I belong. Forever."], "face": 33, "hoppe": 1 },
+    "nympho": { "text": ["Anyway, that's basically what's going on.", "Now that Level 5 is subjugated, I'll return to His Imperial Majesty's side......", "......Mostly. Fufu♥"], "face": 25 }
+  },
+  "map18_ev58_p3_if_a_karryn_1": {
+    "nympho": { "text": ["Of course! Fort Ganon is like a love cupid to me......", "In more ways than His Imperial Majesty will ever know♥"], "face": 25 }
+  },
+  "map18_ev58_p3_if_b_karryn_1": {
+    "proud": { "text": ["Of course not! The Emperor's wedding is no place for convicts!", "Don't put me in an awkward spot at the very end."], "face": 2 }
+  },
+
+  "map17_ev63_p2_karryn_1": {
+    "nympho": { "extra": [ { "text": ["(Dear companions... very, very dear.", "I've had every single one of them. Fufu♥)"], "face": 18 } ] }
+  },
+  "map17_ev63_p2_karryn_7": {
+    "proud": { "text": ["(Kissing His Imperial Majesty at last... my heart is so full......", "Then why... why is my body aching for something else......?)"], "face": 30 },
+    "nympho": { "text": ["(Kissing His Imperial Majesty in front of everyone... I love him, I do......", "But the thought of sneaking off right now, in my wedding dress......", "......is making me so wet I can barely stand♥)"], "face": 21, "hoppe": 1 }
+  },
+  "map17_ev63_p2_karryn_9": {
+    "nympho": { "text": ["I'm really sorry......", "But will you allow me to fix my makeup and powder my nose?", "It's... a little urgent♥"], "face": 22 }
+  },
+  "map17_ev63_p2_karryn_11": {
+    "nympho": ["Psst... can you help me out? Quickly, before my husband notices♥"]
+  },
+  "map17_ev63_p2_karryn_12": {
+    "nympho": { "extra": [ { "text": ["(My legs are still shaking......", "I hope the veil hides how flushed I am♥)"], "face": 21, "hoppe": 1 } ] }
+  },
+  "map17_ev63_p2_karryn_13": {
+    "nympho": { "text": ["Yes......♪ I feel much better now.", "Oh, umm, Your Imperial Majesty...... kiss me one more time?", "...You might taste something a little different. Fufu♥"], "face": 25 }
+  },
+  "map17_ev63_p2_karryn_17": {
+    "nympho": { "extra": [ { "text": ["(Subsidies, a husband who suspects nothing, and a fort full of men.", "This really is the happiest day of my life♥)"], "face": 18 } ] }
+  },
+  "map78_ev131_p1_karryn_1": {
+    "proud": { "text": ["Yes, Your Imperial Majesty. This is the day I lived for."], "face": 33, "hoppe": 1 }
+  },
+  "map78_ev131_p1_karryn_3": {
+    "nympho": { "extra": [ { "text": ["(The whole capital is watching their new Empress......", "I wonder how many of them would pay to see what's under this dress♥)"], "face": 18 } ] }
+  },
+
+  "map18_ev26_p2_karryn_Lv1_1": {
+    "nympho": { "text": ["(The traditional protective charm of the empire......", "So plain. Just like His Imperial Majesty in bed, I bet♥)"], "pose": "eyebrows nico1 eyes yoko1 mouth nico1 hoppe 1" }
+  },
+  "map18_ev26_p2_karryn_Lv1_2": {
+    "nympho": { "text": ["(His Imperial Majesty's favorite chocolate set......!", "Sweet... but lately I've been craving something saltier♥)"], "pose": "eyebrows nico1 eyes yoko1 mouth nico1 hoppe 1" }
+  },
+  "map18_ev26_p2_karryn_Lv1_3": {
+    "nympho": { "text": ["(Flowers to brighten up my day in this dreary prison......", "How sweet. The inmates brighten my nights in other ways♥)"], "pose": "eyebrows nico1 eyes yoko1 mouth nico1 hoppe 1" }
+  },
+  "map18_ev26_p2_karryn_Lv1_4": {
+    "nympho": { "text": ["(What a beautiful eyeglass case!", "Perfect for my glasses... whenever the inmates take them off me♥)"], "pose": "eyebrows nico1 eyes yoko1 mouth nico1 hoppe 1" }
+  },
+  "map18_ev26_p2_karryn_Lv1_5": {
+    "nympho": { "text": ["(The book I always read when I was a student......!", "His Imperial Majesty really gets me......", "...the old me, at least.)"], "pose": "eyebrows nico1 eyes yoko1 mouth nico1" }
+  },
+  "map18_ev26_p2_karryn_Lv2_1": {
+    "nympho": { "text": ["(Oh, what a cute teddy bear......!", "I'll put him on the sofa. He can watch♥)"], "pose": "eyebrows nico1 eyes yoko1 mouth nico1 hoppe 1" }
+  },
+  "map18_ev26_p2_karryn_Lv2_2": {
+    "nympho": { "text": ["(A silk handkerchief...... perfect for my skin.", "And for wiping off whatever the inmates leave on it♥)"], "pose": "eyebrows nico1 eyes yoko1 mouth nico1 hoppe 1" }
+  },
+  "map18_ev26_p2_karryn_Lv2_3": {
+    "nympho": { "text": ["(Cosmetics from a famous brand...!", "This lipstick color will look great... on all sorts of things♥)"], "pose": "eyebrows nico1 eyes yoko1 mouth nico1 hoppe 1" }
+  },
+  "map18_ev26_p2_karryn_Lv2_4": {
+    "nympho": { "text": ["(An obsidian fountain pen, just like the one I used as his secretary......", "He's been paying attention to me......", "If only he knew what I've been paying attention to here♥)"], "pose": "eyebrows nico1 eyes yoko1 mouth nico1 hoppe 1" }
+  },
+  "map18_ev26_p2_karryn_Lv2_5": {
+    "nympho": { "text": ["(Hero's Guidelines Volume 2?", "I don't have time to read... I've been busy. Very busy♥)"], "pose": "eyebrows nico1 eyes yoko1 mouth nico1" }
+  },
+  "map18_ev26_p2_karryn_Lv3_1": {
+    "nympho": { "text": ["(So many fresh fruits...!", "These bananas are cute. The inmates' are bigger, though♥)"], "pose": "eyebrows nico2 eyes heartyoko1 mouth pero1 hoppe 2" }
+  },
+  "map18_ev26_p2_karryn_Lv3_2": {
+    "proud": { "text": ["(A photo of me with His Imperial Majesty......!", "I'll keep it by my bed. It will keep me strong in this filthy place.)"], "pose": "eyebrows nico1 eyes mae1 mouth nico1 hoppe 1" },
+    "nympho": { "text": ["(A photo of me with His Imperial Majesty......", "He looks so proud of me. If only he knew♥)"], "pose": "eyebrows nico1 eyes yoko1 mouth nico1 hoppe 1" }
+  },
+  "map18_ev26_p2_karryn_Lv3_3": {
+    "nympho": { "text": ["(A high-class perfume......", "A shame. Lately I prefer the smell of men♥)"], "pose": "eyebrows nico1 eyes yoko1 mouth nico1 hoppe 1" }
+  },
+  "map18_ev26_p2_karryn_Lv3_4": {
+    "nympho": { "text": ["(A dragonhide wallet?! He must have spent a fortune......", "I really should work harder to meet his expectations......", "...right after I finish 'working' with the inmates tonight♥)"], "pose": "eyebrows nico1 eyes yoko1 mouth nico1 hoppe 1" }
+  },
+  "map18_ev26_p2_karryn_Lv3_5": {
+    "nympho": { "text": ["(Volume Three?! I haven't even started Volume Two......", "Who has time to read with so many men around♥)"], "pose": "eyebrows nico1 eyes yoko1 mouth nico1" }
+  },
+  "map18_ev26_p2_karryn_Lv4_1": {
+    "nympho": { "text": ["(A marvelous statue of the goddess......!", "And the face looks just like mine......", "If only the goddess knew what this face has been through lately♥)"], "pose": "eyebrows nico2 eyes heartyoko1 mouth pero1 hoppe 2" }
+  },
+  "map18_ev26_p2_karryn_Lv4_2": {
+    "nympho": { "text": ["(A pure white music box...... playing the hymn for citizens.", "So pure and innocent. Fufu... unlike me♥)"], "pose": "eyebrows nico1 eyes yoko1 mouth nico1 hoppe 1" }
+  },
+  "map18_ev26_p2_karryn_Lv4_3": {
+    "nympho": { "text": ["(A tiara only bestowed upon holy female knights...!", "Holy? Me? ...He really doesn't know me at all♥)"], "pose": "eyebrows nico1 eyes yoko1 mouth nico1 hoppe 1" }
+  },
+  "map18_ev26_p2_karryn_Lv4_4": {
+    "nympho": { "text": ["(A crystal bottle...... a priceless treasure!", "And I know exactly what I'd like to fill it with♥)"], "pose": "eyebrows nico2 eyes heartyoko1 mouth pero1 hoppe 2" }
+  },
+
+  "commonevent108_karryn_2": {
+    "nympho": { "text": ["This is Chief Warden Karryn.", "Yasu...... Why are you calling me this early in the morning?", "I was... busy. Over."], "face": 17, "hoppe": 1 }
+  },
+  "commonevent108_karryn_5": {
+    "nympho": { "text": ["......*Sigh*...", "Can't the guards keep anything hard under control without me? Over."], "face": 11 }
+  },
+  "commonevent108_karryn_11": {
+    "nympho": { "text": ["('All of a sudden, with renewed fury, the inmates overwhelmed the guards...')", "(Someone is pulling their strings......", "Fufu... and soon I'll be the one pulling them.)"], "face": 18 }
+  },
+  "commonevent109_karryn_today_1": {
+    "proud": { "text": ["Haa...... Haa......", "Those animals... ganging up on me like that......", "I will make every last one of them pay......!"], "face": 31 },
+    "nympho": { "text": ["Haa...... Haa......", "Those bastards... ganging up on me like that......", "......It was amazing♥"], "face": 21, "hoppe": 1 }
+  },
+  "commonevent109_karryn_yesterday_1": {
+    "proud": { "text": ["Nrgh...... Yesterday was humiliating......", "Those animals... ganging up on me like that......", "I will make every last one of them pay......!"], "face": 31 },
+    "nympho": { "text": ["Nrgh...... Yesterday was......", "Those bastards ganged up on me like that......", "......I still can't stop thinking about it♥"], "face": 17, "hoppe": 1 }
+  },
+  "commonevent109_karryn_2": {
+    "nympho": { "text": ["I should be more careful from now on...", "...Or maybe not. Hmm♥"], "face": 18 }
+  },
+  "commonevent109_karryn_4": {
+    "nympho": { "text": ["Wha?! My Secretary Halberd...... they... they......", "Covered it in their... Hmph. At least they had good aim.", "\\C[10]I can't use my halberd in its current condition!!\\C[0]", "I'll need a night in my office or a guard station to clean it off."], "face": 22 }
+  },
+
+  "troops10_p1_karryn_1": {
+    "nympho": ["You decided to turn on me, mouthbreather?!", "Putting your hands on your superior on her very first day......", "Fufu... at least you've got guts!"]
+  },
+  "troops10_p1_karryn_2": {
+    "proud": ["(He's saying it's MY fault that he's turned on...?", "Disgusting. Men other than His Imperial Majesty are nothing but beasts.)"],
+    "nympho": ["(He says it's my fault he's turned on...?", "Well... it IS my fault. I did pick the tightest uniform♥)"]
+  },
+  "troops10_p1_karryn_3": {
+    "nympho": ["(Fufu...... This is getting interesting!", "Let's teach him how the hierarchy works around here......", "...and who gets to be on top♥)"]
+  },
+  "troops10_p3_karryn_1": {
+    "nympho": ["Hey! You just touched my boobs, didn't you?!", "...At least do it properly if you're going to do it."]
+  },
+  "troops10_p4_karryn_2": {
+    "nympho": ["Give him an inch and he takes a mile......!", "Listen up! His Imperial Majesty is a different breed of man......", "...a gentleman. Which is exactly why he never touches me."]
+  },
+  "troops10_p4_karryn_3": {
+    "nympho": ["\\{\\{\\{......I wish I did!!"]
+  },
+  "troops66_p1_karryn_3": {
+    "nympho": ["You pig...! You're going to let your friends do all the work?", "...Well. I suppose I don't mind meeting your friends♥"]
+  },
+  "troops66_p1_karryn_4": {
+    "nympho": ["(A whole gang of them, all for me......", "Maybe this job isn't so bad after all♥)"]
+  },
+  "troops67_p1_karryn_2": {
+    "nympho": ["Bring as many as you want!!", "I can handle every single one of you!!"]
+  },
+  "troops141_p1_karryn_2": {
+    "nympho": ["(Strip for a bunch of lizards......", "Hmm... honestly, I've done worse for less♥)"]
+  },
+  "troops142_p1_karryn_1": {
+    "nympho": ["Fufu...... Well, how was that, Mr. Interviewer?", "Did my hips meet your expectations?♥"]
+  },
+  "troops142_p2_karryn_1": {
+    "nympho": ["Fufu...... How was that?", "Should I do an encore?♥"]
+  },
+  "troops280_p1_karryn_2": {
+    "proud": ["(This will be the final battle......", "For His Imperial Majesty...... and for the empire! I must win!!)"],
+    "nympho": ["(This will be the final battle......", "Win this, and the whole prison is mine. Every last man in it♥)"]
+  }
+}

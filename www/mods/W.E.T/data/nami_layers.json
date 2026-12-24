@@ -1,0 +1,240 @@
+{
+ "width": 722,
+ "height": 776,
+ "layers": [
+  {
+   "file": "back_hair",
+   "slot": "fixed",
+   "value": "back_hair",
+   "nude": false
+  },
+  {
+   "file": "left_arm_hip_p2",
+   "slot": "left_arm",
+   "value": "hip",
+   "nude": false
+  },
+  {
+   "file": "left_arm_hip_nude_p2",
+   "slot": "left_arm",
+   "value": "hip",
+   "nude": true
+  },
+  {
+   "file": "body",
+   "slot": "fixed",
+   "value": "body",
+   "nude": false
+  },
+  {
+   "file": "right_arm_relax",
+   "slot": "right_arm",
+   "value": "relax",
+   "nude": false
+  },
+  {
+   "file": "left_arm_relax",
+   "slot": "left_arm",
+   "value": "relax",
+   "nude": false
+  },
+  {
+   "file": "right_arm_peace",
+   "slot": "right_arm",
+   "value": "peace",
+   "nude": false
+  },
+  {
+   "file": "mouth_default",
+   "slot": "mouth",
+   "value": "default",
+   "nude": false
+  },
+  {
+   "file": "mouth_smile",
+   "slot": "mouth",
+   "value": "smile",
+   "nude": false
+  },
+  {
+   "file": "mouth_kawaii",
+   "slot": "mouth",
+   "value": "kawaii",
+   "nude": false
+  },
+  {
+   "file": "mouth_talk",
+   "slot": "mouth",
+   "value": "talk",
+   "nude": false
+  },
+  {
+   "file": "mouth_open",
+   "slot": "mouth",
+   "value": "open",
+   "nude": false
+  },
+  {
+   "file": "mouth_serious",
+   "slot": "mouth",
+   "value": "serious",
+   "nude": false
+  },
+  {
+   "file": "eyes_default_look_right",
+   "slot": "eyes",
+   "value": "default_look_right",
+   "nude": false
+  },
+  {
+   "file": "eyes_concentrated_default_look_right",
+   "slot": "eyes",
+   "value": "concentrated_default_look_right",
+   "nude": false
+  },
+  {
+   "file": "eyes_default",
+   "slot": "eyes",
+   "value": "default",
+   "nude": false
+  },
+  {
+   "file": "eyes_concentrated",
+   "slot": "eyes",
+   "value": "concentrated",
+   "nude": false
+  },
+  {
+   "file": "eyes_closed_happy",
+   "slot": "eyes",
+   "value": "closed_happy",
+   "nude": false
+  },
+  {
+   "file": "eyes_closed_one_closed_one_open",
+   "slot": "eyes",
+   "value": "closed_one_closed_one_open",
+   "nude": false
+  },
+  {
+   "file": "eyes_closed",
+   "slot": "eyes",
+   "value": "closed",
+   "nude": false
+  },
+  {
+   "file": "blush",
+   "slot": "toggle",
+   "value": "blush",
+   "nude": false
+  },
+  {
+   "file": "glasses_normal",
+   "slot": "glasses",
+   "value": "normal",
+   "nude": false
+  },
+  {
+   "file": "glasses_white",
+   "slot": "glasses",
+   "value": "white",
+   "nude": false
+  },
+  {
+   "file": "sweat",
+   "slot": "toggle",
+   "value": "sweat",
+   "nude": false
+  },
+  {
+   "file": "front_hair",
+   "slot": "fixed",
+   "value": "front_hair",
+   "nude": false
+  },
+  {
+   "file": "eyebrows_angry",
+   "slot": "eyebrows",
+   "value": "angry",
+   "nude": false
+  },
+  {
+   "file": "eyebrows_wink",
+   "slot": "eyebrows",
+   "value": "wink",
+   "nude": false
+  },
+  {
+   "file": "eyebrows_relax",
+   "slot": "eyebrows",
+   "value": "relax",
+   "nude": false
+  },
+  {
+   "file": "eyebrows_thinking",
+   "slot": "eyebrows",
+   "value": "thinking",
+   "nude": false
+  },
+  {
+   "file": "eyebrows_surprise",
+   "slot": "eyebrows",
+   "value": "surprise",
+   "nude": false
+  },
+  {
+   "file": "eyebrows_default",
+   "slot": "eyebrows",
+   "value": "default",
+   "nude": false
+  },
+  {
+   "file": "outfit",
+   "slot": "outfit",
+   "value": "outfit",
+   "nude": false
+  },
+  {
+   "file": "left_arm_hip_p1",
+   "slot": "left_arm",
+   "value": "hip",
+   "nude": false
+  },
+  {
+   "file": "left_arm_hip_nude_p1",
+   "slot": "left_arm",
+   "value": "hip",
+   "nude": true
+  },
+  {
+   "file": "old_outfit_p2",
+   "slot": "outfit",
+   "value": "old_outfit",
+   "nude": false
+  },
+  {
+   "file": "old_outfit_p1",
+   "slot": "outfit",
+   "value": "old_outfit",
+   "nude": false
+  },
+  {
+   "file": "right_arm_over_breast",
+   "slot": "right_arm",
+   "value": "over_breast",
+   "nude": false
+  },
+  {
+   "file": "right_arm_over_breast_nude",
+   "slot": "right_arm",
+   "value": "over_breast",
+   "nude": true
+  },
+  {
+   "file": "hat",
+   "slot": "toggle",
+   "value": "hat",
+   "nude": false
+  }
+ ]
+}
